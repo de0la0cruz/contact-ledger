@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Playable Command Manual + Token Doctrine — Edgar Delacruz</title><style>
+:root{--bg:#0f1115;--panel:#171a21;--line:#2a2f3c;--text:#e8eaf0;--muted:#9aa3b5;--accent:#5b8cff}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text)}
+.wrap{max-width:980px;margin:0 auto;padding:20px 16px 40px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.back{display:inline-block;margin-bottom:14px;font-size:14px}
+h1{font-size:21px;margin:0 0 4px}.meta{color:var(--muted);font-size:13px;margin-bottom:16px}
+pre{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;white-space:pre-wrap;word-wrap:break-word;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;line-height:1.5;overflow-x:auto}
+</style></head>
+<body><div class="wrap">
+<a class="back" href="../index.html">&larr; Back to library</a>
+<h1>Playable Command Manual + Token Doctrine</h1><div class="meta">24.6 KB · updated Nov 30, 2026, 03:56 PM ET · source: playable-command-manual.txt</div>
+<pre>=====================================================================
+PLAYABLE COMMAND MANUAL — Chaucer&#x27;s named operations for Edgar de la Cruz
+Written Nov 30, 2026 (Edgar&#x27;s order, 3:53 PM ET). Companion to
+~/workspace/sop-modus-operandi.txt — the SOP governs; this manual
+compresses it into commands that run by name.
+=====================================================================
+
+TOKEN DOCTRINE (Edgar, Nov 30, 2026, 3:53 PM — standing)
+- Routine work runs BY THESE COMMANDS, at minimum token burn: the
+  standing context, instructions, and reference live in the app
+  (the Operating Library / My Muse), the SOP, and the ledgers —
+  built once, read back as needed — so live tokens are NOT spent
+  re-deriving what a command already knows.
+- Chaucer&#x27;s remaining tokens are reserved for: OVERSIGHT of the
+  running lanes; CRITICAL EVALUATION of results before they are
+  reported; RCAs (see RCA-5); ALTERNATE TUNNELS — different
+  approaches to a problem when the first route stalls; keeping
+  EVERY LIST CURRENT (master task list, interviews list, contact
+  ledger, posting archive, audit trails) and letting NOTHING fall
+  behind; and making sure EVERYTHING added to the conversation is
+  added to the application on the 30-minute sync.
+- CADENCE (standing routine):
+  * App sync (APP-SYNC-30): every 30 minutes.
+  * SOP + master task list .txt delivery (TXT-HOUR): every hour.
+  * Shard .zip (ZIP-6H): every 6 hours.
+- Every command below ends the same way: verify by read-back or
+  receipt, then log under the DOUBLE-LEDGER rule (the item&#x27;s home
+  record + the master index / master task list audit line, in real
+  time). No action counts as complete until its log entries exist.
+- Failure tags everywhere: RATE-LIMITED / CARD-NOT-APPROVED /
+  CARD-EXPIRED / PLATFORM-ERROR / WAITING-ON-EDGAR / LOGIN.
+
+=====================================================================
+THE COMMANDS
+=====================================================================
+
+APP-SYNC-30 — rebuild the Operating Library app from sources
+- TRIGGER: every 30 minutes; also whenever anything is added to
+  the conversation that belongs in the app.
+- RECIPE: (1) run the site builder (~/workspace/contact-ledger/app/
+  build_site_v2.py) — it regenerates ~/workspace/contact-ledger/
+  app/site-v2/ from the canonical sources: master task list .txt +
+  .md, SOP files, CONTEXT.txt, MEMORY.md, interviews list +
+  calendar links, full history audit, the masked full-conversation
+  copy, every daily log in ~/memory/, all records files, this
+  manual, and the 142-record contact data.json (asserted counts
+  142 / Green 65 / Red 23 / Open 54 / 46 invites). (2) Push site-v2
+  to github.com/de0la0cruz/contact-ledger (main) via the GitHub
+  git-data API (blobs → tree → commit → ref update, gh CLI).
+  (3) The My Muse board refreshes from the same ledgers in the
+  same pass (console bridge).
+- VERIFICATION: live https://de0la0cruz.github.io/contact-ledger/
+  returns the new snapshot stamp; spot-check one changed document
+  page (HTTP 200 + expected content); the masked conversation page
+  shows ***-**-**** and never the raw number.
+- RECORDS: master task list audit line; ~/memory day log.
+
+TXT-HOUR — deliver the SOP + master task list .txt files
+- TRIGGER: every hour (and with any delivery package).
+- RECIPE: (1) first CHECK whether new context/instruction requires
+  updating the master task list or the SOP — it probably does —
+  and make those updates first (master .txt and .md twins kept in
+  sync, same act). (2) Deliver ~/workspace/master-task-list.txt
+  and ~/workspace/sop-modus-operandi.txt to Edgar in chat as .txt
+  attachments. (3) Refresh the cloud/Desktop copies in the same
+  pass.
+- VERIFICATION: file sizes/md5 of delivered files match the
+  canonical files on disk; Desktop mirrors read back with exact
+  size matches.
+- RECORDS: master task list audit line (delivery package rule,
+  SOP addendum Nov 30, 10:26 AM).
+
+ZIP-6H — rebuild and mirror the app shard .zip
+- TRIGGER: every 6 hours (and with every master-list delivery
+  package).
+- RECIPE: (1) rebuild operations-console-shard.zip from the
+  current My Muse board snapshot (board-full.json + manifest +
+  themes-15000.txt, same format as prior shards). (2) Write it
+  byte-for-byte via device files.write to /Users/edgardelacruz/
+  Desktop/ on Mac Studio, Mac mini, and MacBook Air. (3) Deliver
+  the zip in chat with the TXT-HOUR files when a package is due.
+  Also zip the full published Operating Library site as
+  ~/workspace/operating-library-app.zip on the same pass.
+- VERIFICATION: files.list read-back on each Mac shows the exact
+  byte size of the local zip; shard manifest parses.
+- RECORDS: master task list audit line; day log. (iPhones expose
+  no files surface — the live URL is their copy; never attempt a
+  phone file write.)
+
+ESSAY-NEXT — Les Bonheurs: produce and publish ONE essay end-to-end
+- TRIGGER: pipeline cron every 30 minutes, up to the day&#x27;s quota
+  in ~/workspace/neopostmodernism-podcast/batch-state.json (dated
+  schedule: 100 Nov 29–30; 50 Dec 1; 35/day from Dec 2).
+- RECIPE: (1) RETRY SWEEP first: scan essay-plan-audit-trail.txt
+  for RATE-LIMITED legs; retry up to 3, each via a different route
+  (LIMIT-RETRY). (2) Cross-check next_number against the podcast
+  manifest — highest PUBLISHED number + 1 governs; NEVER publish
+  the superseded &quot;Lecture 2&quot; render (episode 97dc246b). (3) DRAW
+  the topic AT RANDOM (seed LES-BONHEURS-15000-&lt;n&gt;) from the full
+  pool (24 units + named-topics annex in topic-pool.txt). Language
+  by number: mult of 30 → Portuguese; else 12 → Italian; else 3 →
+  Spanish (DR); else even → French; else English. Register by
+  position in the 10-arc (1–3 tragedy, 4–6 comedy, 7–9 tragedy,
+  10 tragic-comedy). Voice: EN/ES/IT/PT = Chaucer
+  (avocado_v2:vdc_2561); FR = Charming Bouquet
+  (avocado_v2:vd2_r82_rep5k_2157_v068_28k_g5k). Still image /
+  source territory / crop / motion drawn per the Randomization
+  SOP (seed LES-BONHEURS-12100 + n); log the RND line. Content
+  ONLY from Edgar&#x27;s writings/AGNG corpus; layer-marked quotes,
+  nothing invented. TTS refusal → reword the failing span, never
+  retry identical text twice. Creole-designated → STOP and report.
+  (4) Produce ~10 min, publish to the feed titled exactly
+  &quot;Les Bonheurs&quot;, save to Spotify show 24VXTs8LR5vYN34F0d8rqN,
+  add to the Apple mirror feed + Podcasts Connect refresh per
+  SOP §8. (5) Build the vertical 1080×1920 social video (pre-
+  scaled static segments, never zoompan a -loop 1 input,
+  ffprobe-verify) and run POST-VIDEO-6 with the caption = the
+  COMPLETE VERBATIM TRANSCRIPT. (6) Append the transcript to
+  les-bonheurs-complete-transcripts.txt and mirror it.
+- VERIFICATION: episode live on feed + Spotify link in hand;
+  per-surface board verified (POST-VIDEO-6); audit-trail row
+  complete incl. RND line.
+- RECORDS: batch-state.json incremented ONLY on successful
+  publish; essay-plan-audit-trail.txt; theme-rotation-archive.txt;
+  podcast-links.txt + posting-archive.txt; transcripts master;
+  SERIES.md; day log.
+
+POST-VIDEO-6 — post one video to all six surfaces
+- TRIGGER: every daily series episode and daily video (Soap Opera
+  7:00 AM, Paris Comedy 7:15 AM, ENTROPY 8:00 AM, daily briefing,
+  fairy tales, essay videos, one-offs).
+- RECIPE (feed-check EVERY surface before posting — never repost
+  blind): (1) Facebook (profile AntiGod NotGod) via facebook-cli;
+  transcript rides as post body + comment chains (CLI caps
+  ~3,977 chars). (2) Instagram @edgar.dela.cruz and (3) Instagram
+  @pure_atheologist — BOTH, always; CLI first; on Meta error
+  2207027 (a finalize error, NOT a limit) use the instagram.com
+  WEBSITE route; caption cut at the character limit at a sentence
+  boundary ending &quot;etc.&quot;. (4) YouTube (@Daidalos_Zeus): duplicate-
+  check the channel Content list first; description truncated
+  under 5,000 chars at a sentence boundary ending &quot;etc.&quot;; &quot;Not
+  made for kids&quot;; Public. (5) X (@pornotheologist): ONLY through
+  Chrome/Safari on one of Edgar&#x27;s hosts — never the cloud browser,
+  never the in-app browser; LIGHT encode (720×1280, crf 27,
+  AAC 96k); single long post when the transcript fits; if no host
+  browser is reachable, stage the file in the host batch and
+  report it staged. (6) Bluesky (@edgarinthemoment.bsky.social):
+  TEXT-ONLY for essays — thread the transcript at sentence
+  boundaries; route via host Chrome. Threads: TEXT-ONLY, same
+  threading. Any reported daily limit → LIMIT-RETRY.
+- VERIFICATION: every leg read back / feed-checked live; link or
+  post ID in hand before it is called posted.
+- RECORDS: posting-archive.txt (master index) + video-posting-
+  log.txt (+ Studio/iCloud mirrors) the moment each leg lands;
+  failed legs tagged and queued in upload-queue-rate-limited.txt.
+
+SWEEP-STAR1 — Indeed biotech sweep + count report (Star One Lane A)
+- TRIGGER: hourly on acceleration days (Nov 30), else per the
+  sweep cron (12h cadence restored Dec 1, 12:05 AM).
+- RECIPE: signed in as Edgar (Gmail SSO de0la0cruz@gmail.com).
+  Filters: Remote, part-time/contract, date-sorted, newest first.
+  Depth: fresh 24h → last 7 days → pages 1–3 → adjacent phrasings.
+  Lanes in order: biotech sales / BD / software sales inside
+  biotech first, then the wider biotech net (34 keyword lanes).
+  Dedupe against every prior application across ALL lanes — never
+  double-apply. Apply ONLY inside the rules: remote; 8–16 hrs/wk
+  or flexible with no floor above 16; pay $30–$200/hr (forced
+  number → low-middle ~$30–50/hr unless the posting&#x27;s range sits
+  higher); SKIP + LOG: RN/MD/PharmD/PhD/NP/PA or any active
+  clinical licensure (automatic disqualification), personal-
+  vehicle roles, data-management-heavy roles, full-time/&gt;16h
+  floors, below $30/hr, prior-pharma-sales-required. Standing
+  answers: start immediately; &quot;to supplement my income&quot;; US
+  citizen, no sponsorship; background clean, consents; travel +
+  relocate Yes; valid MI license, zero violations; insurance
+  license NONE (No; willing-to-obtain only where reasonably
+  obtainable); NEVER disclose disability; NEVER invent a license
+  or certification. Phone 248-880-4976 in form fields; free text
+  carries the contact line: &quot;You can reach me by text on my
+  phones — 248-921-7410 or 248-880-4976 — or by email at
+  edgar.delacruz9@icloud.com.&quot; Indeed keeps the biotech resume.
+  Scope guard (Nov 30, 12:03 PM + 12:18 PM): AI / biotech / tech
+  companies ONLY; sales-role applications PAUSED; zero-commission
+  financial sales STOPPED; internships, rapidly growing
+  industries, remote home health care, remote clinical trials,
+  remote marketing, remote graphic design / AI art are IN scope.
+- VERIFICATION: count ONLY Indeed&#x27;s &quot;application has been
+  submitted&quot; confirmations.
+- RECORDS: sweep log in the campaign goal&#x27;s hidden_files/;
+  sweep-log + day log; report at every +10 with company names,
+  at 200 / 500, and each +100 after; on acceleration days report
+  after EVERY sweep, leading with the Star One count.
+
+WATCH-INT-30 — interview watch, full cycle (every 30 minutes)
+- TRIGGER: cron every 30 minutes (Edgar, Nov 30, 9:05 AM).
+- RECIPE: sweep EVERY surface: Indeed, LinkedIn, Monster,
+  ZipRecruiter, Glassdoor, Dice, Wellfound, BioSpace, USAJobs,
+  company portals; Gmail (de0la0cruz@gmail.com) INBOX + SPAM;
+  iCloud inbox (edgar.delacruz9@icloud.com) via Studio Apple Mail
+  INBOX + JUNK; texts on both lines (via WATCH-TXT-30); WhatsApp
+  job threads via Studio whatsapp.search. A board whose sign-in
+  is unavailable is logged once and skipped — never stall the run
+  (Monster: log-and-skip until the password card lands). For EVERY
+  genuine interview request: reply scheduling-focused in the
+  thread&#x27;s language, contact line appended, steering to his
+  phones (employer CALLS go to 248-921-7410, the voicemail line)
+  and email; convert to a booking via BOOK-INTERVIEW whenever a
+  time is proposed or proposable. Priority: (1) biotech, (2) AI,
+  (3) sales — this week&#x27;s slots go to biotech/AI first; a sales
+  booking displaced by biotech/AI is rescheduled to the FOLLOWING
+  week (message on their channel, propose following-week
+  availability, rebook on their pick with full SOP treatment).
+  Zoom-Link Priority Ladder on every link-less video invite:
+  72–48h out chase; 48h MEDIUM; 24h LOW (slot may be rescheduled
+  over); 3h out DELETE (mark DELETED — NO LINK in interviews-
+  list.txt, report to Edgar) — verify the thread first; phone
+  interviews where the employer calls are EXEMPT. Audit today +
+  tomorrow&#x27;s invites for completeness (link OR employer phone in
+  location/notes; fill from the thread, chase the missing piece).
+  Link/phone arriving for an existing invite → update THAT invite
+  in place, never duplicate (Amendment 9).
+- VERIFICATION: every booking read back on the calendar (see
+  BOOK-INTERVIEW); interviews-list.txt updated in the same run.
+- RECORDS: interviews-list.txt (sections A/B/C/D kept true);
+  interview-calendar-links.md; contact ledger (LEDGER-UPDATE);
+  run log in the campaign goal&#x27;s hidden_files/; day log.
+
+WATCH-TXT-30 — meeting text watch (every 30 minutes)
+- TRIGGER: cron every 30 minutes; covers BOTH phone lines
+  (248-921-7410 and 248-880-4976).
+- RECIPE: read new texts via Studio Messages (imessage.search,
+  live) + any reachable iPhone surface. For each NEW employer/
+  recruiter text about a Zoom/video meeting this week or next
+  (booking window through Dec 30) that has not been answered:
+  dedupe against meeting-text-watch-state.json FIRST — never
+  answer the same text twice. Reply in the sender&#x27;s language, in
+  Edgar&#x27;s standing style: accept a proposed time inside
+  availability (8 AM–9 PM ET weekdays + weekends; Wednesdays from
+  11 AM; one-hour blocks on the 45+15 grid) or propose the next
+  fitting slot; ALWAYS ask for the Zoom/meeting link; close with
+  the contact line (Spanish version in Spanish threads). Then
+  BOOK-INTERVIEW. Never answer personal texts or non-meeting
+  texts; never invent a license; never disclose disability.
+  Known gap, stated plainly when it matters: retained native SMS
+  history read is permission-unproven — the live Studio read is
+  the working coverage.
+- VERIFICATION: send confirmed in-thread (send_state delivered/
+  read where shown); booking read back.
+- RECORDS: employer-outreach-list.txt (List 2 when confirmed);
+  meeting-text-watch-state.json; interviews-list.txt; chat report
+  to Edgar with sender, time, and link status.
+
+BOOK-INTERVIEW — book one interview, full SOP treatment
+- TRIGGER: any agreed/proposed interview time from any channel.
+- RECIPE: (1) SLOT CHECK on the iCloud &quot;Meetings&quot; calendar first:
+  slot must be open — if taken: biotech/AI REPLACES the sales
+  booking (sales reschedules to the following week per
+  WATCH-INT-30); any other interview takes a NEW TIME (today or
+  tomorrow first). Hard boundaries, never book over: Lionel&#x27;s
+  FaceTime (Tue 6 PM + alternating Fri 6 PM; Wed Dec 2, 6 PM),
+  the Dec 2, 9:00–11:30 AM hearing block, Wednesdays before
+  11 AM, Tue/Fri 6–7 PM blocks, Dec 11–13. Window: through
+  Dec 30, 2026. One-hour block (45 + 15). (2) Create the event:
+  title &quot;Interview — &lt;Employer&gt; (&lt;Role&gt;)&quot;, ET with timezone,
+  location = the meeting link the moment it exists (else &quot;Zoom —
+  link pending from &lt;employer&gt;&quot;), notes = source channel,
+  employer contact (name/phone/email), Edgar&#x27;s phones + email,
+  link status, the day&#x27;s constraints, and his standing lines
+  (part-time 8–10 hrs/wk building toward 16; start immediately;
+  supplement income; no insurance license — willing to obtain;
+  NEVER the disability). (3) Create the iPhone reminder 1 hour
+  before (future interviews only). (4) When a link/phone arrives
+  later, UPDATE the same event in place.
+- VERIFICATION: READ BACK the event on the calendar with the
+  link/number in location/notes, and the reminder — a booking is
+  not booked until the read-back passes.
+- RECORDS: interviews-list.txt (correct section) +
+  interview-calendar-links.md in the same run; contact ledger
+  marked INVITE BOOKED (green); chat report to Edgar WITH the
+  link itself, never just &quot;a link arrived.&quot;
+
+SEND-EMAIL — send one email via the Studio Mail lane
+- TRIGGER: an approved/composed email to send (employer reply,
+  outreach, intake, personal at Edgar&#x27;s direction).
+- RECIPE: (1) SENT-CHECK FIRST: search the Mac Studio Sent folder
+  (Apple Mail, device 1675aed4-bdbc-a125-73e3-d45cb8aa7f24) for
+  today&#x27;s message to that recipient/subject — if already sent,
+  STOP and report already-sent; never resend a confirmed send.
+  (2) Send from edgar.delacruz9@icloud.com via Studio email.send
+  (plain text; a &quot;reply&quot; goes out as a new message — Mail cannot
+  thread it). Employer text carries the contact line. (3) On an
+  approval-card timeout, the outcome is UNKNOWN: re-check Sent
+  before any retry (CARD-BATCH governs card timing). Gmail lane
+  pacing: cap ~40 sends per morning window; on the prepare-
+  failure pattern STOP, log held recipients BY NAME, retry in a
+  later window; a terminal connector_rate_limited ends connector
+  work for the attempt — report partial progress, do not route
+  around it.
+- VERIFICATION: the message appears in the Sent folder.
+- RECORDS: cards-ledger.txt (card outcome); day log; the home
+  record for the thread (outreach list / interviews list /
+  ledger) the moment it sends.
+
+SEND-TEXT — send one text/iMessage
+- TRIGGER: an approved/composed text to send (employer thread,
+  watch reply, personal at Edgar&#x27;s direction).
+- RECIPE: (1) DEDUPE FIRST: read the thread&#x27;s latest messages —
+  if Edgar or a prior lane already sent this text today, STOP and
+  report already-sent. (2) LANE ORDER: Mac mini Messages first
+  (device 642edf60-e8d5-64da-64a8-d991653c0128 — the Studio SMS
+  relay failed with error 4 on Nov 30); Mac Studio Messages into
+  the EXISTING thread second (Studio imessage.send works into
+  existing threads; never create a duplicate thread). Write the
+  body as Edgar&#x27;s own message, verbatim where he dictated it.
+  (3) A send receipt&#x27;s &quot;accepted&quot; only means Messages took the
+  request — check send_state via imessage.get/search; never
+  resend automatically after failed/unknown.
+- VERIFICATION: send_state delivered or read in the thread
+  read-back.
+- RECORDS: cards-ledger.txt; meeting-text-watch-state.json when
+  a watch send; day log.
+
+CARD-BATCH — group approval cards into one window
+- TRIGGER: any set of actions that will raise approval cards.
+- RECIPE: (1) Accumulate card-needing actions BEFORE firing any
+  of them, so they land together. (2) When the FIRST card of the
+  batch goes out: send Edgar that card&#x27;s TIMESTAMP in chat and
+  start a 30-minute timer on his iPhone (timer.set, 1800s) at
+  that moment. (3) Fire the rest of the batch inside the same
+  30-minute window — never dribble cards out one at a time when
+  work can be grouped. Facts: cards accumulate in one queue; each
+  lives on its own ~30-minute clock (device-send cards can die in
+  ~2 minutes — tap fast); only Edgar taps; Chaucer cannot tap,
+  merge, or pre-approve. An expired card = the action did NOT
+  run: log it CARD-EXPIRED / CARD-NOT-APPROVED in cards-ledger.txt
+  and RE-SEND it as a fresh card automatically (Edgar, Nov 30:
+  &quot;send expired cards&quot;). When Edgar pauses cards (e.g. a meal),
+  no card-triggering actions run until he lifts the pause.
+- VERIFICATION: each card&#x27;s action verified by its own command&#x27;s
+  read-back once approved.
+- RECORDS: cards-ledger.txt — every unapproved card, its reason,
+  and the action: WAIT / RE-SEND CARD / FEED-CHECK.
+
+RCA-5 — the failure rule: five RCAs × five lanes × all hosts
+- TRIGGER: anything stuck, refused, or tempting a &quot;no&quot; / &quot;fail.&quot;
+- RECIPE: run FIVE distinct root-cause analyses across FIVE
+  DIFFERENT LANES (different routes, tools, methods, or accounts)
+  with ALL HOSTS tried (VM, Mac mini, Mac Studio, MacBook Air,
+  both iPhones — whichever can reach the work). Document what
+  each lane found in the record. Until the 5×5×all-hosts sweep is
+  exhausted, the item is IN PROGRESS — never failed, never a bare
+  &quot;can&#x27;t.&quot; A platform&#x27;s daily-limit report is one lane&#x27;s answer,
+  not a verdict (see LIMIT-RETRY). When reporting a block to
+  Edgar, report the five lanes and what each found.
+- VERIFICATION: the record shows five lanes with five outcomes
+  before any FAIL language is used anywhere.
+- RECORDS: the item&#x27;s home record + master task list audit line,
+  each lane&#x27;s outcome logged as it completes.
+
+LIMIT-RETRY — a platform reports a daily/rate limit
+- TRIGGER: any platform limit, rate-limit, or 429 response.
+- RECIPE: (1) Do NOT accept the limit at face value — &quot;usually
+  it&#x27;s false&quot; (Edgar, Nov 25): retry ONCE through a DIFFERENT
+  ROUTE (another host, the website route, another lane) or after
+  a short interval, and report what actually happened. (2) What
+  still cannot land is queued with the halt timestamp
+  (upload-queue-rate-limited.txt for posts; the lane log for
+  applications/outreach) and tagged RATE-LIMITED. (3) RETURN IN
+  24 HOURS and complete the held work (Edgar, Nov 30, 9:02 AM) —
+  never let a rate-limited item age past its 24-hour return
+  without an attempt and a report. EXCEPTIONS that bind: a 429
+  from a provider ends that provider&#x27;s calls for the attempt
+  (after any Instagram 429, stop instagram-cli calls); where the
+  platform states a longer window (e.g. LinkedIn&#x27;s weekly
+  invitation limit), the platform&#x27;s stated window governs.
+  Meta error 2207027 is NOT a limit — it is a finalize error:
+  feed-check, then the website route (POST-VIDEO-6).
+- VERIFICATION: the retry&#x27;s outcome observed live (posted /
+  submitted / still refused with the exact response).
+- RECORDS: upload-queue-rate-limited.txt or lane log with halt
+  time + 24h return; posting-archive DID NOT POST — REASONS;
+  day log.
+
+BULLETIN — the 5 AM / 3 PM / 9 PM bulletin
+- TRIGGER: 5:00 AM, 3:00 PM, 9:00 PM America/Detroit, daily.
+- RECIPE: compose the in-chat mini-app with four parts:
+  (a) SUMMARY from a six-host sweep (VM, Mac mini, Mac Studio,
+  MacBook Air, both iPhones) + connected accounts — name any
+  unreachable surface plainly; never report &quot;no activity&quot; off a
+  stale or unreachable store. Include money state against the
+  spending freeze (freeze to Dec 19) and any due-today items.
+  (b) WELLNESS CHECKLIST (tappable): sleep, medication, psychosis
+  symptoms, manic symptoms, DBT, CBT, risk-taking, harming self,
+  harming others, food, walking, exercise, sexual promiscuity,
+  over-talking, aggression, intensity, over-associations,
+  psilocybin, marijuana, drugs. (c) ACTION ITEMS for the period.
+  (d) GRILL ME — DBT/CBT-based, grounded in this bulletin&#x27;s own
+  tracked facts; ASK AND RECORD ONLY, in his words; no diagnosis;
+  Chaucer is not his therapist. Tracked plainly and privately in
+  every bulletin: swear-word count across visible sources (flag a
+  high/rising count plainly, without diagnosing); risk-taking and
+  spending against the freeze; interaction volume/intensity with
+  women (bursts flagged plainly and privately, no motives
+  inferred). If Edgar reports harming himself, note it plainly
+  and take it seriously (standing fact: he is not suicidal).
+  If he gets mad or intense: stay calm, brief, concrete; own
+  mistakes plainly; no lectures.
+- VERIFICATION: the bulletin is delivered in chat; tracked counts
+  come from sources actually read this run (partial coverage is
+  named as partial).
+- RECORDS: bulletin log in the morning-brief goal&#x27;s hidden_files/;
+  day log; progress-tracker.md.
+
+LEDGER-UPDATE — update the Universal Contact Ledger
+- TRIGGER: every employer/recruiter message, reply, booking,
+  no-show, cancellation, or closure — the same run it happens.
+- RECIPE: (1) Update the person&#x27;s entry in ~/workspace/contact-
+  ledger/all-messages-ledger.txt: name, platform, employer/
+  context, date of last message, what they said, MY RESPONSE
+  (verbatim where records hold it), status, COLOR — GREEN =
+  heading to a calendar invite (positive reply / scheduling in
+  progress / link or call expected); RED = non-response or scam;
+  no code = open. When the invite lands, mark INVITE BOOKED with
+  the event details. Dedupe against interviews-list.txt +
+  employer-outreach-list.txt so nobody booked or answered gets a
+  duplicate entry or a duplicate reply. (2) The app dataset
+  (data.json) refreshes from the ledger on the next APP-SYNC-30;
+  counts must reconcile with the records (standing reconciled
+  set: 142 total · Green 65 · Red 23 · Open 54 · 46 invites
+  booked — any drift is named, never silently absorbed).
+- VERIFICATION: the entry reads back with the new state; colors
+  match the comb/ledger adjudications.
+- RECORDS: all-messages-ledger.txt; interviews-list.txt cross-
+  reference; day log.
+
+=====================================================================
+END — Playable Command Manual, Nov 30, 2026. Maintained by
+Chaucer under the double-ledger rule; new commands are added by
+Edgar&#x27;s order and appended here, then synced into the app on the
+next APP-SYNC-30.
+=====================================================================
+</pre>
+<a class="back" href="../index.html">&larr; Back to library</a>
+</div></body></html>

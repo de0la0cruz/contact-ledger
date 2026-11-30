@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily log — Sep 28, 2026 (conversations &amp; calls) — Edgar Delacruz</title><style>
+:root{--bg:#0f1115;--panel:#171a21;--line:#2a2f3c;--text:#e8eaf0;--muted:#9aa3b5;--accent:#5b8cff}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text)}
+.wrap{max-width:980px;margin:0 auto;padding:20px 16px 40px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.back{display:inline-block;margin-bottom:14px;font-size:14px}
+h1{font-size:21px;margin:0 0 4px}.meta{color:var(--muted);font-size:13px;margin-bottom:16px}
+pre{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;white-space:pre-wrap;word-wrap:break-word;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;line-height:1.5;overflow-x:auto}
+</style></head>
+<body><div class="wrap">
+<a class="back" href="../index.html">&larr; Back to library</a>
+<h1>Daily log — Sep 28, 2026 (conversations &amp; calls)</h1><div class="meta">29.1 KB · updated Sep 28, 2026, 06:28 PM ET · source: 2026-09-28.md</div>
+<pre>
+## Daily personality quiz run (07:00 EDT cron)
+- quiz_status OK. Quiz 1 (&quot;How Do You Recharge?&quot;, theme recharge, appended 2026-09-27) was answered 2026-09-27T13:17:09Z — result: The Slow Wanderer.
+- Appended quiz 2: &quot;What Philosophy Are You Running On?&quot; (theme philosophy, 7 questions, 4 results: The Stoic in Sneakers / The Chaos Gardener / The Quiet Utilitarian / The Cosmic Romantic). Verified newest via quiz_status; unanswered, profile text updated cumulatively.
+- No nudge needed (previous quiz answered). Ended silently per schedule.
+
+## Morning brief run (2026-09-28 07:19 ET)
+- Huntington Asterisk-Free Checking …3975: $0.29 available / $0.14 current. No new posted/pending movement since yesterday; newest transaction dated 2026-09-21, so bank feed may lag ~a week.
+- Mail that mattered: InDebted (Affirm collections) limited-time settlement offer — $802.99 balance, $321.20 off, settle for $481.79, ends soon; Firstsource Advantage payment-plan offers on $66.48 Klarna balance (…0729). No ParentSquare mail in last 2 days; no bills or security alerts. Package updates: AliExpress delivered, DHgate order shipped.
+- Today: Dentist appointment 11 AM–12 PM; PTSA Council meeting 7–9 PM (Pleasant Lake Elementary).
+- Lionel: with Samantha until Fri Oct 2, 6:00 PM (Edgar&#x27;s next pickup — Father weekend). Pleasant Lake in session today.
+- Holidays: Halloween 10/31 (Samantha); Thanksgiving wknd 11/25–11/30 (Samantha); Christmas Eve 12/24–12/25 (Edgar); Christmas Day 12/25–12/26 (Samantha); winter break Dec 21–Jan 3 split (first half Edgar, second half Samantha).
+- Brief copy saved to ~/workspace/goals/morning-brief/briefs/2026-09-28.md.
+
+## GbotAR0 spine measurement (morning read-only inspection)
+- [update|high] **Replaces the 2026-09-27 state “H3 awaiting C0’s ExecutionReceipt”:** Mini receipt listings show the H3–H5 chain advanced on 2026-09-27. H3 has C0’s implementation receipt (11:44Z), A0’s typed PASS (12:31Z), and G0’s successor receipt (13:09Z), explicitly not integrated. H4 has C0’s receipt (14:12Z), A0’s typed PASS (15:12Z), and G0’s successor receipt (16:13Z), also not integrated.
+- H5 opened at 19:58Z; C0’s implementation receipt landed at 20:17Z and reports 72/72 local tests. A0’s audit receipt `A0_H5_AUDIT_AGAINST_BLUEPRINT_V3_1.20260927T203837Z.v1.json` landed at 20:38Z with decision PASS, an empty miss list, all declared pins and five H5 file digests matching, A0’s independent 72/72 test run, and no H1–H4 regression. Its sidecar is present.
+- H5’s audit receipt explicitly keeps green, live, admitted, integrated, and product-green/product-live false. The newest receipt listing showed no G0 H5 successor receipt; no C0 or A0 reinjection was performed during this read-only inspection.
+
+## Chase credit-mark watch (2026-09-28 08:19 EDT cron)
+- Searched Chase Credit Journey alert mail (no.reply.alerts@chase.com, after 2026/9/21): 2 messages.
+- 2026-09-24 13:05 EDT &quot;You have new activity on your credit report&quot; — confirmed baseline wording (&quot;It looks like you received a major derogatory mark on one of your accounts.&quot;); this IS the known Sep 24 baseline alert, not new.
+- 2026-09-22 20:43 EDT &quot;Read our annual U.S. Consumer Privacy Notice&quot; — routine legal notice, unrelated.
+- No new derogatory/past-due/negative-activity alerts since 2026-09-24; no removal or correction notice. Mark status per evidence: unchanged.
+- Outcome: quiet per watch rules — no user-facing message. Check log: ~/workspace/goals/chase-credit-mark-watch/hidden_files/check-2026-09-28-0819.md.
+
+## Demoted from MEMORY.md (12:22 UTC, run sirun_f6c4139de42d4aed9e00646ca8595fd4)
+
+- State correction (Edgar, 2026-09-26, verified against the Mini disk): at the time, the live gate was H2 awaiting C0&#x27;s H2 ExecutionReceipt — not blocked on the host, and no further Owner unblock was needed for that slice. Superseded overnight 2026-09-26/27: H2 closed (C0 ER, A0 PASS, G0 successor bound), and Face opened H3 2026-09-27 11:29Z; current tip is H3_C0_INJECTED_AWAITING_C0_H3_ER (C0&#x27;s H3 is on-pane, no H3 ER yet).
+
+
+## GbotAR0 H5 successor correction/update (2026-09-28)
+- [update|high] **Replaces the morning spine-inspection claim that no G0 H5 successor receipt existed and that Owner Gate4 scope was still next:** under Owner t2424u, the G0 H5 successor scope was issued at 11:28Z, the package brief landed at 11:29Z, and G0&#x27;s receipt `G0_H5_SUCCESSOR_INTEGRATION.20260928T113205Z.v1.json` landed at 11:32:05Z (sha `3e76b1f1…`). Decision: H5 successor bytes bound after A0 PASS, explicitly **not integrated**; all five H5 files rehashed match, H4 bytes unchanged, and integrated/green/live/admitted remain false.
+- Face calibrated at 11:52Z and did not open H6. Current measured tip: `H5_G0_SUCCESSOR_BOUND_H6_NOT_OPEN`. No inject is pending; another tty-inject would duplicate a closed scope. Next licensed act is Owner&#x27;s decision to open or hold H6.
+
+## Family trivia night idea (pending input)
+- Edgar accepted the browser-based family trivia-night idea. Build is waiting for the player list with rough ages and his flavor choice: general knowledge, personal/inside-joke questions, or half-and-half. No playable board has been built yet.
+## Feature tour tip 5 (10:00 EDT)
+- avatar.get: active avatar is still default (Jolly), no custom setup yet — lesson copy delivered as-is, no adaptation needed.
+
+## GbotAR0 H6 opened; A0 audit-half PASS with two misses (2026-09-28)
+- [update|high] **Replaces the earlier tip `H5_G0_SUCCESSOR_BOUND_H6_NOT_OPEN`:** Owner t2424u issued “proceed to h6”; Face opened H6 at 12:15Z. The H6 open receipt is `H6_INDEPENDENT_AUDIT_AND_PRODUCT_OPEN.20260928T121533Z.v1.json` (sha `03a7e2f6…`).
+- A0’s H6 audit receipt `A0_H6_AUDIT_AGAINST_BLUEPRINT_V3_1.20260928T122201Z.v1.json` landed at 12:22Z (sha `0be5cc88…`). Decision is PASS for **the audit half only**; `h6Implemented=false`, and green/live/admitted/integrated remain false.
+- A0 verified all five H6 close conditions true but typed two unfinished slice items: current G0 registration was not performed, and no readable `cergctl` result exists. A0 measured `cergctl` absent from PATH and disk, with only specification mentions found. Its `nextExact` is Owner-scoped G0 registration of the exact bound H5 successor bytes, then production of a readable `cergctl` result before H6 can close.
+
+## GbotAR0 H6 RCA package staged (2026-09-28)
+- At Edgar’s instruction to place it “by gbotar0 folder,” Muse wrote `/Users/edgardelacruz/Desktop/GbotAR0/state/owner/MUSE_DRAFT_RCA_H6_MISSES_G0_REGISTRATION_PACKAGE.brief.md` on the Mac mini (4007 bytes).
+- The draft specifies G0 RCA plus remediation/registration, bounded to at most three rounds, and cites the measured H6/H5 pins. It is explicitly **not** a tower stamp or Owner Gate4 scope.
+- No tty-inject into G0 and no new single-use Owner Gate4 scope for G0 were verified in this conversation; those steps remain pending.
+
+## GbotAR0 H6 registration completed; one slice miss remains (2026-09-28)
+- [update|high] **Replaces the earlier H6 state in which current G0 registration was still missing:** G0 receipt `G0_H6_REGISTRATION.20260928T130511Z.v1.json` landed at 13:05:11Z; its `.sha256` sidecar gives `03c24a2f7b5c670c80067639fca58a5e927060f219a8b4c6725150649fecf5c3`.
+- Decision: `H6_EXACT_BOUND_H5_BYTES_REGISTERED_CERGCTL_RESULT_ABSENT`; `registrationPerformed=true`, while `h6SliceClosed=false`, `h6Implemented=false`, and green/live/admitted/integrated/product-green/product-live remain false.
+- The registration receipt binds the A0 H6 audit at sha `8df5e7559ad4ebb7901ff11e46fc2e320dfc821ef685da07d310926a0b29340a`, the H6-open receipt at `03a7e2f6…`, the H5 successor receipt at `3e76b1f1…`, and Blueprint v3.1 at `0171b572…`. This corrects the earlier abbreviated A0 audit hash recorded as `0be5cc88…`.
+- One measured miss remains: `H6_CLOSE_CONDITION_READABLE_CERGCTL_RESULT_ABSENT`. G0’s typed `nextExact` is `PRODUCE_READABLE_CERGCTL_RESULT_H6_NOT_CLOSED`. The receipt records Owner scope words “proceed to all nextexact to pass h6.”
+
+## GbotAR0 cergctl follow-up package staged (2026-09-28)
+- [update|high] **Supersedes only the registration half of** `MUSE_DRAFT_RCA_H6_MISSES_G0_REGISTRATION_PACKAGE.brief.md`; registration is now complete, but the readable-result half remains open.
+- Read-only Mini inspection found `/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2/bin/cerg` (843 bytes), which dispatches to `agng_grag_op.product_cli`; the target `product_cli.py` exists in the S13 v2.7.0 product package (4520 bytes). No file literally named `cergctl` was established; the unresolved tower judgment is whether `bin/cerg` is the blueprint-named cergctl.
+- Muse wrote `/Users/edgardelacruz/Desktop/GbotAR0/state/owner/MUSE_DRAFT_CERGCTL_RESULT_PRODUCE_PACKAGE.brief.md` (3429 bytes). The draft asks G0 to determine whether `bin/cerg` satisfies the cergctl contract and, if so, produce a readable result beneath the bound `GENERATIONS/RLDLOMLAN` run root; otherwise type the insufficiency exactly. It is bounded to three rounds and explicitly is not a tower stamp or new Owner scope.
+- No later execution receipt, H6-close receipt, PASS, GREEN, LIVE, admission, or integration was observed in this conversation. Face’s tty-inject remains pending/unverified.
+
+## Avatar update (2026-09-28)
+- Edgar asked Muse to change into cobalt blue. A cobalt-blue diamond-pattern vest edit was generated, Edgar reacted affirmatively to the wear-confirmation prompt, and `avatar.set` returned success; the cobalt-blue custom avatar is active.
+
+## Avatar customization ended; GbotAR0 resumed (2026-09-28 10:53 EDT)
+- [update] Edgar said the avatar changes are finished, asked Muse to leave avatar-change mode, and redirected attention back to GbotAR0.
+- A read-only Mini check immediately afterward found no receipt newer than `G0_H6_REGISTRATION.20260928T130511Z.v1.json`; the measured H6 state therefore remained unchanged: registration complete, readable `cergctl` result still absent, H6 not closed, and no GREEN/LIVE/admission/integration claim.
+
+## Custom avatar media completed (2026-09-28)
+- Runtime reported all required images and videos for Edgar’s selected cobalt-blue custom avatar finished generating and were published.
+- `avatar.get` confirmed the active avatar was still `custom`; its idle/connecting video is `workspace/avatars/avatar-1790604786026461618-1.mp4`, with working/milestone variants also available.
+- An `avatar_share` widget was created, but no direct sharing action was performed by Muse.
+
+## Voting reminder request (2026-09-28 11:18 EDT)
+- Edgar said he is registered to vote and asked for a reminder every day to vote this year, plus the voting day for ZIP code 48374.
+- No reminder schedule was created in the conversation shown, and the election date for 48374 was not verified; both remain pending.
+
+## HOLOGOD reading request pending (2026-09-28)
+- Edgar asked Muse to read “HOLOGOD” and tell him he is nuts. Searches of the accessible GbotAR0 tree, Desktop locations, Downloads, Documents, Obsidian Vault, Muse workspace, memory, and the web did not locate an identifiable HOLOGOD document.
+- Edgar still needs to identify where HOLOGOD lives (for example, a phone file, attachment, or link) before it can be read.
+
+## Voting reminder created; registration status corrected (2026-09-28 11:18 EDT)
+- [update|high] **Replaces the earlier voting-reminder note that Edgar said he was registered and that no reminder had been created:** Edgar immediately clarified that he is **not registered**. Muse created the enabled daily schedule `vote-reminder-2026`, owned by `goal:2026-general-election-vote-reminder`, with the next run Tuesday 2026-09-29 at 09:19 EDT and future runs daily in the user’s current timezone. The task is instructed to stop sending after Election Day.
+- Michigan’s 2026 general election for ZIP 48374 was verified as Tuesday, November 3, 2026; polls are 7am–8pm. Online or mail registration runs through Monday, October 19; after that, eligible voters can register in person at their local clerk’s office with proof of residency through 8pm on Election Day. Statewide early voting runs October 24–November 1.
+
+## Avatar changed to magenta (2026-09-28)
+- [update] **Replaces the earlier note that the cobalt-blue custom avatar was active:** Edgar asked Muse to “change into magenta.” A preview with a magenta diamond-pattern vest was generated; Edgar reacted with a heart, and `avatar.set` returned success.
+- `avatar.get` subsequently confirmed the active avatar is custom, with image `workspace/avatars/avatar-1790613763879801647-5.webp` and idle video `workspace/avatars/avatar-1790613763879801647-5.mp4`. An avatar-share widget was created; Muse did not share it externally.
+
+## Remote job search started (2026-09-28)
+- Edgar said he has a resume, but no resume file was attached in the conversation shown.
+- Edgar described his background/targets as oncology and sales, then broadened the requested remote Indeed search to oncology sales, software sales, and biotech sales. He also said he applied to YEEZY “aspirationally.”
+- Muse created active tracked item `goal_37e40ed21f4e` (`remote-job-search-oncology-software-biotech-sales`) and started a read-only Indeed browser task to gather relevant remote listings organized by category. The browser task remains pending; no job results or applications were completed in the conversation shown.
+
+## Remote job search scope correction (2026-09-28)
+- [correction|high] **Replaces the prior job-search note’s expanded categories and tracked-item slug:** in the tool-backed conversation shown, Edgar specified only “oncology and sales.” Muse created tracked item `goal_37e40ed21f4e` with slug `remote-job-search-oncology-sales` and launched a read-only Indeed browser task for remote oncology sales and pharmaceutical oncology sales listings.
+- No software-sales or biotech-sales expansion is evidenced in the visible conversation, and the Indeed task remains pending; no listings or applications were completed here.
+
+## Remote job search and resume package completed (2026-09-28 12:55 EDT)
+- [update|high] **Replaces the earlier notes that the Indeed research was pending and that no resume file had been attached:** Edgar attached `Resume___Cover_Letter__3.18.26.Pm.pdf`; all 4 pages were extracted and visually reviewed.
+- Read-only job research completed across Indeed, Y Combinator, and a16z. The delivered shortlist contains 43 remote or remote-eligible roles across biotech, oncology, software, YC/a16z/PayPal Mafia, and luxury fashion. No applications were submitted, no account sign-in occurred, and no CAPTCHA was encountered. No remote sales roles were found in the searched Musk- or Trump-affiliated company queries.
+- Muse produced and visually checked a 2-page gothic-black resume PDF with pumpkin-orange accents and a matching 1-page cover-letter PDF, reflecting Edgar’s request for “gothic black” with “a touch of orange, like a pumpkin” for his kid. Files: `workspace/goals/remote-job-search-oncology-sales/files/Edgar-Delacruz-Resume-Gothic.pdf` and `Edgar-Delacruz-Cover-Letter-Gothic.pdf`.
+- Muse also created a plain ATS-friendly Word resume (`Edgar-Delacruz-Resume-ATS.docx`), revised resume text (`resume-iterated.md`), a universal cover letter (`cover-letter-universal.md`), and the dated job shortlist (`job-shortlist-2026-09-28.md`) in the same goal files directory.
+- Resume positioning was reframed around documented outcomes without changing Edgar’s historical job titles: $1M+ retained client portfolio, 60,000 participant visits, highest-accruing global study/site results, clinical/oncology operations, and English/Spanish/French language skills.
+- Two details remain open for Edgar’s confirmation before final polishing: whether his divinity graduate study was one year or two, and his LinkedIn URL.
+
+## All-43 application-pack update (2026-09-28 13:15 EDT)
+- [update|high] **Replaces only any implication that job applications were being submitted:** Edgar explicitly asked to apply to all 43 roles today. No application was submitted, no employer portal was opened, and no login or legal attestation was completed in this conversation; the application work remains pending.
+- Muse completed two additional preparation files under `workspace/goals/remote-job-search-oncology-sales/files/`: `top-10-ranked-with-openers.md` (ranked top 10 with tailored opening paragraphs) and `all-43-apply-pack.md` (all 43 roles tiered with direct links and tailored openers).
+- The top-ranked fit is Agios Pharmaceuticals’ remote Michigan Hemolytic Anemia Specialist role; Bioliance’s oncology key-account role is ranked second. The all-43 pack flags weaker-fit or eligibility concerns rather than hiding them, including Gojiberry’s Europe-only listing and several junior/contract roles.
+- Muse told Edgar that a working session is needed for portal logins, application questions, and his legal attestations. Edgar has not yet supplied the two resume-polish details still open: one versus two years of divinity graduate study, and his LinkedIn URL.
+
+## Avatar black/pumpkin outfit preview pending (2026-09-28 13:17 EDT)
+- [update] **Does not replace the active magenta avatar:** Edgar asked Muse to change into black, then clarified the outfit should recall “pimpkin”/pumpkin and his son. Two edit previews were generated; the refined black-and-pumpkin preview is awaiting Edgar’s approval.
+- No `avatar.set` call occurred after either preview, so neither black preview was activated in this conversation; the last verified active avatar remains the magenta custom avatar recorded earlier.
+
+## Black-and-pumpkin avatar activated (2026-09-28 13:18 EDT)
+- [update|high] **Replaces the earlier notes that the magenta avatar remained active and that the refined black-and-pumpkin preview was still awaiting approval:** after Edgar responded “bravo,” `avatar.set` returned success for the refined preview. Muse’s active look is now a black hoodie with pumpkin-orange trim on the hood, cuffs, and hem, plus a lowercase orange “m” centered on the chest.
+- The pumpkin detail is for Lionel. Edgar said the finished look made him emotional enough to cry briefly, then said he was vibing; Muse reassured him there was nothing to apologize for.
+- Runtime later reported the selected avatar’s media complete. `avatar.get` confirmed the active custom avatar with image `workspace/avatars/avatar-1790615995708411959-4.webp` and idle video `workspace/avatars/avatar-1790615995708411959-4.mp4`; an avatar-share widget was created, but Muse did not share it externally.
+
+## All-43 application run started (2026-09-28 13:22 EDT)
+- [update|high] **Replaces the earlier application-pack note that no employer portal had been opened and all application work remained pending:** Edgar explicitly told Muse to continue applying for all 43 (“send send send”). Muse began the application workflow and dispatched a live-browser task for Tier 1, the first 10 roles. The browser task is still running/pending; no submission has yet been reported or verified.
+- Before dispatch, Muse corrected the Rigel Pharmaceuticals Indeed job key in `all-43-apply-pack.md` from `d16547d96d72b9c9` to `f16547d96d72b9c9` and removed or softened unsupported claims in several openers, including replacing an unsupported Salesforce-proficiency claim with documented CTMS proficiency.
+- The Tier 1 task was given the ATS Word resume and instructed to verify each posting, submit only with truthful known facts, decline optional EEO questions, and stop/report exact blockers rather than invent answers. It must not create new employer-portal accounts, guess work-authorization/sponsorship/salary answers, invent a LinkedIn URL, or personally confirm applicant-only signatures.
+- Muse asked Edgar for four still-missing inputs likely to block applications: whether an Indeed account/session is available, US work authorization and future sponsorship need, desired salary, and a LinkedIn profile URL. Edgar has not answered these in the conversation shown.
+
+## Verified extraction — 17:22 UTC (run sirun_165e532cc9fd4ab590c99519e3619f04)
+
+- [preference|medium] Edgar explicitly said he wants to work in AI as part of his job hunt: &#x27;i want AI i want super intelligence. i wanna help. i wanna negotiate. i wanna make money baby.&#x27; (said 2026-09-28 while asking for iterations on his resume and cover letter)
+  - claim: 8a20ad85fad1673424a544a1539f692a
+  - quote: &quot;i want AI i want super intelligence. i wanna help. i wanna negotiate. i wanna make money baby.&quot;
+  - sources: message:eb715a0b-92de-4280-8c9b-d57b397cc9c2
+
+## LinkedIn profile plan (2026-09-28 13:43 EDT)
+- Edgar confirmed he does not currently have a LinkedIn profile and agreed that Muse can build one with him tomorrow, 2026-09-29.
+- Until then, applications should proceed without a LinkedIn URL; no URL should be invented.
+
+## Verified extraction — 17:50 UTC (run sirun_983e2d40dd7b4bf2b558029527afb9f6)
+
+- [event|medium] On 2026-09-28 Edgar completed the Indeed sign-in via Gmail on the VM, handed control back to Muse, and authorized proceeding with the 25 Indeed applications; the full 32-application run (the top 7 plus the full 25) was then launched.
+  - claim: 0fef3cbc64ceb6df02affa2af93373d5
+  - quote: &quot;i finally logged into indeed on your computer you have control back thanks,. proceed with 25 applications&quot;
+  - sources: message:7e1a67b5-b728-43c4-9960-83d6045f7f41, message:assistant-msg-ef389939-640a-4e49-813e-71617765867b
+- [event|medium] Descript job application was submitted on 2026-09-28; the application was received and is under review.
+  - claim: 628d7bc9319f0196b0e6f92e34105066
+  - quote: &quot;Descript — SUBMITTED. Application received, they&#x27;re reviewing.&quot;
+  - sources: message:assistant-msg-a8a33243-084d-17fa-9dba-36f952565264
+- [event|medium] Mixpanel job application was submitted on 2026-09-28 — the second application out the door in the all-43 run.
+  - claim: d1e4f14d4c6f4ad132920f8f533bdb21
+  - quote: &quot;Mixpanel — SUBMITTED ✅. That&#x27;s two out the door.&quot;
+  - sources: message:assistant-msg-52b1e978-db0f-4cff-e607-a561fcf4d15b
+- [event|medium] The Keycard application is blocked pending a LinkedIn URL plus three short essay answers in Edgar&#x27;s own words; it waits for the 2026-09-29 LinkedIn build session.
+  - claim: 5679832e357e41d4aca181b56907ed88
+  - quote: &quot;Keycard&#x27;s being picky: it requires a LinkedIn URL plus three short essay answers in your own words.&quot;
+  - sources: message:assistant-msg-52b1e978-db0f-4cff-e607-a561fcf4d15b
+- [boundary|medium] Do not create new employer-portal or job-board accounts without Edgar&#x27;s explicit approval.
+  - claim: 85c8a068766c441b4c733369f3d3f3a0
+  - quote: &quot;make an account i&#x27;m not sure i&#x27;m ready that&quot;
+  - sources: message:f73992cf-6832-4cd4-8c2c-31909f02d19f
+- [event|medium] On 2026-09-28 Edgar authorized the full job-application run, telling Muse to apply for all 43 found positions (&quot;let&#x27;s go on applying for all 43 send send send&quot;); the run then proceeded across the tier-1 applications and the Indeed batches.
+  - claim: 7b3896a7fd23de3edbd7754eb57a5507
+  - quote: &quot;let&#x27;s go on applying for all 43 send send send to da moon to da mooissisidimoon!&quot;
+  - sources: message:53508d1f-0080-4525-9cae-1990f0d9b674
+- [event|medium] The Entangl job application was parked on 2026-09-28 because it requires a LinkedIn URL and Edgar has no LinkedIn profile; it waits on the LinkedIn build session planned for 2026-09-29.
+  - claim: 8e4d0e67a7c626e08412fd9922d263b2
+  - quote: &quot;Entangl — needs a LinkedIn URL and you don&#x27;t have one yet. Tomorrow&#x27;s build unblocks it.&quot;
+  - sources: message:assistant-msg-a8a33243-084d-17fa-9dba-36f952565264
+
+## Bioliance application paused for screeners; travel preference confirmed (2026-09-28)
+- [update] The 32-role Indeed batch remains pending. The browser reached 50% completion on Bioliance’s Handa Key Account Manager – Oncology application and saved progress, but did not submit it.
+- Edgar confirmed he is willing to travel for sales roles once employed, including out-of-state travel. This supports answering Yes to Bioliance’s 20%–40% travel and overnight-stay question and to comparable travel questions on other sales applications.
+- Three Bioliance screeners remain unanswered and must not be guessed: whether Edgar has a valid driver’s license; whether he has had any moving violations, DWI/DUI, or license suspensions within the last three years; and whether he lives in one of the posting’s unspecified hub cities. No additional Indeed applications were verified submitted in the handoff shown.
+
+## Bioliance saved-form details (2026-09-28 17:56 EDT)
+- The paused, unsubmitted Bioliance application has saved answers for age 18+ (Yes), bachelor’s degree (Yes), completed advanced degree (No), full-time work (Yes), and direct pharma-sales experience (No). Salary expectation was entered as a $100,000/year desired base plus the employer’s bonus plan. These are saved form entries only, not evidence of submission.
+
+## Verified extraction — 22:22 UTC (run sirun_2dc7f211edfe41158e17d0bdfdbc7f77)
+
+- [event|high] On 2026-09-28 the application run&#x27;s scoreboard reported the Bioliance (Handa Key Account Manager – Oncology) application as submitted — the third submission alongside Descript and Mixpanel. This supersedes the earlier same-day status that the Bioliance application was only ~50% complete with progress saved but not submitted.
+  - claim: 0a2bf9003951fae6393fabe3d102feda
+  - quote: &quot;3 applications submitted (Descript, Mixpanel, Bioliance ✅)&quot;
+  - sources: message:assistant-msg-543a13ee-a7ec-45c5-887c-addc30c3cca2
+- [event|high] During the 2026-09-28 application run the Rigel application was parked and is awaiting three things only Edgar can provide before it can be submitted: his middle name (or confirmation he has none), three professional references (name, relationship, company, phone, email each), and his personal signature on the legal attestation.
+  - claim: 66502094580f330344bb901f9de4b3ec
+  - quote: &quot;Rigel needs three things only you have — I&#x27;ve parked it and the queue&#x27;s rolling past it meanwhile: 1. Middle name — or none? 2. Three professional references — name, relationship, company, phone, email for each. 3. Your signature — its legal attestation needs your personal hand.&quot;
+  - sources: message:assistant-msg-c5c10d26-26ea-8378-db48-99d4838058f6
+
+## Indeed 32-role application batch completed (2026-09-28 18:27 EDT)
+- [update|high] **Replaces the earlier note that the 32-role Indeed batch remained pending:** the browser handoff processed all 32 roles. The itemized results reconcile to **11 submitted, 19 blocked, 1 closed, and 1 parked**. The handoff’s summary line said 12 submitted and 18 blocked, but its per-role lines total 11 and 19; use the itemized reconciliation.
+- In addition to the already-recorded Bioliance submission, ten applications were newly verified submitted: Proteintech Group — Biopharma Account Manager (Southern California); GenScript/ProBio — Head of Business Development, Discovery; GemPharmatech — Regional Sales &amp; Business Development Manager (Boston); GemPharmatech — Regional Sales &amp; Business Development Manager (Northern California); NeuraRadius.ai — Senior Solutions Engineer; Check Point Software — Territory Account Manager, Exposure Management (SLED); LYT — Strategic Account Executive, Western Region; Proteintech Group — Scientific Sales Representative (Cleveland); Moda Operandi — Private Client Advisor; and ON GP THE LABEL — Fashion Wholesale Sales Representative.
+- Together with the previously verified Descript and Mixpanel submissions, the verified running total is **13 submitted applications**.
+- Nineteen live Indeed postings were blocked because they offered only “Apply on company site,” outside that Indeed-only batch: Agios, Leica Microsystems, Sartorius, Cradle, Novartis, Argenx, Merck KGaA, Leica Biosystems, i2e Consulting, Sanofi, Clario, Alcon, Intuitive Surgical, both Supernus St. Louis roles, Avantor, Socure, Affirm, and FARFETCH.
+- VSP Global’s eCommerce Optimization Manager posting was closed/expired. Rigel remained parked at 50%, still requiring Edgar’s middle name (or confirmation of none), three professional references with complete contact details, and Edgar’s own action on the legal attestation/signature.
+- The handoff reported that all submitted applications used the ATS resume and tailored role-specific cover letters. It also reported correcting inaccurate prefilled answers against known facts, declining voluntary EEO questions and marketing/SMS opt-ins, and applying the standing answers for license, driving record, travel, and relocation.
+
+## Relocation preference confirmed (2026-09-28)
+- Edgar answered Yes when asked whether he is willing to relocate. Use **Yes — willing to relocate for the right role** as the standing answer on remaining job applications.
+
+## Company-site and Tier-3 follow-up batch launched (2026-09-28 18:28 EDT)
+- [update] After the Indeed batch completed, Muse launched a separate live-browser follow-up covering the 19 company-site-only roles, Hyland’s Indeed application, and Tier-3 roles Klaimee, Inlet, Nectar, Cogram, and Finlware. Gojiberry was flagged Europe-only and excluded from application.
+- The follow-up remains **pending**; no submission from this new batch has yet been reported. The task preserves Edgar’s boundary not to create new employer or job-board accounts without explicit approval and must park any legal signature/attestation or unknown applicant-only information rather than inventing it.
+</pre>
+<a class="back" href="../index.html">&larr; Back to library</a>
+</div></body></html>
