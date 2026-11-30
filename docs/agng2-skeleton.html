@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AGNG 2 — Critical Skeleton — Edgar Delacruz</title><style>
+:root{--bg:#0f1115;--panel:#171a21;--line:#2a2f3c;--text:#e8eaf0;--muted:#9aa3b5;--accent:#5b8cff}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text)}
+.wrap{max-width:980px;margin:0 auto;padding:20px 16px 40px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.back{display:inline-block;margin-bottom:14px;font-size:14px}
+h1{font-size:21px;margin:0 0 4px}.meta{color:var(--muted);font-size:13px;margin-bottom:16px}
+pre{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;white-space:pre-wrap;word-wrap:break-word;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;line-height:1.5;overflow-x:auto}
+</style></head>
+<body><div class="wrap">
+<a class="back" href="../index.html">&larr; Back to library</a>
+<h1>AGNG 2 — Critical Skeleton</h1><div class="meta">19.1 KB · updated Nov 30, 2026, 03:59 PM ET · source: agng2-skeleton.md</div>
+<pre># AGNG 2 — Critical Skeleton
+
+Extracted read-only from Edgar&#x27;s Mac Studio, Nov 30, 2026. Sources are the actual files;
+nothing here is invented. Where a piece was searched for and not found, it says so.
+
+**Where the app lives (Studio):**
+- App root: `~/Desktop/agng2/agng2 Studio/` — monorepo `ag-ng-corpus-architect` v0.1.0 (pnpm 11, Node 24)
+- Live handshake worktree: `~/Desktop/openai-codex-execution-prompt-ag-ng-2/`
+- Relay/Face tree: `~/Desktop/GbotAR0/`
+- Design tip: S26 harness-membrane Blueprint **v3.1** (`WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/docs/`)
+
+**Status discipline (the files&#x27; own words):** v3.1 states on its face — *&quot;Not admitted, not
+integrated, not GREEN, not LIVE.&quot;* Both formal handshakes stand `T_NOT_SEALABLE`. The AEN
+chain has no validator key, no runtime state, and no finalized block. &quot;Documented in the
+skeleton&quot; below never means &quot;verified running.&quot;
+
+---
+
+## 1. Core structure
+
+### 1.1 Roles (the triad + Owner)
+| Role | Who | Seat |
+|---|---|---|
+| Owner | Edgar de la Cruz | decides by Owner stamps + typed receipts |
+| C0 | project lead — Codex/root, `MAIN_ARCHITECT_LIAISON` | handshake plan coordinator |
+| A0 | independent auditor | audits exact bytes; PASS is never self-claimed |
+| G0 | successor integrator — Grok side | sole durable writer gateway (MINI/G0) |
+| Face | tower / runner / chaser | GbotAR0 relay (`gbotar0` verbs) |
+| CUR0 | Cursor root | **dormant** until its handshake/custody repair is green |
+| Muse | `muse/` home inside GbotAR0 | read-only lane on the AGNG spine |
+
+### 1.2 Monorepo — apps
+| App | Package | Does |
+|---|---|---|
+| web | `@agng/web` | Next.js App Router UI — Corpus, Chat, Synthesize, Runs, Settings workspaces; `handshake-ops` route + handshake operations dashboard (twin tree) |
+| worker | `@agng/worker` | BullMQ worker — Dropbox sync, ingestion, indexing, synthesis, terminology reindex |
+| cloud-bridge | `@agng/cloud-bridge` | outbound-only local bridge: `pair`, `device-key`, `owner-tenant`, `supervisor` |
+| cloud-web | `@agng/cloud-web` | reduced member portal (Netlify); separate cloud-control track |
+
+### 1.3 Monorepo — packages (15)
+`shared` · `aen-config` · `aen-operator` · `aend-product-join-contract` ·
+`product-application-contract` · `program-effect-control` · `cloud-contracts` ·
+`cloud-db` (Drizzle, cloud track) · `continuity` (audit CLI, handshake continuity) ·
+`db` (Drizzle/Postgres) · `document-processing` · `dropbox` · `regex-ontology` ·
+`retrieval` · `ai`
+
+### 1.4 AEN root (`aen/`)
+Go node **`aend`** (CometBFT, Darwin/arm64 build) · `a2/` profile · `manifests/` ·
+`evidence/` · `release/` (reproducible release + scanner-evidence machinery).
+
+### 1.5 CERG-R(ASe)LDLOMLAN core (S26 harness-membrane, v3.1)
+```text
+cergctl freezes run / question / witnesses
+  -&gt; M01 exact source window (UTF8_BYTE offsets)
+  -&gt; five RASe terminals (same run, sealed together):
+       RESULT_REGISTRY · RESULT_EXCHANGE · RESULT_ASTSP · RESULT_SSE · RESULT_RASE_SPARK
+  -&gt; M04 context + optional segmentation candidates
+  -&gt; M02 / M03 candidate senses, arguments, proposed triples
+  -&gt; exact quote verifier + evidence-rank guard
+  -&gt; run-local immutable candidate / events
+  -&gt; membrane stages a create-once graph-projection candidate (membrane never MERGEs)
+  -&gt; G0 gateway: epoch, fence, writer lease, LinkML digest, exact input hashes,
+     idempotency, policy
+  -&gt; MINI/G0 commits the admitted snapshot / projection (sole durable writer)
+  -&gt; Neo4j bounded query template -&gt; re-open M01 source bytes
+  -&gt; M05 critique, one A0 audit, G0 registration -&gt; M07 lifecycle
+```
+M06 = resource admission: heavy phases run only on a current `ResourceAdmissionReceipt`;
+phases are exclusive leases (`OLLAMA_GENERATION xor MLX_DENSE xor SPARK_CATALYSIS xor
+MAINTENANCE_COMPACTION`). Span identity = full SHA-256 over the canonical tuple under
+domain separator `agng.passage-span.v1\0`.
+
+### 1.6 Stores
+| Store | Role |
+|---|---|
+| PostgreSQL 18.4 | metadata, ownership, revision, citation, provenance, audit (Drizzle) |
+| Redis 8.2.7 | BullMQ queues (appendonly, noeviction) |
+| Normalized storage dir | checksum-addressed Markdown bodies (tenant/version scoped) |
+| Dropbox | corpus source — never modified; write-back only to a configured output folder |
+| Neo4j | admitted topology — a **rebuildable projection**, not the custody ledger |
+| Delta Lake 3.3.x | **the selected (constitutional) ledger** — temporal processing history, via MINI/G0 |
+| LanceDB | vectors (topology stays in Neo4j) |
+| SQLite WAL `~/.cosmos-inbox/bus.db` | COSMOS bus, phase 2 (peek/consume atomicity) |
+
+---
+
+## 2. The synchronized handshake
+
+Two pairwise critical paths, run as predicate ladders, coordinated in
+`docs/operations/continuity/handshake-critical-path.live-plan.md`:
+**`CLAUDE_CODEX::HANDSHAKE` (C0–C9)** and **`GROK_CODEX::HANDSHAKE` (G0–G9)**, plus the
+G0–A0 handshake watch (`scripts/audit-g0-a0-handshake.mjs`, `pnpm handshake:watch`).
+
+### 2.1 The ladder (same order on both paths)
+```text
+ARCHITECT_CALIBRATION_COMPLETE            (C0/G0 — verified closed at generation 7)
+  -&gt; SOP_ROUNDTRIP_VERIFIED               (C1/G1 — source ready; live evidence missing)
+  -&gt; MIDFLIGHT_HANDOFF_ACCEPTED           (C2/G2 — missing)
+  -&gt; settled ACTIVE_ARCHITECT_ENABLED     (C3/G3 — missing)
+  -&gt; production proof-status lock receipt (C4/G4 — minted only after the enable settles)
+  -&gt; independent architect acknowledgment (C7/G5)
+  -&gt; independent executor acknowledgment  (C8/G6)
+  -&gt; participant-scoped durable seal      (—/G8; C9 participant receipt)
+  -&gt; exact-byte restart verification      (C9/G9)
+```
+
+### 2.2 Transport presence handshake — seq 101 (deployed; presence only, not a seal)
+```text
+GROK_LIAISON_L00  -- GROK_CODEX_LIVE_PRESENCE_HANDSHAKE --&gt;
+                    contentHash 228044117445b1b8296c79b5c28cfb85aa921ad0824eccbf19ead60cc3730cc7
+CODEX (root)      -- independently re-verify HEAD / tree / dirty / activation snapshot
+                  -- ACK on CODEX_MONITOR_ACK.last-message.txt
+                    ackSha256 5487ad424b487ea4eb64f95f235554f75719577a5e3316811604e1b38cd57518
+formal state after ACK:  T_NOT_SEALABLE on both paths · proof-status lock OPEN · 🟡 only
+```
+
+### 2.3 Synchronization law (how the handshake stays synchronized)
+- Every step is a **receipt**: evidence path + SHA-256/content hash + repo HEAD/tree + dirty state.
+- The liaison verifies the evidence, updates **only** the predicate rows it satisfies,
+  recomputes dependencies and the shortest safe next action.
+- **One writer per intersecting write set** (the &quot;pen&quot;); collisions are serialized or
+  rerouted — never two writers on one set.
+- Accepted evidence is reused unless its bytes or bindings changed; stale work is marked
+  superseded, never silently deleted. Fail-closed throughout: a failed calibration drive
+  preserves the generation and releases the integration lock.
+
+### 2.4 Three-root PEACH handshake / custody (the inbox-watcher roots)
+Each root (C0, G0, CUR0, …) must prove a **current, independently verified handshake** plus
+its custody/relational allocation — exact subject, fence/epoch, counterparty endpoint
+readback, verifier-attestation digests — before its PEACH inbox watcher may activate.
+Absent/expired/divergent proof ⇒ install only `DORMANT_AWAITING_CURRENT_HANDSHAKE_CUSTODY`.
+CUR0 remains dormant until `CUR0_THREE_ROOT_DUAL_ENDPOINT_HANDSHAKE_CUSTODY_REPAIR_v4` is
+green (activation path: `CUR0_THREE_ROOT_HANDSHAKE_PEACH_ACTIVATION_v3`). A PEACH receipt is
+transport only — `READY_FOR_ROOT_AGENT` is not semantic authorization.
+
+### 2.5 Lane synchronization — COSMOS Inbox Lens (see §6.1)
+Lanes stay synchronized by typed **capsules** between inboxes, not by shared drains:
+process-own / observe-others&#x27;-tops, idempotency key
+`sha256(source_message_id + link_type + target_id + capsule_type + effect_index)`,
+hop-limit 2 (max 3), max 8 capsules per `process()`, 120 s processing lease,
+k-of-n attestation gates before any unlock.
+
+---
+
+## 3. NPC servers
+
+**Not found on the Studio as of Nov 30, 2026.** Filename searches for &quot;NPC&quot; across the
+GbotAR0 tree (9,645 files), the AGNG2 tree (80,388 files), and the codex worktree returned
+no NPC server, service, or config — the only hit was a book text. The design&#x27;s actual
+server/node inventory is:
+
+| Server / node | Endpoint / seat | Role |
+|---|---|---|
+| `aend` (AEN node) | loopback only, one validator | CometBFT empty-block chain node (§6.2) |
+| `@agng/web` | `http://localhost:3000` (mock run) | owner application server |
+| `@agng/worker` | BullMQ consumer | sync / ingest / index / synthesis |
+| cloud-bridge supervisor | Mac-initiated, signed outbound HTTPS polling only | Phase 6B bridge; `CLOUD_BRIDGE_ENABLED=false` by default, fail-closed |
+| PostgreSQL 18.4 | `127.0.0.1:5432` (db `agng`) | docker-compose service |
+| Redis 8.2.7 | `127.0.0.1:6379` | docker-compose service |
+| Neo4j | Bolt `127.0.0.1:7687` | reached only through the G0 gateway; the membrane never holds Bolt |
+| Ollama | `127.0.0.1:11434` | loopback inference; one heavy phase at a time, after Spark stops |
+| COSMOS MCP server | local, every Agentastic lane (phase 2 — specified, not built) | `forum.*` tools; enforces `ERR_FOREIGN_INBOX` at the tool boundary |
+| Muse MCP bridge | `http://127.0.0.1:8787/muse/mcp` (Mini) + Tailscale `https://edgars-mac-mini.tail9ff217.ts.net/muse/mcp` | Cursor writes `TO_MUSE.txt`, Muse writes `FROM_MUSE.txt` (file channel, not a chat send); AGNG2 `gbotar0-bridge` MCP joins Cursor ↔ Face |
+| Agentastic host IPC | Unix socket JSON-RPC (`AGENTASTIC_SOCKET_PATH`) | lane/terminal control plane on the host |
+
+---
+
+## 4. Backend connections
+
+- **Dropbox** — OAuth code flow (`state` + PKCE S256, offline refresh tokens, authenticated
+  encryption), cursor synchronization, webhooks; source folders read-only, output folder
+  write-back after separate owner approval + read-back verification.
+- **OpenAI** — Responses API orchestration, vector stores, `file_search`, pre-search
+  authorization filters; deterministic mock adapters sit at the same typed boundaries.
+- **Phase 6B cloud plane** — Netlify (Identity / presentation / gateways, cloud-web sites)
+  + Supabase (mailbox / private staging; Gate G3 complete in a dedicated Free preview
+  project). Cloud migrations head `0008`, local head `0015`. Live gates G4–G8 remain open;
+  `STATUS: BLOCKED_INCOMPLETE` stands. The local owner app is authoritative and must stay
+  healthy with the extension absent, disabled, unpaired, or offline.
+- **GbotAR0 relay (Face)** — `gbotar0 route send` is **SPOOL_ONLY** (sent-to-inbox ≠
+  on-TTY); `sequence ir-tty --key IR…` owns both hops; `tty-inject` types the work TTY;
+  `write-inject` types the WRITE_RECEIPT and the lane writes the ExecutionReceipt.
+  RECEIVED ≠ DONE; only an ExecutionReceipt closes a hop.
+- **Symphony / OpenSymphony** — issue tracker as control plane: DAG of tasks with
+  `blocked_by` / successors, isolated per-issue workspaces, `WORKFLOW.md` as policy,
+  critical path as a first-class view; the Inbox Lens joins it by `thread_id == bd-### ==
+  issue id == critical-map locus`.
+- **Tailscale mesh** — peers named in the hop receipt schema: box `gbotar0-box`, mini
+  `edgars-mac-mini`, air `agng-aen-rpc`.
+
+---
+
+## 5. Scale SSH connections
+
+The scale-out transport is SSH/SCP over Tailscale between the box and the hosts, run from
+`GbotAR0/scripts/hop/`:
+
+| Piece | As documented |
+|---|---|
+| `scp-to-mini.sh` / `scp-from-mini.sh` | BatchMode scp to/from `edgardelacruz@100.127.206.115` (Mac mini Tailscale IP), `ConnectTimeout=15` |
+| `dayclose-pull-via-ssh.sh` | Fallback when CopyToBox flaps: pull `Desktop/GbotAR0-dayclose-mirror.tgz` via Tailscale scp → sha256 verify → apply (`box-apply-dayclose-mirror.sh`) → write `DAYCLOSE_PULL_RECEIPT.json` (`gbotar0.dayclose_box_mirror.pull/1.0`). Does not run close-day |
+| `tailscale-box-status.sh` | Probes tailscaled + socket + ping + ssh; hop mode = `copytobox`, or `tailscale-scp` when `FLAP.json` = `CU_FLAPPING`; emits `HOP.json` (`gbotar0.mini_hop/1.0`) |
+| Mirror refresh (GbotAR0 INDEX) | Dayclose merge works without rsync and stops on a failed embedded-shard apply; copy freshness requires a hash-pinned peer receipt — PULL metadata alone is not proof |
+
+**Hop law (verbatim from the status script):** *&quot;ListMachines green ≠ CopyToBox alive ·
+hop ≠ second writer · mirror-flap ≠ inject-liveness&quot;* — and the never-list: never invent
+GREEN, never put a 100.x address in public MCP, never make the box a second writer.
+Agentastic remote terminals additionally use a dedicated fast-lane SSH/RPC channel
+(COSMOS host research). Scaling is therefore: one writer (MINI/G0), hash-pinned mirror
+hops, receipt-verified pulls — scale by replication of evidence, not by adding writers.
+
+---
+
+## 6. The Cosmos ledger
+
+&quot;Cosmos&quot; names **three different things** in this design. They are not interchangeable.
+
+### 6.1 COSMOS Inbox Lens Protocol + COSMOS regex (mini AEN app layer)
+Package: `CERG-R(ASe)LDLOMLAN SOURCE/cosmos-inbox-protocol/` (v1.0.0, 2026-09-02).
+The inbox is the SOP: every lane owns an inbox + incoming slot on the Agentastic host;
+the COSMOS regex matcher tags messages against the critical map + work tree
+(confidence ≥ 0.82 auto-links; &lt; 0.70 stays unrelated — never invent topology).
+Processing your own message fires typed capsules (UNLOCK, PREDICATE_REQUEST, GATE_BALLOT,
+ATTEST_VOTE, DEPENDENT_NOTICE, MOVEMENT, HANDOFF, READ_RECEIPT, …) into other lanes&#x27;
+incoming. **Ledger:** step 12 of `process()` writes movement to the shared ledger —
+day-1 form: a JSONL ledger plus the `## COSMOS-IL FRONTIER` bulletin in MEMORIES.md
+(atomic append, instruction summaries only); phase 2: SQLite WAL `~/.cosmos-inbox/bus.db`.
+Schemas: `message.schema.json`, `capsule.schema.json`, `link.schema.json`.
+
+### 6.2 AEN — the Cosmos-stack chain (CometBFT)
+`aen/` + README: a **sovereign local devnet** on a CometBFT v1.0.1 node core
+(Cosmos SDK consensus family) — &quot;CometBFT-only empty-block application&quot;, canonical
+one-validator identity commitment, strict loopback wiring, owner-only runtime /
+signer-fencing contracts. The genesis-bound native-AGNG self-bond datum is an identity
+commitment only: no bank balance, no x/staking validator, no delegation, no spendable
+supply, no token-weighted voting. Cosmos SDK / Cosmos EVM / geth / IBC / wallets /
+precompiles / user-transaction clients must be proven **absent** in the D1A composition.
+Post-run attestation binds actual finalized empty/system blocks, literal route behavior,
+loopback socket inventory, restart, backup/restore, signer fencing, secret-scan evidence.
+Runtime paths are fixed under an owner-only root `&lt;R&gt;`: `config/genesis.json`,
+`config/node_key.json`, `config/priv_validator_key.json`, `data/priv_validator_state.json`,
+`data/aen-d1a-app-state.json`; anchor drift is polled every 100 ms and stops the node.
+**Label, verbatim:** `AGNG_SINGLE_OPERATOR_NON_BFT_DEVNET` — *&quot;not transactional,
+decentralized, BFT, public, bridged, or intended to carry external value.&quot;*
+**Status:** source checkpoint only. No validator key, runtime state, socket, or finalized
+block exists or is claimed; selecting `AGNG_AEN_PROFILE=local_devnet` fails closed before
+any process starts.
+
+### 6.3 What the chain is NOT — the constitutional ledger is Delta Lake
+Per Blueprint v3.1 §3/§11: *&quot;Delta Lake 3.3.x with Spark 3.5.7 is the selected ledger&quot;*
+for temporal processing history, written only through MINI/G0; Neo4j is a rebuildable
+projection and *&quot;is not the source filesystem, the Regular Expression Registry, or the
+custody ledger.&quot;* The PEACH watcher adds a **public-only hash-chained ledger** backlog
+with no-effect chain-anchor classification — anchors carry hashes only, never seeds,
+keys, tokens, or source bodies.
+
+**Verdict:** a Cosmos blockchain carrying transactions or value as the product ledger is
+**not in the design as of Nov 30, 2026**. What exists: Delta Lake as the constitutional
+ledger, the COSMOS inbox JSONL/MEMORIES ledger for lane movement, a hash-chained PEACH
+ledger with chain anchors, and the AEN CometBFT devnet as a source-only,
+transaction-disabled attestation chain.
+
+---
+
+## 7. Connection map
+
+```text
+                              OWNER (Edgar) — stamps, receipts
+                                   |
+        +--------------------------+---------------------------+
+        |                          |                           |
+   C0 / Codex root            A0 auditor                 G0 / Grok side
+   MAIN_ARCHITECT_LIAISON     independent audit          successor integrator
+        |                          |                           |
+        +-------- handshake ladders C0-C9 / G0-G9 -------------+
+        |        seq-101 presence + SHA-256 receipts           |
+        |        formal seals: T_NOT_SEALABLE                  |
+        v                                                      v
+   Face (GbotAR0 relay)  ==================&gt;  MINI / G0 GATEWAY (sole writer)
+   spool -&gt; ir-tty -&gt; TTY inject -&gt; ER        epoch · fence · writer lease
+                                                     |
+        +--------------------------------------------+----------------+
+        |                                            |                |
+   Neo4j (projection)                        Delta Lake 3.3.x    LanceDB (vectors)
+   Bolt 127.0.0.1:7687                       THE LEDGER          Spark 3.5.7 catalysis
+        |
+   CERG core: cergctl -&gt; M01 -&gt; RASe x5 -&gt; M04 -&gt; M02/M03 -&gt; membrane (stages only)
+              -&gt; M05 critique/A0 audit -&gt; M07 lifecycle   [M06 resource admission]
+
+   LANES (Agentastic worktrees)  &lt;-- COSMOS Inbox Lens --&gt;
+   own inbox (process) · foreign tops (peek) · capsules (typed, idempotent, hop&lt;=2)
+   ledger: JSONL + MEMORIES.md FRONTIER  ·  phase 2: MCP forum.* + SQLite bus.db
+
+   APP (ag-ng-corpus-architect)
+   @agng/web :3000  ·  @agng/worker (BullMQ)  ·  Postgres :5432  ·  Redis :6379
+   Dropbox (source, read-only)  ·  OpenAI Responses / vector stores
+   @agng/cloud-bridge --signed outbound HTTPS polling--&gt; Netlify + Supabase (Phase 6B)
+
+   HOSTS / SCALE
+   box (gbotar0-box) --SSH/SCP over Tailscale--&gt; mini (edgars-mac-mini, 100.127.206.115)
+   air (agng-aen-rpc) · Muse MCP bridge :8787/muse/mcp · dayclose mirror pulls (sha-pinned)
+
+   CHAIN (AEN)
+   aend — CometBFT v1.0.1, 1 validator, loopback, empty blocks, transactions DISABLED
+   AGNG_SINGLE_OPERATOR_NON_BFT_DEVNET — source-only; nothing finalized
+```
+
+---
+
+## 8. Source index (Studio paths)
+
+- Blueprint v3.1: `agng2/agng2 Studio/WORKFLOWS/agng-sector26-cerg-rase-harness-membrane-v1.0.0/docs/CERG_RASE_LDLOMLAN_HARNESS_MEMBRANE_INTEGRATION_BLUEPRINT.v3.1.md`
+- Handshake plan: `openai-codex-execution-prompt-ag-ng-2/docs/operations/continuity/handshake-critical-path.live-plan.md`
+- Seq-101 package: `openai-codex-execution-prompt-ag-ng-2/docs/operations/continuity/live-handshake-seq101/`
+- PEACH watcher: `…/REGEX CANON COMPLETE.20261126.v2/DESKTOP_FETCH_FULL/FETCHED_0400/WORKFLOWS/AGNG_ROOT_AGNOSTIC_PEACH_INBOX_WATCHER_v1_1/`
+- COSMOS protocol: `agng2/agng2 Studio/CERG-R(ASe)LDLOMLAN SOURCE/cosmos-inbox-protocol/` (README, PROTOCOL, COSMOS_REGEX, SYMPHONY_WIRING, HOST_RESEARCH, schemas)
+- App root docs: `agng2/agng2 Studio/README.md`, `package.json`, `docker-compose.yml`, `aen/README.md`
+- Relay: `GbotAR0/INDEX.md`, `GbotAR0/scripts/hop/` (scp-to-mini, scp-from-mini, dayclose-pull-via-ssh, tailscale-box-status)
+</pre>
+<a class="back" href="../index.html">&larr; Back to library</a>
+</div></body></html>
