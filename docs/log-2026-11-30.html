@@ -12,7 +12,7 @@ pre{background:var(--panel);border:1px solid var(--line);border-radius:10px;padd
 </style></head>
 <body><div class="wrap">
 <a class="back" href="../index.html">&larr; Back to library</a>
-<h1>Daily log — Nov 30, 2026 (conversations &amp; calls)</h1><div class="meta">1016.8 KB · updated Nov 30, 2026, 06:14 PM ET · source: 2026-11-30.md</div>
+<h1>Daily log — Nov 30, 2026 (conversations &amp; calls)</h1><div class="meta">1022.9 KB · updated Nov 30, 2026, 06:15 PM ET · source: 2026-11-30.md</div>
 <pre>
 ## Verified extraction — 00:00 UTC (run sirun_140ae3f90940418c9d255c55411c08e7)
 
@@ -3121,6 +3121,39 @@ Edgar asked: &quot;171+ how many extras after reading Oct 15 to present and base
 ## Items 56 + 57 — post-on-all execution + the never-delete rule (Nov 30, 2026, 6:09–6:10 PM ET)
 - ITEM 56 (Edgar, 6:09 PM: &quot;Post on all and all podcasts&quot;; tracked at his 6:10 PM order): Teddy Bear Briefing Ep 1 + Daily Briefing Ep 1 (Learning How to Live Finally) to all surfaces + all podcast outlets. Live at item time: Threads (both videos), Facebook (both), IG @edgar.dela.cruz (both), podcast feed + Spotify (both). In flight: X, Bluesky, IG @pure_atheologist, YouTube, Apple ingestion verification. Written into master-task-list.txt/.md + sop-modus-operandi.txt/.md (grep-verified ×1 each).
 - ITEM 57 — THE NEVER-DELETE RULE (Edgar, 6:10 PM, verbatim in the item): nothing is ever deleted from the master task list; only verified-complete items move — full text intact — to a COMPLETED FOLDER proximally within the app; refines Item 47&#x27;s check-off. Applied: the twins&#x27; &quot;FINISHED — checked off (☑)&quot; section renamed &quot;COMPLETED — the Completed folder (☑)&quot; in both master-task-list.txt (line 1930) and .md (line 1900), rule line updated to cite Items 47+57; app audit entries added (Items 56 + 57) and refreshboard fired on the master-task-list app; artifact.edit dispatched to establish/rename the app&#x27;s finished area as the &quot;Completed&quot; folder holding the finished entries (first: Task Zero — Apple Podcasts, status complete) with full text preserved.
+
+## Item 55 — Les Bonheurs RHIZOME PLAN of 15,000 (Edgar, Nov 30, 2026, 6:06 PM ET)
+- Ruling: releases are RHIZOMIC — not random (the Nov 30, 10:12 AM seeded draw is retired), not serial. All 15,000 planned in advance; every entry titled; releases numbered &quot;N of 15,000&quot; by plan number; release log guards duplicates/misses.
+- Built: ~/workspace/neopostmodernism-podcast/rhizome-plan/plan-15000.jsonl + plan-15000.csv (generator build-plan.py). Verified: 15,000 rows; numbers complete 1–15000 and unique; 15,000 unique titles; links valid (exactly 5 per entry, in-range, no self-links, no duplicates); 58 clusters (woven clusters 266–270 entries each; final-stretch clusters exactly 100 each: Verlaine 14701–14800, Why Rimbaud Quit 14801–14900, Rimbaud&#x27;s Ethiopian Poems — two voices 14901–15000); languages EN 5,000 / FR 5,000 / ES-DR 3,500 / IT 1,000 / PT 500 (exact precedence-rule arithmetic); BFS over links from the released set reaches all 15,000 nodes.
+- Release log: rhizome-plan/release-log.jsonl + .txt — 26 POSTED (entries 1–26 with episode/Spotify links + platform permalinks where on record) + 2 STANDALONE (The Vaginal Folds of Relativity EN; Les Plis vaginaux de la relativité — Partie 1 FR; not counted in the 15,000).
+- DEVIATION FROM THE ASSIGNMENT BRIEF, on evidence: brief said 25 published; the on-disk record shows 26 (Essay 26 — &quot;Les Pères de l&#x27;Église : ne fais pas de ta propre lumière une idole,&quot; French, Fathers of the Church — podcast-links.txt carries ep-f105b16a-4079-408e-be4a-ae629d6037d9 + Spotify 1bw3aIHVjiwG2d4VPxfvC7; theme-rotation-archive.txt last line records its Nov 30 production; transcripts master contains it). Plan/log therefore carry 26 released so the record never breaks.
+- Spec: SERIES.md — new governing RHIZOME PLAN section; RESPEC random-creation bullet amended RETIRED in place; Randomization SOP summary (D) amended. themes-15000.txt &quot;HOW EACH ESSAY IS CHOSEN&quot; rewritten to the rhizomic rule. randomization-sop.txt — SPEC CHANGED banner (surface draws A–C survive; topic draw + title-lead draw retired). batch-state.json selection rewritten; counters untouched.
+- Pipeline cron neopostmodernism-daily-lecture (30m): body updated in place via cron.update — STATE FIRST reads plan + release log; TOPIC paragraph replaced with the rhizome-frontier selection; RANDOMIZATION paragraph drops the topic/title draws (RND line now logs &quot;rhizome pick #&lt;n&gt; (&lt;cluster&gt;)&quot;); FINISH requires appending the release to release-log.jsonl + .txt in the same act. Verified in the saved definition (5 RHIZOME mentions; next run 6:23 PM ET).
+- Records: Item 55 written into master-task-list.txt/.md and sop-modus-operandi.txt/.md; Front 1 respec block in both master-list twins amended with the retirement note; the Nov 30 respec entries in both SOP twins carry the supersession marker.
+
+## Podcast completeness check — Teddy Bear Ep 1 + Daily Briefing Ep 1 (Nov 30, ~6:12 PM ET)
+Edgar&#x27;s order &quot;Post on all and all podcasts&quot; — verified end-to-end. FEED: both episodes PUBLISHED on the Les Bonheurs feed (Teddy catalog 3b14941c-7f84-4a15-abf6-3ac660efd3a5, listen ep-d723ea7a; Briefing published ep-c351e96f-988c-4680-b53b-02d56a965f21) — verified via podcast-helper manifest read (direct feed fetch from the VM is egress-blocked 403; the manifest governs). SPOTIFY: both LIVE + PLAYABLE, verified in the Spotify show listing via the Spotify API — Teddy https://open.spotify.com/episode/7JqXxJLJzhfXHiE5ZgTwrP (526.9s), Briefing https://open.spotify.com/episode/57lMYJuostZR2JdcjnRDRC (796.2s). APPLE: both APPLE-INGESTION-PENDING — the Apple show page (id6840618673, crawled Nov 30 23:12 UTC) carries 15 episodes (Essays 1–15 only), &quot;Updated 2026-11-29T22:35:00Z&quot; = last successful Apple ingestion observed; neither Nov 30 episode (nor Essays 16–26) has been ingested yet. Platform lag, not a failure; nothing was missing from the feed, so nothing needed re-publishing. Recorded in podcast-links.txt; the episode tracker&#x27;s Apple cells already carried the pending-refresh state.
+
+## Per-front count — pending vs complete (Nov 30, 2026, ~6:11 PM ET)
+
+Edgar asked: &quot;What&#x27;s the number pending and the number complete for each after search.&quot; Every one of the 255 audited master-list items was assigned to exactly one of his seven fronts. Method: list-proper entries by section of record (calibration: preamble 30 + Front 1 section 7 + Front 2 section 14 = 51; Janet Mathews = Front 3 bullet #20 → #71, matching the audit anchor); cross-referenced lines by primary object (Front 3&#x27;s Apple Card line + Front 5&#x27;s Money bullet → Front 7 Money, splitting the file&#x27;s combined Front 5 into Edgar&#x27;s Fronts 5 and 7); tail appends #159–#232 and extras #233–#248 item by item by primary object (Item 48 → Front 6, roster primary, Einstein addendum riding; #242 → Front 2, the unposted X legs are the open object; #226 → Front 6, the to-do list itself). Completeness per the audit&#x27;s markings — all 29 complete items are in the numbered appends (21 tail + 8 extras); list-proper entries count open/standing (FINISHED ☑ section holds 0 formally moved).
+
+| Front | Pending | Complete | Total |
+|---|---|---|---|
+| 1 — Podcasts &amp; Essays | 11 | 0 | 11 |
+| 2 — Social Posting | 28 | 5 | 33 |
+| 3 — Jobs &amp; Interviews | 83 | 1 | 84 |
+| 4 — Legal &amp; Family | 14 | 11 | 25 |
+| 5 — Daily Rhythm | 8 | 4 | 12 |
+| 6 — Records &amp; Archives | 62 | 5 | 67 |
+| 7 — Money | 20 | 3 | 23 |
+| **Total** | **226** | **29** | **255** |
+
+Build-up: list proper 158 (all pending) + tail appends 74 (53 P / 21 C) + Items 45–51 (7 P) + extras 16 (8 P / 8 C) = 255 (226 P / 29 C). Reconciles exactly.
+
+The 171 (4:53 PM report): the pre-audit working backlog count — Item 41 (4:57 PM) calls it &quot;the task list for the 12 agents across the 171 tasks&quot;; Item 40 (4:55 PM) said &quot;170+ items.&quot; Superseded by Item 44&#x27;s exact 232, then Items 45–51 + 16 extras → 255. No per-front breakdown of the 171 exists in the records.
+
+Discrepancy named, not fudged: the file tonight also carries Items 52, 53, 54 (written after the audit&#x27;s count snapshot) — with them the file holds 258 numbered items (52 → Front 3, 53 → Front 3, 54 → Front 6; all pending). Items 55–57 are not yet written into the file. The 255 table is the governing audited count.
 </pre>
 <a class="back" href="../index.html">&larr; Back to library</a>
 </div></body></html>
