@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Upload Queue — Rate-Limited — Edgar Delacruz</title><style>
+:root{--bg:#0f1115;--panel:#171a21;--line:#2a2f3c;--text:#e8eaf0;--muted:#9aa3b5;--accent:#5b8cff}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text)}
+.wrap{max-width:980px;margin:0 auto;padding:20px 16px 40px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.back{display:inline-block;margin-bottom:14px;font-size:14px}
+h1{font-size:21px;margin:0 0 4px}.meta{color:var(--muted);font-size:13px;margin-bottom:16px}
+pre{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;white-space:pre-wrap;word-wrap:break-word;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;line-height:1.5;overflow-x:auto}
+</style></head>
+<body><div class="wrap">
+<a class="back" href="../index.html">&larr; Back to library</a>
+<h1>Upload Queue — Rate-Limited</h1><div class="meta">4.2 KB · updated Nov 30, 2026, 02:51 PM ET · source: upload-queue-rate-limited.txt</div>
+<pre>UPLOAD QUEUE — VIDEOS BLOCKED BY PLATFORM RATE LIMITS
+Running list. When a video post hits a daily/rate limit, it goes here per platform,
+and gets uploaded the next day when the cap resets. Remove a line when it posts.
+Copies kept on: Chaucer&#x27;s computer (VM), the Mac Studio, and iCloud Drive.
+Last updated: Sun Nov 29, 2026
+
+PENDING:
+1. Astronomy video — &quot;Edgar &amp; the Cosmos&quot; (~/workspace/astronomy-video/edgar-astronomy-2026-11-28.mp4)
+   - Bluesky: daily video-upload limit hit Nov 28 — retry Sun Nov 29 (auto-retry set for 9:42 AM)
+   - YouTube: daily video-upload limit hit Nov 28 — retry Sun Nov 29 (auto-retry set for 9:42 AM)
+   Caption: ~/workspace/astronomy-video/caption.txt (thread it — over the 300-char Bluesky limit)
+
+CLEARED:
+- Bob Dylan documentary — &quot;A Life in Stills&quot; — Bluesky: POSTED Sun Nov 29, 2026, 10:30 AM EST (10-post thread, video on first post) — https://bsky.app/profile/edgarinthemoment.bsky.social/post/3n3hjwtfs622e — removed from queue Nov 29.
+Essay 3 (Les Bonheurs) — Threads thread — RATE-LIMITED 2026-11-29 (threads-cli publish-post HTTP 429: daily write limit reached, first chunk). Retry next day via a different route. Thread file: ~/workspace/neopostmodernism-podcast/social-videos/essay-3-threads-thread.json (23 chunks).
+Threads thread — Essay 2 (29 chunks, essay-2-threads-thread.json) — RATE-LIMITED 2026-11-29 (429 daily write limit, stopped at chunk 1) — retry when the daily limit resets.
+Threads thread — Essay 4 (25 chunks, essay-4-threads-thread.json) — RATE-LIMITED 2026-11-29 (429 daily write limit, stopped at chunk 1) — retry when the daily limit resets.
+
+Threads thread — Essay 6 (28 chunks, essay-6-threads-thread.json) — RATE-LIMITED 2026-11-29 (Threads daily write limit still in force; not attempted today per connector stop rule after this morning&#x27;s 429 retries) — retry when the daily limit resets.
+Threads thread — Essay 9 (31 chunks, essay-9-threads-thread.json) — RATE-LIMITED 2026-11-29 (threads-cli publish-post HTTP 429: daily write limit reached, chunk 1; one attempt made in the Essay 9 completion run, CLI then stopped for the day per rule) — retry Mon Nov 30 when the daily limit resets.
+Essay 17 — Threads thread RATE-LIMITED 2026-11-30 (25 chunks in essay-17-threads-thread.json; threads-cli 429 daily write limit hit on today&#x27;s Essay 1 resume retry; retry next day)
+Essay 18 — Threads thread RATE-LIMITED 2026-11-30 (27 chunks in essay-18-threads-thread.json; threads daily write limit hit on today&#x27;s Essay 1 resume retry; retry next day)
+
+=====================================================================
+RATE-LIMIT RETURN LEDGER (SOP Addendum Nov 30, 9:02 AM — return in 24h)
+=====================================================================
+- Astronomy video Bluesky + YouTube legs (halted Nov 28): CLEARED —
+  verified 6/6 posted Nov 29. Stale PENDING entry above is closed.
+- Threads essay threads Essays 1 (resume from chunk 16), 2, 3, 4, 6,
+  9, 16 — halted Nov 29 (429 daily write limit). 24h return DUE
+  Nov 30: one resume attempt made Nov 30 (Essay 1) — 429 again.
+  Next return: Tue Dec 1, morning, one attempt per run via the
+  pipeline retry sweep; stop the CLI for the day on any new 429.
+- Threads Essays 17 + 18 threads — halted Nov 30. Return by Dec 1.
+- Gmail send-prepare limit — Batch 2 held 7 (Antidote, Lightship,
+  Research Hive, myTomorrows, Trialbee, Montrium, SciPro), halted
+  Nov 30 ~7:44 AM. Different-route/later-window attempt permitted
+  today; HARD 24h return: Tue Dec 1, ~7:44 AM — send all 7 (full
+  PDF attached), checking Sent first.
+- LinkedIn weekly invitation limit — halted Nov 30, ~9:00 AM.
+  PLATFORM-STATED WINDOW GOVERNS (SOP exception): return week of
+  Dec 7, 2026. Held: 6 unsent invites (David Moll, Samantha
+  McDonald, Michaele Fitzpatrick, Antonia Cardew, AKASH PRADHAN,
+  Debra Gerlach) + DM campaign (4,999 of 5,000 remaining) +
+  connection/reach-out campaigns.
+=====================================================================
+Essay 22 — Threads thread RATE-LIMITED 2026-11-30 (25 chunks in essay-22-threads-thread.json; threads daily write limit hit again on today&#x27;s Essay 1 resume retry; no Threads write re-fired this run per connector stop rule; retry Dec 1)
+</pre>
+<a class="back" href="../index.html">&larr; Back to library</a>
+</div></body></html>

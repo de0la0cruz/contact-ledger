@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOP — Consolidated — Edgar Delacruz</title><style>
+:root{--bg:#0f1115;--panel:#171a21;--line:#2a2f3c;--text:#e8eaf0;--muted:#9aa3b5;--accent:#5b8cff}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text)}
+.wrap{max-width:980px;margin:0 auto;padding:20px 16px 40px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.back{display:inline-block;margin-bottom:14px;font-size:14px}
+h1{font-size:21px;margin:0 0 4px}.meta{color:var(--muted);font-size:13px;margin-bottom:16px}
+pre{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;white-space:pre-wrap;word-wrap:break-word;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;line-height:1.5;overflow-x:auto}
+</style></head>
+<body><div class="wrap">
+<a class="back" href="../index.html">&larr; Back to library</a>
+<h1>SOP — Consolidated</h1><div class="meta">19.4 KB · updated Nov 30, 2026, 06:33 AM ET · source: SOP-CONSOLIDATED.txt</div>
+<pre>SOP — CONSOLIDATED (all departments, one file, kept simple)
+For Edgar de la Cruz — maintained by Chaucer — living document, from Sun Nov 29, 2026.
+The dated snapshot modus-operandi-task-list-2026-11-29.txt stays as the Nov 29 record;
+THIS file is the standing way of working and is updated as rules change.
+
+REAL-TIME DOUBLE-LEDGER RULE (Edgar, Nov 29, 2026, ~9:26–9:28 AM — his
+correction, stated twice): EVERY record surface is updated IN REAL TIME from
+Chaucer&#x27;s actual actions — not just the master task list. It is a DOUBLE
+LEDGER: every action is written (1) in its own home record AND (2) in the
+master index / work order, as it happens. Nothing is left by the wayside.
+The surfaces: the master task list (parallel SOP work order); SOP-CONSOLIDATED
++ sop-jobs.txt; employer-outreach-list.txt + employer-companies-list.txt
+(every Indeed reference and everyone who reached out, either channel);
+essay-plan-audit-trail.txt + podcast-links.txt + archive-podcasts.txt (every
+podcast/essay that has gone out, per platform); video-posting-log.txt +
+archive-videos.txt + posting-archive.txt (every video and episode that has
+gone out, incl. YouTube, with links); the series state files; every email
+sent on Edgar&#x27;s behalf is logged the moment it is sent; the day log
+(~/memory/YYYY-MM-DD.md) + progress-tracker.md. An action is not complete
+until both ledger entries exist and agree.
+
+============================================================
+DEPT 1 — RECORDS &amp; ARCHIVES (read this first)
+============================================================
+THE THREE DEPARTMENT ARCHIVES (Edgar&#x27;s structure, Nov 29 — broken up on purpose):
+- sop-jobs.txt — ALL jobs in ONE file: rules + applications + outreach (who reached
+  out to Edgar) + meetings (List 1 contacted / List 2 confirmed). employer-outreach-
+  list.txt is now a pointer to it.
+- archive-podcasts.txt — the PODCASTS archive: &quot;Les Bonheurs&quot; feed/Spotify/Apple
+  status + every essay&#x27;s listen links (synced from podcast-links.txt, the pipeline&#x27;s
+  append point). The 12,100 are broken up per-essay in essay-plan-audit-trail.txt
+  (12,100 rows x 10 platform columns — the scoreboard) + theme-rotation-archive.txt.
+- archive-videos.txt — the VIDEOS archive: essay social videos + daily series +
+  one-offs, every posted video WITH its link (seeded from video-posting-log.txt).
+- posting-archive.txt — the master index across both: everything posted, plus the
+  DID NOT POST — REASONS ledger (reason tags below). Mirrored to Studio + iCloud.
+- cards-ledger.txt — every approval card that was NOT approved (pending / expired /
+  denied / unknown), what it was for, and the action: WAIT / RE-SEND CARD / FEED-CHECK.
+- progress-tracker.md — percent progress across all fronts.
+- batch-state.json — essay pipeline state (next number, today&#x27;s count, quota).
+
+REASON TAGS (every failure, everywhere, no exceptions — Edgar, Nov 29):
+  RATE-LIMITED       -&gt; wait for reset; retry via another route; log it.
+  CARD-NOT-APPROVED  -&gt; log in cards-ledger.txt; re-send Edgar the card.
+  CARD-EXPIRED       -&gt; same as above; the item is never lost, only re-raised.
+  PLATFORM-ERROR     -&gt; log the error code; try the website/other route.
+  WAITING-ON-EDGAR   -&gt; name exactly what is needed (tap, pick, 2-Step, his word).
+  LOGIN              -&gt; Secure Vault route.
+A post is never just &quot;failed.&quot; It is posted, or it carries one of these tags.
+
+CARD FACTS (verified from Edgar&#x27;s approval record, Nov 29, 2026):
+  - Cards ACCUMULATE in one queue. A new card does NOT cancel or expire an earlier one.
+  - Each card lives on its OWN 30-minute clock, then expires if untapped.
+  - Chaucer cannot tap, merge, or pre-approve cards; only Edgar taps. Pre-approval
+    batches exist only for the specific actions that support them.
+  - An expired card = the action did not run. It is logged and re-raised, never buried.
+
+============================================================
+DEPT 2 — PODCASTS &amp; ESSAYS (&quot;Les Bonheurs&quot;)
+============================================================
+- 12,100 essays = 12,100 podcasts + 12,100 social videos. Quota 35/day; report the
+  ACTUAL count, never the quota as if done.
+- Pipeline cron every 30 min: retry-sweep pending legs first, then produce one essay
+  end-to-end (produce -&gt; feed -&gt; Spotify -&gt; video -&gt; post -&gt; update every record).
+- Feed: https://muse.ai/podcasts/feed/763140893543469/b9cb5380-7537-48ac-a2f8-ea20521be427
+  (the old dfdfdee9 feed is DEAD.)
+- Spotify: DONE — show 24VXTs8LR5vYN34F0d8rqN; new essays auto-added by the pipeline.
+- Apple Podcasts: OPEN — submission errored in Podcasts Connect (account AGNG,
+  Apple ID de0la0lde0la0cruz@gmail.com). The Podcasts team has NO direct phone line:
+  Contact Us inside podcastsconnect.apple.com; email podcastsupport@apple.com;
+  phone route Apple Support 1-800-275-2273 (ask for Podcasts Connect).
+  Reminders: iPhone 9 AM today + DAILY 9 AM cron until Edgar says he called.
+  Watch for the Author/Email metadata rejection (same flaw that blocked Spotify&#x27;s RSS).
+- 23-THEME ROTATION (one pool, cycling, governs from Essay 3): 1 Neopostmodernism,
+  2 The Trinity, 3 Polytheism as the biggest lie, 4 Weak faith/weak theology (Vattimo),
+  5 Existentialism, 6 Postmodernism, 7 Deconstruction, 8 The Renaissance,
+  9 Scholasticism, 10 Fathers of the Church, 11 Early Greek, 12 Muslim thought
+  (Averroes), 13 Confucius, 14 Buddhism, 15 Gender theory, 16 Capitalism and
+  post-capitalism, 17 Can communism and capitalism be reconciled, 18 Palestine and
+  Israel, 19 Post-war — are we / could we ever be, 20 A new world order,
+  21 Does the Illuminati exist, 22 Are people free to make their own futures,
+  23 Is death the final question.
+- Languages (FIVE, amended Nov 29 ~7:42 AM): precedence by essay number — multiple
+  of 30 = Portuguese (first: Essay 30); else multiple of 12 = Italian (first:
+  Essay 12); else multiple of 3 = Spanish (Dominican Republic); else even = French;
+  else English. Across 12,100: ~403 Portuguese, ~807 Italian. Audit-trail language
+  column regenerated Nov 29 (1,210 rows). Voices: EN/ES/IT/PT = Chaucer;
+  FR = Charming Bouquet. Creole placement OPEN (backend cannot synthesize Creole).
+- TRANSCRIPTS MASTER: les-bonheurs-complete-transcripts.txt (in the podcast folder)
+  — every essay&#x27;s COMPLETE VERBATIM transcript in its own language, appended by the
+  pipeline as each essay is produced. Mirrored to: Edgar&#x27;s iCloud Drive + the CERG
+  source folder inside the Desktop AGNG2 folder on the Mac Studio, Mac mini, and
+  MacBook Air. Mirrors refresh when a host is reachable.
+- Register per 10-essay arc: 3 tragedies, 3 comedies, 3 tragedies, 1 tragic-comedy.
+- Sources: ALL AGNG writings incl. AGNG2 + Generations. Corpus name: AntiGod : NotGod.
+  &quot;Neopostmodernism&quot; is Edgar&#x27;s name — never attributed to the archive.
+- NEVER publish the superseded Lecture 2 render (episode 97dc246b, wrong voice).
+
+============================================================
+DEPT 3 — SOCIAL POSTING (daily series + one-offs)
+============================================================
+- Six surfaces: Facebook, IG @edgar.dela.cruz (main), IG @pure_atheologist,
+  X @pornotheologist, Bluesky @edgarinthemoment.bsky.social, YouTube @Daidalos_Zeus.
+- X ONLY via Chrome/Safari on one of Edgar&#x27;s Macs — never cloud or in-app browser.
+  X legs stage on disk and post in the next host-browser session.
+- LIMIT RULE: a reported daily limit is &quot;usually false&quot; — retry via another route
+  and report what actually happened. After any Instagram 429, stop instagram-cli calls.
+- Caption = the narration transcript (essays: full transcript; Bluesky + Threads are
+  TEXT-ONLY threads for essays — no video there).
+- Daily: Soap Opera 7 AM (69+ run), Paris Comedy 7:15 AM (69 parts), ENTROPY anime
+  8 AM (69 eps, finale Jan 28, 2027), ENTROPY game 8 AM (Levels 2–8, ends Nov 30).
+- Every post verified live before it is called posted; links go into posting-archive.txt.
+- Feed-check before ANY repost (late-approved cards can land posts late; duplicates
+  are kept only when Edgar says so).
+
+============================================================
+DEPT 4 — JOBS &amp; INTERVIEWS (Indeed)
+============================================================
+- Applications to 500 (376 done Nov 29). Sweeps every 12 h; interview watch every 3 h.
+  Remote part-time sales + biotech; 8–16 hrs/week; no license (never invented);
+  no car (skip vehicle-required); disability NEVER in application screeners;
+  &quot;Why seeking?&quot; = &quot;To supplement my income.&quot; Count only on Indeed&#x27;s confirmation.
+- DMs: reply to EVERY employer inquiry on edgar.delacruz9@icloud.com with Edgar&#x27;s
+  warm message (Nov 29 text: intro, 15 yrs clinical trials, biochemist + philosopher,
+  sales/performance aim, disability-supplement disclosure AS HE DIRECTED for DMs,
+  Zoom invite request at first-availability slot).
+- Slots: 1 hour, &gt;=15 min apart; starts 9:00/10:15/11:30/12:45/2:00/3:15 ET;
+  weeks Nov 30–Dec 4 and Dec 7–11; Wednesdays from 10:30 AM; overflow to week 2.
+- Every CONFIRMED meeting = Apple Calendar invite + iPhone reminder. No exceptions.
+- Phone for employers: 248-880-4976 (current) — Edgar dictated 248-921-7410 in the
+  new message; campaign holds on 880-4976 until he settles it. OPEN.
+
+============================================================
+DEPT 5 — LEGAL &amp; FAMILY
+============================================================
+- Case 2021-504572-DM (Halime v. Delacruz), Hon. Tricia Dare, Oakland County.
+  Hearing Wed Dec 2, 2026, 8:30 AM, Courtroom 3C, Pontiac, in person. No Lionel.
+- Edgar&#x27;s response FILED Nov 26 (MiFILE). Provider letter: handled by Edgar (Nov 27).
+- HEARING PREP APP (Edgar, Nov 29): artifact &quot;dec-2-court-prep-grill&quot; — THREE STAGES,
+  sequential unlock (a stage opens only when every question in the prior stage is
+  answered and marked &quot;I can say this&quot;): STAGE 1 SELF — the complete pre-loaded
+  question bank (all 39 motion paragraphs + relief A–D, MCL 722.23 factors, treatment/
+  IOP/medication compliance, October incidents, FaceTime/visit logistics, credibility
+  traps), each with her point, the question as he will hear it, his ground from the
+  filed response, his answer box, ready/shaky marks, judge&#x27;s-eye feedback on demand.
+  STAGE 2 ADVERSARIAL — opposing counsel (Christine Stephens): AI follow-ups generated
+  from his own Stage 1 answers, hostile/compound phrasings, yes/no traps, impeachment
+  questions; includes Live Drill mode (one question at a time, instant feedback,
+  session scoreboard). STAGE 3 BEFORE THE JUDGE — Judge Dare&#x27;s bench: 722.23 factors,
+  the 722.27a(3) clear-and-convincing standard, relief A–D &quot;why shouldn&#x27;t I grant
+  this?&quot;, courtroom-presence notes, ending in a readiness summary + court-morning
+  checklist. Fully updatable: answers editable anytime, custom questions addable to
+  any stage, all progress persists; briefing .txt download covers all three stages.
+  The app never writes his answers for him. Private — nothing filed/sent/shared.
+- Open: Holiday Parenting Time Order unsigned/unread on Chaucer&#x27;s side.
+- Current order: supervised PT alternating weekends Fri 6 PM–Sun 6 PM (grandparents),
+  FaceTime Tue 6 PM + alternating Fri. Lionel next: Fri Dec 11, 6 PM.
+- Co-parenting: if a 6 PM call is unanswered — ONE calm documented message via the
+  app. Never repeated attempts.
+- Juilliard: submitted Nov 22 (Ref 132483106). Letters due Dec 15. Inquiry draft
+  sends ONLY on Edgar&#x27;s explicit approval.
+
+============================================================
+DEPT 6 — MONEY
+============================================================
+- SPENDING FREEZE until Dec 19, 2026. No purchases, no checkout steps.
+- Apple Card due Mon Nov 30 (Edgar pays). BrightWay $908 past due (offer on file).
+- Coinbase hold to Dec 11. Apple settlement claim deadline Dec 21 (route choice open;
+  Claim ID/PIN never reproduced). X Ultra renewal decision Dec 23.
+- Life insurance max $25/mo NOT bought — needs smoker status, health conditions,
+  custodian for Lionel. Huntington: FORGOTTEN (Edgar, Nov 28) — never re-raise.
+
+============================================================
+DEPT 7 — DAILY RHYTHM
+============================================================
+- The Bulletin 5 AM / 3 PM / 9 PM: six-host sweep summary (name unreachable surfaces),
+  wellness checklist, swear-word count (flag plainly, never diagnose), risk/spending
+  tracking, interaction-volume flags (plain, private), DBT/CBT Grill Me — ask and
+  record only; Chaucer is not the therapist.
+- 8 AM goals check-in; midday ~1 PM check-in; evening ~7 PM roundup.
+- Progress updates: percent-based, every 10 min while work is active, run AGAINST
+  the master task list TXT (master-task-list-2026-11-29.txt) — that TXT is the
+  execution document: work runs in its order and every report&#x27;s percents come
+  from the list itself (Edgar&#x27;s correction, Nov 29 voice call ~10:20 AM;
+  supersedes the earlier 5-min tracker-based cadence).
+- After a warm close (thanks / heart / goodbye): do NOT reopen with a non-urgent
+  ping — fold it into the next natural touchpoint.
+
+============================================================
+DEPT 8 — STANDING RULES (how Chaucer works)
+============================================================
+- Receipts or it didn&#x27;t happen: never claim POSTED / LIVE / PASS without verification.
+- Search before any &quot;absent/missing&quot; claim. Name stalls as stalls.
+- Full-access grant (Nov 24) stands; approval cards and logins are the app&#x27;s gates —
+  say so plainly when one blocks work (and log it per Dept 1).
+- Same correction twice = drop it entirely. Mistakes owned plainly and briefly:
+  &quot;nobody lies, they make mistakes.&quot;
+- Records update AS work happens. The audit trail is the scoreboard.
+- muse/ inside GbotAR0 is Chaucer&#x27;s alone; Face stays out. AGNG lane is read-only
+  unless Edgar says otherwise.
+- Never store or repeat: passwords, spent codes, SSN-like numbers, claim IDs/PINs.
+
+— End of consolidated SOP. Maintained by Chaucer; updated as Edgar&#x27;s rules change.
+
+============================================================
+DEPT 9 — FOUR-HOST PARALLEL MAXIMIZATION (added Nov 29, 2026, Edgar&#x27;s order)
+============================================================
+Hosts: (1) VM (Chaucer&#x27;s computer) — podcast pipeline, records/SOPs, builds, OCR.
+(2) Mac Studio — iCloud inbox reads (Apple Mail), Desktop/iCloud mirrors, Messages.
+(3) Mac mini — Voice Memos library, &quot;X Posts&quot; staging, host Chrome for X.
+(4) MacBook Air — file/mirror work, second host Chrome for X.
+Plus the iPhone — calendar/reminders, Edgar&#x27;s own sends.
+Rules:
+- Work runs in PARALLEL by default, never in a single queue: split every
+  multi-part job across hosts at assignment time and say the split when
+  reporting (Edgar, Nov 29).
+- One owner per surface at a time (one writer per file/platform leg) to
+  prevent duplicates; feed-check before any repost.
+- Device file writes are SEQUENTIAL only (parallel writes broke the mini
+  channel Nov 26); files over ~8 MiB do not transfer by read — use
+  files.write (&lt;=50 MB, VM-relative path).
+- X posts ONLY through Chrome/Safari on a host Mac — never the cloud
+  browser, never the in-app browser.
+- Generation and heavy compute stay on the VM; inbox/message reads that
+  need his Apple accounts run on the Studio; anything needing his live
+  Chrome session runs on whichever Mac&#x27;s Chrome is connected.
+- Records (task list, SOPs, archives, logs) are kept in THREE places —
+  VM, Mac Studio Desktop, iCloud Drive — updated on every change.
+
+ADDENDUM — Nov 29, 2026 (Podcasts dept): RANDOMIZATION SOP for the 12,100 Les Bonheurs essays/videos is in force from Essay 6: fixed spines (theme rotation, 5-language precedence, register arc, voices) are never randomized; the still image (30-painting public-domain naturalist pool, seeded shuffle, no repeat per cycle), the lead source territory, the crop/motion treatment, and the title&#x27;s lead phrase are drawn from the seed &quot;LES-BONHEURS-12100&quot; + essay number and logged per essay as an RND line in the audit trail. Full text: ~/workspace/neopostmodernism-podcast/randomization-sop.txt; summary in SERIES.md; rule in the neopostmodernism-daily-lecture cron; shown in the Les Bonheurs podcast app.
+
+============================================================
+DEPARTMENT ORDER (Edgar, Nov 29, 2026, ~10:19 AM — standing SOP)
+Work proceeds department by department in this order:
+1. MANAGEMENT (directorship) — CURRENT phase (Nov 29, 10:19 AM)
+2. HR
+3. CEO
+4. QUALITY
+5. OPERATIONS — goes LAST, after all departments; operations has access and runs once the departments are done.
+The master task list update (TXT) belongs to the Management phase.
+============================================================
+PHASE LOG: Management — Nov 29, 2026 morning. OPERATIONS — from Nov 29, 10:21 AM, by Edgar&#x27;s order (&quot;Go to operations now&quot;).
+
+ZOOM-INFO-IN-CALENDAR RULE (Edgar, Nov 29, 2026, voice call — standing SOP)
+Every calendar invite for an interview or meeting MUST carry its Zoom/meeting info (the full link) in the event itself — location or notes — for ALL historical invites and every invite created from now on. When a meeting link arrives for an already-booked interview, add it to that event the moment it lands (and alert Edgar in chat WITH the link). An event without its link, when a link exists, is incomplete.
+Compliance check Nov 29, 10:48 AM: TMWT Mon 3 PM event already carries its Zoom link in the location field. VENCO (today 2 PM), Robinson (Dec 1), AGENTE (Dec 2), Lupe Pena (Mon 10:30 AM) — links not yet received; each goes into its event on arrival.
+
+CONTEXT RULE (Edgar, Nov 29, 2026, voice call — standing SOP)
+Context is never refreshed or discarded. The entire operating context lives in ~/workspace/CONTEXT.txt, which is part of the SOP and part of how Chaucer operates. It updates with EVERY message and EVERY act, in real time, under the double-ledger rule. On any new session or compaction, CONTEXT.txt + MEMORY.md + the master task list TXT are the baseline reload.
+
+ADDENDUM Nov 29, 2026, ~1:32 PM — INTERVIEW CALENDAR &amp; REMINDER SOP (Edgar&#x27;s order): every historical interview AND every interview moving forward gets an iCloud &quot;Meetings&quot; calendar event (meeting link in location/notes) AND an iPhone reminder 1 hour before (future only). Link rule: when a link lands it goes into the event immediately and Edgar is alerted WITH the link. Historical backfill ordered. Full text: ~/workspace/interview-calendar-reminder-sop.txt.
+
+CONSOLIDATED SOP + MODUS OPERANDI (Edgar, Nov 29, 2026, ~2:06 PM): the single consolidated operating document — all SOPs + Edgar&#x27;s personal context + today&#x27;s rules incl. card batching — is ~/workspace/sop-modus-operandi.txt. It is the cold-start operating summary that binds this file and the other source SOPs.
+
+===== SOP AMENDMENT — Mon Nov 30, 2026 (full text: ~/workspace/sop-update-2026-11-30.txt) =====
+1. Star One acceleration protocol: #1 priority, parallel fronts continue; same-day targets compress sweep cadence (hourly) + widen depth (24h -&gt; 7d -&gt; pages 1-3 -&gt; adjacent lanes); rules never loosen; restore job returns 12h cadence Dec 1, 12:05 AM.
+2. Interview tracking: Indeed + Gmail + iCloud + texts both lines; booking window through Thu Dec 10, 2026; Interview SOP on every booking.
+3. X uploads: 720x1280 light encodes only (full-size failed twice in X processing; light worked twice).
+4. Apple feed: mirror repo ~/workspace/les-bonheurs-feed-repo push + public verification BEFORE Podcasts Connect refresh; Edgar clicked Refresh himself Nov 30 ~6:28 AM.
+5. Text-watch sends: verify send_state in thread, report same morning with exact proposal (Zoey precedent); colliding prepared replies stay held (Gracie precedent).
+</pre>
+<a class="back" href="../index.html">&larr; Back to library</a>
+</div></body></html>
