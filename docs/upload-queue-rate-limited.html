@@ -12,7 +12,7 @@ pre{background:var(--panel);border:1px solid var(--line);border-radius:10px;padd
 </style></head>
 <body><div class="wrap">
 <a class="back" href="../index.html">&larr; Back to library</a>
-<h1>Upload Queue — Rate-Limited</h1><div class="meta">17.6 KB · updated Dec 01, 2026, 07:05 AM ET · source: upload-queue-rate-limited.txt</div>
+<h1>Upload Queue — Rate-Limited</h1><div class="meta">18.3 KB · updated Dec 01, 2026, 07:52 AM ET · source: upload-queue-rate-limited.txt</div>
 <pre>UPLOAD QUEUE — VIDEOS BLOCKED BY PLATFORM RATE LIMITS
 Running list. When a video post hits a daily/rate limit, it goes here per platform,
 and gets uploaded the next day when the cap resets. Remove a line when it posts.
@@ -193,6 +193,9 @@ Essay 1 — Threads thread resume (chunk idx 15): attempted 2026-12-01 ~05:03 ET
 
 Essay 770 — Threads thread (28 chunks, ~/workspace/neopostmodernism-podcast/social-videos/essay-770-threads-thread.json) — QUEUED 2026-12-01 (Threads daily write limit in force — fresh HTTP 429 this morning; NOT attempted per the connector stop rule. Essay 770 was produced after the 04:23 AM return sweep&#x27;s re-park list was written, so it is entered now under the same return.) | SURFACE: Threads | RETURN: Tue Dec 1, 2026, ~6:52 PM ET | RESUME STATUS: QUEUED — retry at the evening return via the retry sweep | ENGINE 1
 Essay 770 — Threads video (essay-770-social.mp4 / essay-770-social-light.mp4 ready) — PLANNED/owed (502 media-staging endpoint pattern, not a rate limit) — held with the text thread; retry at the Tue Dec 1, 2026, ~6:52 PM ET return alongside the text thread | ENGINE 1
+
+Essay 6668 (Les Bonheurs) — Threads thread (24 chunks, essay-6668-threads-thread.json) + Threads VIDEO (essay-6668-social.mp4) — RATE-LIMITED 2026-12-01 (ENGINE 2 run: Essay 1 chunk-16 resume attempt hit HTTP 429 Threads Write Rate Limit Reached on Dec 1 morning — daily limit still in force; no Threads writes attempted for 6668) — PAUSE-UNTIL: Tue Dec 1, 2026, ~6:52 PM ET (the queue&#x27;s recorded Threads return time) — RESUME STATUS: PAUSED, retry at the return via the retry sweep.
+Essay 1 (Les Bonheurs) — Threads thread resume chunk 16 (idx 15) — RETRY 2026-12-01 (ENGINE 2): HTTP 429 again; pause-until updated to Dec 1, ~6:52 PM ET per the recorded Threads return.
 </pre>
 <a class="back" href="../index.html">&larr; Back to library</a>
 </div></body></html>
