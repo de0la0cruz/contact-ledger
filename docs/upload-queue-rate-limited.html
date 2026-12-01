@@ -12,7 +12,7 @@ pre{background:var(--panel);border:1px solid var(--line);border-radius:10px;padd
 </style></head>
 <body><div class="wrap">
 <a class="back" href="../index.html">&larr; Back to library</a>
-<h1>Upload Queue — Rate-Limited</h1><div class="meta">13.5 KB · updated Dec 01, 2026, 03:44 AM ET · source: upload-queue-rate-limited.txt</div>
+<h1>Upload Queue — Rate-Limited</h1><div class="meta">14.5 KB · updated Dec 01, 2026, 05:47 AM ET · source: upload-queue-rate-limited.txt</div>
 <pre>UPLOAD QUEUE — VIDEOS BLOCKED BY PLATFORM RATE LIMITS
 Running list. When a video post hits a daily/rate limit, it goes here per platform,
 and gets uploaded the next day when the cap resets. Remove a line when it posts.
@@ -150,6 +150,14 @@ Essay 4061 — Threads thread HELD 2026-12-01 (21 chunks in essay-4061-threads-t
 Essay 10371 (Les Bonheurs, ENGINE 2) — Threads thread — HELD 2026-12-01 (27 chunks in essay-10371-threads-thread.json; Item 58 pause-until Dec 1 morning — the ~3:10 AM ET run preceded the morning resume window; resume Dec 1 morning with the other essay threads)
 
 Essay 14158 — Threads thread HELD 2026-12-01 (26 chunks in essay-14158-threads-thread.json; Item 58 pause-until Dec 1 morning — the ~3:50 AM ET ENGINE 1 run preceded the morning resume window; resume Dec 1 morning with the other essay threads) | Threads video: PLANNED (502 endpoint pattern) | ENGINE 1
+
+Essay 11874 — Instagram @pure_atheologist video leg — RATE-LIMITED 2026-12-01 (instagram-cli HTTP 429: Daily Limit Reached on post-feed for @pure_atheologist; @edgar.dela.cruz leg POSTED media 18119639617838901 in the same run) | SURFACE: Instagram @pure_atheologist | LIMIT HIT: Mon Dec 1, 2026, ~4:35 AM ET | PAUSE-UNTIL: Tue Dec 2, 2026, morning (daily limit; platform window governs) | RESUME STATUS: PAUSED — retry Dec 2 via the retry sweep, feed-check first | ENGINE 1
+
+6. ITEM: Les Bonheurs Essay 9210 — Instagram video legs, BOTH accounts (@edgar.dela.cruz post-feed attempt returned HTTP 429 daily publishing limit; @pure_atheologist already at daily limit today per Essay 11874)
+   SURFACE: Instagram (daily publishing limit, HTTP 429)
+   LIMIT HIT: Tue Dec 1, 2026, ~5:15 AM ET [ENGINE 2 run]
+   PAUSE-UNTIL: Wed Dec 2, 2026 (platform daily window)
+   RESUME STATUS: PAUSED — resume Dec 2; files ready: essay-9210-social-light.mp4 + essay-9210-still-1080x1920.jpg + essay-9210-caption-instagram.txt
 </pre>
 <a class="back" href="../index.html">&larr; Back to library</a>
 </div></body></html>
