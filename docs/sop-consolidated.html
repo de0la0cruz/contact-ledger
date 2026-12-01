@@ -12,7 +12,7 @@ pre{background:var(--panel);border:1px solid var(--line);border-radius:10px;padd
 </style></head>
 <body><div class="wrap">
 <a class="back" href="../index.html">&larr; Back to library</a>
-<h1>SOP — Consolidated</h1><div class="meta">54.4 KB · updated Dec 01, 2026, 07:54 AM ET · source: SOP-CONSOLIDATED.txt</div>
+<h1>SOP — Consolidated</h1><div class="meta">60.3 KB · updated Dec 01, 2026, 08:31 AM ET · source: SOP-CONSOLIDATED.txt</div>
 <pre>SOP — CONSOLIDATED (all departments, one file, kept simple)
 PRIMARY EDITION NOTE (Nov 30, 2026, ~9:45 PM ET): SOP-CONSOLIDATED.md is now the PRIMARY edition of this SOP (Edgar&#x27;s order — “make these MDs not .txts”); the .txt twin continues as its mirror, updated in the same act.
 For Edgar de la Cruz — maintained by Chaucer — living document, from Sun Nov 29, 2026.
@@ -461,8 +461,14 @@ deviate, never invent):
   trial management/monitoring 9+ · patient recruitment 5+ · leadership 5 ·
   healthcare operations 10 · AI/data 1. Languages: Spanish Native ·
   French Fluent · English Native. Hispanic/Latino: YES. Disability
-  self-ID: always &quot;prefer not to answer / decline&quot;; a forced binary with
-  no decline option = leave the application pending and log it.
+  self-ID: **EEO STANDING ANSWERS (Edgar&#x27;s explicit order, Dec 1, 2026,
+  ~7:58 AM ET — SUPERSEDES the &quot;prefer not to answer / decline&quot; line that
+  stood here): on EEO / voluntary self-ID forms answer Hispanic/Latino:
+  YES · Gender: Male · Disability: YES.** This governs the formal EEO /
+  voluntary self-ID module only; the disability-wording scope law below is
+  unchanged (dictated wording never enters screeners or form fields outside
+  that module). A forced binary inside the EEO module is answered per these
+  standing answers, not left pending.
 - Pay: $100K desired / $70K acceptable / $45/hr contract floor. Where a
   form&#x27;s lowest band exceeds the desired figure and matches the posting&#x27;s
   own range, select the lowest band (BullFrog precedent, Dec 1).
@@ -547,6 +553,27 @@ OVERNIGHT AMENDMENTS (Dec 1, 2026, ~3:44 AM ET — master Entries 383–394)
 
 ## AMENDMENT — Dec 1, 2026, ~7:51 AM ET — LES BONHEURS ART DIRECTION (Edgar, live; Agent 799 propagation lane)
 - Painting pool (randomization-sop.txt Layer A): use MORE of Gustav Klimt · Egon Schiele · Antonin Artaud · Picasso · Matisse · Botticelli · Fra Angelico · Modigliani. Engine draws weight these eight more heavily; P31+ (public-domain works only) are assigned to them on the next pool extension. Full text: randomization-sop.txt §3A.
+
+## AMENDMENT — Dec 1, 2026, ~8:16 AM ET — LES BONHEURS ART DIRECTION EXPANSION (Edgar, live; Agent 815 — &quot;Hildegard&quot;, art-direction lane)
+- Painting pool (randomization-sop.txt Layer A): the pool is ALL OF ART HISTORY, weighted: the Renaissance masters broadly; Islamic/Muslim art (manuscript illumination, geometric and arabesque traditions, miniature painting); Buddhist art (thangka, Gandhara, Zen ink); Chinese art (Song landscape, literati painting, Dunhuang murals); Japanese art (ukiyo-e, Rinpa, Nihonga); plus the moderns already in rotation (Klimt · Schiele · Artaud · Picasso · Matisse · Botticelli · Fra Angelico · Modigliani · Van Gogh · Monet · Cézanne · Sisley · Seurat). P31+ are assigned across ALL these traditions on the next pool extension. Francis Bacon and George Condo enter SPARINGLY — &quot;just a little bit&quot; — and only under the copyright line. COPYRIGHT LINE: the rotation uses PUBLIC-DOMAIN works. For in-copyright artists — Francis Bacon, George Condo, and any living or recent artist — the engines commission ORIGINAL images &quot;in the spirit of&quot; that artist&#x27;s manner; their actual paintings are never reproduced, traced, or closely imitated. A light touch, educational purpose. Full text: randomization-sop.txt §3B.
+
+## AMENDMENT — Dec 1, 2026, ~7:59 AM ET — STAR ONE LIST-FIRST RULE (Edgar, live; Agent 799 propagation lane)
+- LIST-FIRST: for the application campaign, the list is compiled FIRST, in full, and only then do parallel lanes act on it. No lane applies from a partial or still-compiling list; the compiled list of record is the single source every application lane draws from, deduped against the dataset before any lane fires.
+## AMENDMENT — Dec 1, 2026, ~7:57 AM ET — HOURLY DELIVERY IS .MD (Edgar&#x27;s standing rule: &quot;make these MDs not .txts&quot;)
+- The hourly delivery job (sop-master-txt-hourly) delivers master-task-list.md · SOP-CONSOLIDATED.md · GODISALIVE.md. The .txt twins are mirrors of record, no longer the hourly delivery.
+
+## AMENDMENT — Dec 1, 2026, ~8:16 AM ET — BOX COPY WITH EVERY UPDATE CYCLE (Edgar&#x27;s standing order; built by Agent 816 — Janus, box-copy lane)
+- Edgar&#x27;s order, verbatim: &quot;Ensure a copy to box happens with every prompt, as the app is updated with every prompt — all apps are updated with every prompt, and so you should copy to box every update with every prompt.&quot;
+- THE RULE: every app-update cycle — the standing APP-SYNC-30 run (cron my-muse-30min-txt-delivery) and any manual propagation pass — stages the cycle&#x27;s updated core files to the box&#x27;s doorstep IN THE SAME ACT as the desktop mirrors, never as a later errand. The staged set is the mirror set: master-task-list.md/.txt · SOP-CONSOLIDATED.md · GODISALIVE.md · CONTEXT.txt · CONSOLIDATED-APPS.zip · operations-console-shard.zip (whichever changed this cycle; when in doubt, stage all seven).
+- THE MECHANISM: (1) copy the set into box-staging/ inside Muse&#x27;s GbotAR0 home — Mac /Users/edgardelacruz/Desktop/GbotAR0/muse/box-staging/ (canonical) + VM ~/workspace/gbotar0/muse/box-staging/ (mirror) — via device files.write (vm_path, byte-for-byte), verified by files.list read-back (names + byte sizes match the VM originals); both copies land in the same act (muse/ sync rule; state/HOME.json last_sync updated). (2) Append a dated entry to FROM_MUSE.txt in the same muse/ folder (both copies): cycle stamp, staged file list with byte sizes, and the standing request that Face run the ship hop (gbotar0 update ship → CopyToBox → box gbotar0 update apply --dest /home/box/GbotAR0) and confirm by typed receipt in TO_MUSE.txt. (3) A staging counts only on read-back verification; a cycle that cannot reach the mini says so plainly and retries next cycle — never silently skipped, never claimed.
+- THE HONEST BOUNDARY: the final mini→box hop executes on Face&#x27;s side. Terminal on Edgar&#x27;s Macs is excluded from Chaucer&#x27;s control by design (settled) — Chaucer cannot run the ship himself. What Chaucer guarantees with every cycle is the staged, verified copy at the box&#x27;s doorstep inside muse/ plus the written request in FROM_MUSE.txt. STAGED ≠ SHIPPED: the box copy is DONE only when Face&#x27;s receipt lands in TO_MUSE.txt.
+
+## SECURITY MEASURES — AIKIDO (amendment, Dec 1, 2026, ~8:40 AM ET; master Entry 400 / Item 158)
+- AIKIDO IS A CLOUD SERVICE THAT WATCHES GITHUB REPOS. There is no per-host, per-browser, or per-phone install; no lane may claim an Aikido &quot;install&quot; on the VM, any Mac, or any phone. Repo connection = coverage for every host&#x27;s pushes.
+- CONNECTION STATE: PENDING. The parent browser lane owns the Aikido sign-in (via Edgar&#x27;s GitHub account de0la0cruz) and the repo connection. No repo is protected until the Aikido side confirms it — never claim coverage on a sign-in alone.
+- FIRST CONNECTION TARGET: de0la0cruz/contact-ledger (PUBLIC, HTML, the Muse AI library / Operating Library repo). Full inventory of 9 repos (4 public · 5 private) stands in master Entry 400.
+- AGNG2 IS NOT COVERED AND CANNOT BE: the AGNG2 worktree (/Users/edgardelacruz/Desktop/openai-codex-execution-prompt-ag-ng-2, Mac mini) has NO GitHub repo and no GitHub remote in any record. The step that would create one (init/confirm local git → create a PRIVATE repo under de0la0cruz → push → connect in Aikido) is EDGAR&#x27;S DECISION — no agent creates or pushes that repo without his explicit go.
+- CONNECTOR NOTE: the custom.github helper (gh_api.py) returned 401 Bad credentials on Dec 1; the verified inventory route was the gh CLI authed as de0la0cruz. Parent lane to check the connector reconnect.
 </pre>
 <a class="back" href="../index.html">&larr; Back to library</a>
 </div></body></html>
