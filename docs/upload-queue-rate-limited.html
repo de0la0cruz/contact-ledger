@@ -12,7 +12,7 @@ pre{background:var(--panel);border:1px solid var(--line);border-radius:10px;padd
 </style></head>
 <body><div class="wrap">
 <a class="back" href="../index.html">&larr; Back to library</a>
-<h1>Upload Queue — Rate-Limited</h1><div class="meta">16.2 KB · updated Dec 01, 2026, 06:52 AM ET · source: upload-queue-rate-limited.txt</div>
+<h1>Upload Queue — Rate-Limited</h1><div class="meta">17.6 KB · updated Dec 01, 2026, 07:05 AM ET · source: upload-queue-rate-limited.txt</div>
 <pre>UPLOAD QUEUE — VIDEOS BLOCKED BY PLATFORM RATE LIMITS
 Running list. When a video post hits a daily/rate limit, it goes here per platform,
 and gets uploaded the next day when the cap resets. Remove a line when it posts.
@@ -187,6 +187,12 @@ RATE-LIMIT RETURN SWEEP — Tue Dec 1, 2026, 04:23 AM run (job rate-limit-return
 - LinkedIn weekly invitation limit (entry 5): NOT due —
   platform-stated window, week of Dec 7, 2026.
 - Astronomy video: already RESOLVED Nov 29 (6/6) — nothing due.
+
+Essay 770 — IG @pure_atheologist: RATE-LIMITED 2026-12-01 (instagram-cli HTTP 429 daily publishing limit; IG main was also 429 via CLI but POSTED via website route https://www.instagram.com/p/DgZ7TkYBJU9/). SURFACE: Instagram @pure_atheologist | LIMIT HIT: 2026-12-01 | PAUSE-UNTIL: 2026-12-02 (24h) | RESUME STATUS: PAUSED — resume Dec 2. ENGINE 1
+Essay 1 — Threads thread resume (chunk idx 15): attempted 2026-12-01 ~05:03 ET by ENGINE 1; attempt interrupted by a service restart; feed-check (fetch-post-comments on parent 18223171186349822) confirmed 0 replies — chunk NOT landed. No 429 received this attempt. RESUME STATUS: still owed, retry next run. ENGINE 1
+
+Essay 770 — Threads thread (28 chunks, ~/workspace/neopostmodernism-podcast/social-videos/essay-770-threads-thread.json) — QUEUED 2026-12-01 (Threads daily write limit in force — fresh HTTP 429 this morning; NOT attempted per the connector stop rule. Essay 770 was produced after the 04:23 AM return sweep&#x27;s re-park list was written, so it is entered now under the same return.) | SURFACE: Threads | RETURN: Tue Dec 1, 2026, ~6:52 PM ET | RESUME STATUS: QUEUED — retry at the evening return via the retry sweep | ENGINE 1
+Essay 770 — Threads video (essay-770-social.mp4 / essay-770-social-light.mp4 ready) — PLANNED/owed (502 media-staging endpoint pattern, not a rate limit) — held with the text thread; retry at the Tue Dec 1, 2026, ~6:52 PM ET return alongside the text thread | ENGINE 1
 </pre>
 <a class="back" href="../index.html">&larr; Back to library</a>
 </div></body></html>
