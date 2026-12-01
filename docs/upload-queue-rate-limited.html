@@ -12,12 +12,65 @@ pre{background:var(--panel);border:1px solid var(--line);border-radius:10px;padd
 </style></head>
 <body><div class="wrap">
 <a class="back" href="../index.html">&larr; Back to library</a>
-<h1>Upload Queue — Rate-Limited</h1><div class="meta">5.9 KB · updated Nov 30, 2026, 04:46 PM ET · source: upload-queue-rate-limited.txt</div>
+<h1>Upload Queue — Rate-Limited</h1><div class="meta">8.8 KB · updated Nov 30, 2026, 06:30 PM ET · source: upload-queue-rate-limited.txt</div>
 <pre>UPLOAD QUEUE — VIDEOS BLOCKED BY PLATFORM RATE LIMITS
 Running list. When a video post hits a daily/rate limit, it goes here per platform,
 and gets uploaded the next day when the cap resets. Remove a line when it posts.
 Copies kept on: Chaucer&#x27;s computer (VM), the Mac Studio, and iCloud Drive.
-Last updated: Sun Nov 29, 2026
+Last updated: Mon Nov 30, 2026 (Item 58 restructure — structured ledger added; all prior entries preserved below)
+
+=====================================================================
+ITEM 58 STRUCTURED LEDGER (Nov 30, 2026, 6:27 PM ET)
+Every rate-limited entry carries: ITEM | SURFACE | LIMIT HIT |
+PAUSE-UNTIL (12h first limit / 24h repeat limit; a platform-stated
+window governs where the platform states one) | RESUME STATUS.
+An entry leaves this list only when its leg verifies live.
+=====================================================================
+1. ITEM: Les Bonheurs essay text threads — Essays 1 (resume from
+   chunk 16), 2, 3, 4, 6, 9, 16, 17, 18, 22, 23, 24
+   SURFACE: Threads (daily write limit, HTTP 429)
+   LIMIT HIT: first hit Sun Nov 29, 2026; REPEAT hit Mon Nov 30,
+   2026 (Essay 1 resume attempt — 429 again)
+   PAUSE-UNTIL: Tue Dec 1, 2026, morning (24h repeat-limit pause)
+   RESUME STATUS: PAUSED — resume Dec 1, one attempt per pipeline
+   run via the retry sweep; stop Threads writes for the day on any
+   new 429.
+2. ITEM: Pornotheology — Threads transcript thread, chunks 14–69
+   owed (1–14 posted; head 18086010758368064; resume chained from
+   post 17958169848039722 via
+   ~/workspace/pornotheology-read/resume-threads.sh — do NOT restart)
+   SURFACE: Threads (daily write limit, HTTP 429 at chunk 14)
+   LIMIT HIT: Mon Nov 30, 2026 (surface already in repeat-limit
+   state from the essay-thread limits)
+   PAUSE-UNTIL: Tue Dec 1, 2026, morning (24h repeat-limit pause)
+   RESUME STATUS: PAUSED — resume Dec 1 with the essay threads.
+3. ITEM: Astronomy video &quot;Edgar &amp; the Cosmos&quot;
+   SURFACE: Bluesky + YouTube (daily video-upload limits)
+   LIMIT HIT: Sat Nov 28, 2026
+   PAUSE-UNTIL: Sun Nov 29, 2026 (passed)
+   RESUME STATUS: RESOLVED — verified posted Nov 29 (6/6 surfaces);
+   stale PENDING entry below is closed.
+4. ITEM: Gmail send-prepare limit — Batch 2 held sends (Antidote,
+   Lightship, Research Hive since sent on the 9:46 AM retry;
+   myTomorrows, Trialbee, Montrium, SciPro still held)
+   SURFACE: Gmail (not a posting surface — tracked here by standing
+   practice)
+   LIMIT HIT: Mon Nov 30, 2026, ~7:44 AM ET
+   PAUSE-UNTIL: Tue Dec 1, 2026, ~7:44 AM ET (hard 24h return;
+   dedicated runonce cron gmail-held4-return-dec1 — Sent checked
+   first)
+   RESUME STATUS: SCHEDULED — fires Dec 1, ~7:44 AM ET.
+5. ITEM: LinkedIn weekly invitation limit — 6 unsent invites +
+   DM/connection campaigns held
+   SURFACE: LinkedIn
+   LIMIT HIT: Mon Nov 30, 2026, ~9:00 AM ET
+   PAUSE-UNTIL: week of Dec 7, 2026 (PLATFORM-STATED window governs
+   — Item 58 exception)
+   RESUME STATUS: PAUSED until the platform window opens.
+NOT RATE-LIMITED (no pause applies): Threads VIDEO legs, Essays
+1–23 — PLATFORM-ERROR (HTTP 502 at media staging, not a 429);
+retry when the endpoint accepts uploads (try Dec 1 alongside the
+text-thread resumes). Detail in the section below.
 
 PENDING:
 1. Astronomy video — &quot;Edgar &amp; the Cosmos&quot; (~/workspace/astronomy-video/edgar-astronomy-2026-11-28.mp4)
