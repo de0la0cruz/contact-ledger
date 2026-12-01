@@ -12,7 +12,7 @@ pre{background:var(--panel);border:1px solid var(--line);border-radius:10px;padd
 </style></head>
 <body><div class="wrap">
 <a class="back" href="../index.html">&larr; Back to library</a>
-<h1>Upload Queue — Rate-Limited</h1><div class="meta">14.5 KB · updated Dec 01, 2026, 05:47 AM ET · source: upload-queue-rate-limited.txt</div>
+<h1>Upload Queue — Rate-Limited</h1><div class="meta">16.2 KB · updated Dec 01, 2026, 06:52 AM ET · source: upload-queue-rate-limited.txt</div>
 <pre>UPLOAD QUEUE — VIDEOS BLOCKED BY PLATFORM RATE LIMITS
 Running list. When a video post hits a daily/rate limit, it goes here per platform,
 and gets uploaded the next day when the cap resets. Remove a line when it posts.
@@ -158,6 +158,35 @@ Essay 11874 — Instagram @pure_atheologist video leg — RATE-LIMITED 2026-12-0
    LIMIT HIT: Tue Dec 1, 2026, ~5:15 AM ET [ENGINE 2 run]
    PAUSE-UNTIL: Wed Dec 2, 2026 (platform daily window)
    RESUME STATUS: PAUSED — resume Dec 2; files ready: essay-9210-social-light.mp4 + essay-9210-still-1080x1920.jpg + essay-9210-caption-instagram.txt
+
+=====================================================================
+RATE-LIMIT RETURN SWEEP — Tue Dec 1, 2026, 04:23 AM run (job rate-limit-return-12h)
+=====================================================================
+- Threads text threads (Item 58 ledger entries 1–2 + all HELD essay
+  threads): ONE resume attempt made — Essay 1 chunk 16 (idx 15),
+  replying to last live post 18223171186349822. Feed-checked first
+  (parent live; 0 replies — chunk not landed; first attempt was
+  interrupted by a service restart, re-feed-checked clean before the
+  re-fire). Result: HTTP 429 &quot;Threads Write Rate Limit Reached&quot; —
+  the daily write limit is STILL in force on Dec 1 (approval was
+  granted; the platform refused the write). Per the connector stop
+  rule, NO further Threads writes were attempted this run.
+  RE-PARKED: new 12h return Tue Dec 1, 2026, ~6:52 PM ET for ALL
+  Threads text-thread items: Essays 1 (resume chunk 16), 2, 3, 4, 6,
+  9, 16, 17, 18, 22, 23, 24, 625, 2484, 8189, 11139, 5076, 11233,
+  12937, 4061, 10371, 14158; Pornotheology chunks 14–69;
+  Conversation Narration Ep 1 (still + speaking-face editions);
+  EDGAREDUARDO Ep 1 thread.
+- Threads VIDEO legs (Essays 1–23 + 2484/8189/11139 videos,
+  PLATFORM-ERROR 502 at media staging): NOT attempted — the fresh
+  write-limit 429 binds Threads publishing for the day segment;
+  retry with the ~6:52 PM ET text-thread return.
+- Gmail held sends (Item 58 entry 4): NOT due this run — hard
+  return Tue Dec 1, ~7:44 AM ET under its dedicated runonce cron
+  (gmail-held4-return-dec1); this job never sends employer mail.
+- LinkedIn weekly invitation limit (entry 5): NOT due —
+  platform-stated window, week of Dec 7, 2026.
+- Astronomy video: already RESOLVED Nov 29 (6/6) — nothing due.
 </pre>
 <a class="back" href="../index.html">&larr; Back to library</a>
 </div></body></html>
