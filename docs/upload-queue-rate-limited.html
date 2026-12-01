@@ -12,7 +12,7 @@ pre{background:var(--panel);border:1px solid var(--line);border-radius:10px;padd
 </style></head>
 <body><div class="wrap">
 <a class="back" href="../index.html">&larr; Back to library</a>
-<h1>Upload Queue — Rate-Limited</h1><div class="meta">28.9 KB · updated Dec 01, 2026, 02:36 PM ET · source: upload-queue-rate-limited.txt</div>
+<h1>Upload Queue — Rate-Limited</h1><div class="meta">31.1 KB · updated Dec 01, 2026, 03:16 PM ET · source: upload-queue-rate-limited.txt</div>
 <pre>UPLOAD QUEUE — VIDEOS BLOCKED BY PLATFORM RATE LIMITS
 Running list. When a video post hits a daily/rate limit, it goes here per platform,
 and gets uploaded the next day when the cap resets. Remove a line when it posts.
@@ -244,6 +244,16 @@ Essay 7299 — Instagram @pure_atheologist video leg — PLATFORM-ERROR 2026-12-
    RESUME STATUS: PAUSED — post comment chunk 3 (essay-1370-facebook-chunks.json index 2) on Dec 2, feed-check first.
 
 Essay 14333 — Threads thread RATE-LIMITED 2026-12-01 (25 chunks in essay-14333-threads-thread.json; fresh real-post test under Edgar&#x27;s Dec 1, 12:56 PM supersession returned HTTP 429 Threads Write Rate Limit Reached — a real daily limit; resume Dec 2) — ENGINE 1
+
+Essay 14674 — Facebook transcript comments 2-3 RATE-LIMITED 2026-12-01 (Facebook HTTP 429 daily limit on comment writes; post 10126649938745943 itself POSTED with caption chunk 1) | SURFACE: Facebook comments | PAUSE-UNTIL: Wed Dec 2, 2026 (platform daily window) | RESUME STATUS: PAUSED — resume Dec 2 via retry sweep, feed-check first; chunks in staging-14674/fb-chunk-2.txt + fb-chunk-3.txt | ENGINE 1
+Essay 14674 — Instagram @edgar.dela.cruz + @pure_atheologist video legs — RATE-LIMITED 2026-12-01 (Instagram daily publishing limit in force today; NOT attempted this run per Item 58 pause) | SURFACE: Instagram | PAUSE-UNTIL: Wed Dec 2, 2026 | RESUME STATUS: PAUSED — resume Dec 2 via retry sweep, feed-check first; files essay-14674-social-light.mp4 + essay-14674-caption-instagram.txt ready | ENGINE 1
+Essay 14674 — Threads thread (22 chunks, essay-14674-threads-thread.json) + Threads VIDEO (essay-14674-social.mp4) — HELD 2026-12-01 (Threads daily limit confirmed by a fresh 429 test today) | RESUME STATUS: retry Dec 2 via the retry sweep | ENGINE 1
+Essay 14674 — Spotify save — PENDING-UNCERTAIN 2026-12-01 (save-to-spotify failed with uncertain external outcome) | RESUME STATUS: a later run must verify on Spotify first; retry ONLY if verified absent | ENGINE 1
+
+[ENGINE 2 — added 2026-12-01, Essay 2173]
+- ITEM: Les Bonheurs Essay 2173 transcript comment chunks 2-7 (of 7) | SURFACE: Facebook comments | LIMIT HIT: 2026-12-01 ~3:14 PM ET (HTTP 429 daily limit on comment create; repeat limit on this surface today) | PAUSE-UNTIL: Dec 2, 2026 | RESUME STATUS: PAUSED — resume Dec 2 (post 10126650115312103; chunks in social-videos/essay-2173-facebook-chunks.json)
+- ITEM: Les Bonheurs Essay 2173 video | SURFACE: Instagram @edgar.dela.cruz + @pure_atheologist | LIMIT HIT: surface in daily-limit pause all Dec 1 (repeat) | PAUSE-UNTIL: Dec 2, 2026 | RESUME STATUS: PAUSED — files essay-2173-social-light.mp4 + essay-2173-caption-instagram.txt ready
+- ITEM: Les Bonheurs Essay 2173 transcript thread (27 chunks) + Threads video | SURFACE: Threads | LIMIT HIT: surface at real daily 429 on fresh tests Dec 1 (repeat) | PAUSE-UNTIL: Dec 2, 2026 | RESUME STATUS: PAUSED — essay-2173-threads-thread.json ready; Threads video PLANNED (502 pattern)
 </pre>
 <a class="back" href="../index.html">&larr; Back to library</a>
 </div></body></html>
