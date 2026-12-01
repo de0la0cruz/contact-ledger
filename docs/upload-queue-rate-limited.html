@@ -12,7 +12,7 @@ pre{background:var(--panel);border:1px solid var(--line);border-radius:10px;padd
 </style></head>
 <body><div class="wrap">
 <a class="back" href="../index.html">&larr; Back to library</a>
-<h1>Upload Queue — Rate-Limited</h1><div class="meta">31.1 KB · updated Dec 01, 2026, 03:16 PM ET · source: upload-queue-rate-limited.txt</div>
+<h1>Upload Queue — Rate-Limited</h1><div class="meta">32.8 KB · updated Dec 01, 2026, 04:24 PM ET · source: upload-queue-rate-limited.txt</div>
 <pre>UPLOAD QUEUE — VIDEOS BLOCKED BY PLATFORM RATE LIMITS
 Running list. When a video post hits a daily/rate limit, it goes here per platform,
 and gets uploaded the next day when the cap resets. Remove a line when it posts.
@@ -254,6 +254,35 @@ Essay 14674 — Spotify save — PENDING-UNCERTAIN 2026-12-01 (save-to-spotify f
 - ITEM: Les Bonheurs Essay 2173 transcript comment chunks 2-7 (of 7) | SURFACE: Facebook comments | LIMIT HIT: 2026-12-01 ~3:14 PM ET (HTTP 429 daily limit on comment create; repeat limit on this surface today) | PAUSE-UNTIL: Dec 2, 2026 | RESUME STATUS: PAUSED — resume Dec 2 (post 10126650115312103; chunks in social-videos/essay-2173-facebook-chunks.json)
 - ITEM: Les Bonheurs Essay 2173 video | SURFACE: Instagram @edgar.dela.cruz + @pure_atheologist | LIMIT HIT: surface in daily-limit pause all Dec 1 (repeat) | PAUSE-UNTIL: Dec 2, 2026 | RESUME STATUS: PAUSED — files essay-2173-social-light.mp4 + essay-2173-caption-instagram.txt ready
 - ITEM: Les Bonheurs Essay 2173 transcript thread (27 chunks) + Threads video | SURFACE: Threads | LIMIT HIT: surface at real daily 429 on fresh tests Dec 1 (repeat) | PAUSE-UNTIL: Dec 2, 2026 | RESUME STATUS: PAUSED — essay-2173-threads-thread.json ready; Threads video PLANNED (502 pattern)
+
+=====================================================================
+RATE-LIMIT RETURN SWEEP — Tue Dec 1, 2026, 04:23 PM run (job rate-limit-return-12h)
+=====================================================================
+- Threads text threads (bulk queue): NOT DUE yet — return time
+  Tue Dec 1, 2026, ~6:52 PM ET recorded at the 04:23 AM run is
+  ~2.5h in the future at this 16:23 run. No retry fired.
+  Additionally, fresh real-post tests today after Edgar&#x27;s 12:56 PM
+  supersession (Essay 14333, also Essays 14674/2173) returned
+  HTTP 429 &quot;Threads Write Rate Limit Reached&quot; — a real daily
+  limit, resume Dec 2 for those items. Per the Threads connector
+  stop rule (429 = stop that write kind until next day), no
+  Threads writes were attempted in this run.
+- Threads VIDEO legs (502 media-staging pattern): held with the
+  text threads; not attempted while the write limit binds.
+- Instagram legs (Essays 11874, 9210, 770 pure, 13919, 14808, 8682,
+  5808, 13740, 12390, 1893, 14948, 6822, 14674, 2173, etc.):
+  NOT DUE — PAUSE-UNTIL Wed Dec 2, 2026 (platform daily window).
+- Facebook transcript-comment legs (Mushroom Ep 2 comments 3-4;
+  Essay 14948 comments 2-3; Essay 1370 comment 3; Essay 14674
+  comments 2-3; Essay 2173 chunks 2-7): NOT DUE — resume Dec 2.
+- Gmail held sends (Item 58 entry 4): excluded from this job
+  (never sends employer mail); hard return was Tue Dec 1 ~7:44 AM
+  under its dedicated runonce cron.
+- LinkedIn weekly invitation limit (entry 5): NOT DUE —
+  platform-stated window, week of Dec 7, 2026.
+- Astronomy video: already RESOLVED Nov 29 (6/6) — nothing due.
+Result: 0 retries fired, 0 successes to verify; all items above
+remain stalled per their stated windows (see stall list in run log).
 </pre>
 <a class="back" href="../index.html">&larr; Back to library</a>
 </div></body></html>
