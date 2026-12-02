@@ -12,7 +12,7 @@ pre{background:var(--panel);border:1px solid var(--line);border-radius:10px;padd
 </style></head>
 <body><div class="wrap">
 <a class="back" href="../index.html">&larr; Back to library</a>
-<h1>Upload Queue — Rate-Limited</h1><div class="meta">32.8 KB · updated Dec 01, 2026, 04:24 PM ET · source: upload-queue-rate-limited.txt</div>
+<h1>Upload Queue — Rate-Limited</h1><div class="meta">36.3 KB · updated Dec 02, 2026, 06:49 AM ET · source: upload-queue-rate-limited.txt</div>
 <pre>UPLOAD QUEUE — VIDEOS BLOCKED BY PLATFORM RATE LIMITS
 Running list. When a video post hits a daily/rate limit, it goes here per platform,
 and gets uploaded the next day when the cap resets. Remove a line when it posts.
@@ -283,6 +283,62 @@ RATE-LIMIT RETURN SWEEP — Tue Dec 1, 2026, 04:23 PM run (job rate-limit-return
 - Astronomy video: already RESOLVED Nov 29 (6/6) — nothing due.
 Result: 0 retries fired, 0 successes to verify; all items above
 remain stalled per their stated windows (see stall list in run log).
+
+=====================================================================
+RATE-LIMIT RETURN SWEEP — Wed Dec 2, 2026, 04:23 AM run (job rate-limit-return-12h) — PARTIAL, in progress
+=====================================================================
+- Threads: Essay 1 chunk 16 (idx 15) — feed-checked first (parent
+  18223171186349822, 0 replies). First attempt interrupted by a
+  service restart; re-feed-checked clean (0 replies) before re-fire.
+  Re-fire POSTED — post 18126056911822544. The Dec 1 Threads daily
+  write limit has RESET. Essay 1 thread now 16/26 chunks live;
+  resume chain: chunk 17 (idx 16) replies to 18126056911822544.
+- Threads: Essay 1 chunk 17 attempt — interrupted by a service
+  restart; feed-check after: 0 replies on 18126056911822544 —
+  chunk 17 did NOT land, still owed, no duplicate fired.
+- Facebook: Essay 1370 transcript comment 3 of 3 — feed-checked
+  first (comments 1381518163923657 + 1170747182310604 live, chunk 3
+  absent). POSTED — comment 1617286186370277,
+  https://www.facebook.com/10126649509436283?comment_id=1617286186370277
+  Read-back verified: all 3 comments live. Essay 1370 FB leg CLOSED.
+- Instagram: Essay 5808 @pure_atheologist — feed-check found it
+  ALREADY LIVE via the Dec 1 website route: reel
+  https://www.instagram.com/reel/DgaRP2tsu_a/ (media
+  18140955700648030, Dec 1, 07:10:41). That leg is CLOSED, no repost.
+- Instagram: Essay 11874 @pure_atheologist — feed-check AMBIGUOUS:
+  three caption-less videos on @pure_atheologist at Dec 1
+  04:24–04:32 ET, one may be Essay 11874. NOT re-fired (duplicate
+  risk). Remains PENDING-UNCERTAIN, waiting on a definitive feed ID.
+- Instagram: Essay 9210 @edgar.dela.cruz — feed-checked absent on
+  both accounts; post attempt fired Dec 2 (result pending at log time).
+- LinkedIn weekly limit: NOT due — week of Dec 7, 2026.
+- Gmail held sends: excluded from this job (never sends employer mail).
+- Instagram: Essay 9210 BOTH legs POSTED Dec 2 — @edgar.dela.cruz
+  media 18127924951705779 (read-back verified, caption exact);
+  @pure_atheologist media 18101205179423672 —
+  https://www.instagram.com/reel/Dgce-2szaRv/ (read-back verified).
+  Essay 9210 Instagram legs CLOSED. No 429 hit — the Dec 1 Instagram
+  daily limit has reset.
+REMAINING STALLED after this run (all due Dec 2, not attempted this
+run beyond the one-test-per-surface + Essay 9210 completion above):
+Threads text threads (Essays 1 chunks 17-25, 2, 3, 4, 6, 9, 16, 17,
+18, 22, 23, 24, 625, 2484, 8189, 11139, 5076, 11233, 12937, 4061,
+10371, 14158, 770, 6668, 13919, 14808, 8682, 5808, 13740, 12390,
+1893, 14948, 6822, 14333, 14674, 2173; Pornotheology chunks 14-69;
+Conversation Narration Ep 1 both editions; EDGAREDUARDO Ep 1;
+Mushroom Ep 1 + Ep 2 Threads legs) + all Threads VIDEO legs (502
+pattern) — parked since Nov 29-Dec 1, waiting on: pipeline retry
+sweep throughput (Threads limit now reset, verified by chunk 16).
+Instagram legs for Essays 11874 pure (PENDING-UNCERTAIN, see above),
+770 pure, 13919, 14808, 8682, 13740, 12390, 1893, 14948, 14674,
+2173, 6822 — parked since Dec 1, waiting on: retry sweep (limit
+reset verified by Essay 9210 both legs).
+Facebook comment legs: Mushroom Ep 2 comments 3-4 (post
+10126646914845863), Essay 14948 comments 2-3 (post 10126647720471383),
+Essay 14674 comments 2-3 (post 10126649938745943), Essay 2173 chunks
+2-7 (post 10126650115312103) — parked since Dec 1, waiting on: retry
+sweep (Facebook limit reset verified by Essay 1370 comment 3).
+LinkedIn invites: NOT due — platform window, week of Dec 7, 2026.
 </pre>
 <a class="back" href="../index.html">&larr; Back to library</a>
 </div></body></html>
