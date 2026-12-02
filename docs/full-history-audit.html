@@ -12,7 +12,7 @@ pre{background:var(--panel);border:1px solid var(--line);border-radius:10px;padd
 </style></head>
 <body><div class="wrap">
 <a class="back" href="../index.html">&larr; Back to library</a>
-<h1>Full History Audit</h1><div class="meta">35.1 KB · updated Dec 01, 2026, 10:01 AM ET · source: full-history-audit.md</div>
+<h1>Full History Audit</h1><div class="meta">43.3 KB · updated Dec 02, 2026, 10:08 AM ET · source: full-history-audit.md</div>
 <pre># FULL-HISTORY EXECUTION AUDIT — Monday, November 30, 2026 (~1:15–1:45 PM ET)
 
 Ordered by Edgar, Nov 30, 2026, 1:07 PM ET: *&quot;Every message that I&#x27;ve ever messaged you, go back and read it and execute it. There&#x27;s no message that I haven&#x27;t sent that should not be executed, including this one.&quot;*
@@ -246,6 +246,47 @@ Run: Tue Dec 1, 2026, 10:00 AM ET scheduled scour (job daily-history-scour-10am)
 - iPhones (both): offline this run — no file scour possible.
 - Mac Studio + MacBook Air Desktop scans: PARTIAL (timeout) — counts are lower bounds.
 - AGNG2 worktree scan on the mini: PARTIAL (timeout) — &quot;none found&quot;, not proven absent.
+# Daily History Scour — Tuesday, December 1, 2026 (America/Detroit, midnight–midnight)
+Run: Wed Dec 2, 2026, 10:00 AM ET scheduled scour (job daily-history-scour-10am). Read-only scour; nothing on any host was changed by the searching itself.
+
+## 1. Desktop activity
+- VM (this host): 24,023 files in ~/workspace carry a Dec 1 mtime (24,018 captured in vm-files-dec1.txt in this folder); excluding .hatch-browser cache, agent workdirs, spark-engine, ts-spaces/space versions/data and self_improvement staging: 4,754 work files. Largest work clusters: Chaucer 1,835, neopostmodernism-podcast 515, podcasts 269, job-campaign 142, goals 147, comedy-series 69, folds-videos 58, daily-briefing 38, mushroom-channel 38.
+- Notable VM work Dec 1: the Chaucer archive build/rename and its front-end split files chaucer-front-00…08, GODISALIVE.md / SOP-CONSOLIDATED / master-task-list updates, dec2 hearing packet/prep, Historias canon expansion (SERIES.md), Folds daily-short direction, Latest in AI change list, podcast catch-up records, Cardinal Health applications submitted (per settled record in MEMORY.md).
+- Mac Studio Desktop (files.search, partial — timeout after 32,768 scanned): 2 in-window hits — the folder &quot;CERG-R(ASe)LDLOMLAN SOURCE&quot; under Desktop/agng2/agng2 Studio (modified Dec 1 13:45 UTC) and les-bonheurs-complete-transcripts.txt (576,546 B) inside it. Studio main channel first returned node_offline; its recovery line reported healthy/connected and connection.repair reported healthy, after which the Desktop search succeeded — optics fault in the main channel, not a down machine.
+- Mac mini Desktop (files.search, partial — timeout after 34,304 scanned): 5 in-window hits — Desktop/GODISALIVE.md (76,369 B, Dec 1 13:48 UTC) and the Obsidian Vault &quot;Chaucer Graph&quot; folder with graph.json (602,023 B) and GRAPHIFY-LINK.md (2,549 B), both Dec 1 20:33 UTC.
+- Mac mini home-wide search (partial, timeout after 32,256 scanned): the newest 50 in-window files are almost all agent-tools/*.txt (~80,655 B each, recurring through the day) and terminals/*.txt — agent/Face-side tooling activity, not human documents.
+- MacBook Air (files.search over /Users, partial — timeout after 25,600 scanned): 6 in-window hits, all Apple Music library files (Music Library.musiclibrary, Library.musicdb 807,377 B, MusicCatalogData.db 1,294,336 B, modified Dec 1 ~21:14 UTC). No Desktop documents were found in the scanned portion; the scan was partial, so absence of other Air files is NOT claimed.
+- iPhones: UNREACHABLE for file scour — iPhone, iPhone 12 Pro Max and iPhone 16 Pro Max all show connection_state offline in device.list this run (16 Pro Max last seen Dec 2 13:24 UTC, 12 Pro Max Dec 2 12:56 UTC). No file data invented for them.
+
+## 2. Mail
+- iCloud mail (edgar.delacruz9@icloud.com, via Apple Mail on Mac mini; Studio Apple Mail could not be read separately because the Studio main channel was offline at first attempt): 778 total matches in the Dec 1 ET window. The newest 50 (Dec 1 evening ET) are dominated by Indeed Apply &quot;Complete your application: … AI Trainer&quot; notices and Indeed employer messages (KC Research, The Hire Agency, ZF Consultants, Self/independent contractor), plus: Kari Heath&#x27;s &quot;Re: Our consultation tonight 12/1/2026 — 8:00 PM ET&quot; with attachment &quot;3 Compensation Scenarios.jpeg&quot;; Holly King (Nexpath) in Junk, &quot;Michigan licensing information — next steps&quot; with an image attachment; Lisa York&#x27;s updated Fri Dec 4 interview invitation; Gabriel Self&#x27;s updated Mon Dec 7 invitation; John Snow Labs and Firely application thank-yous; Spotify login/code notices; Elevate Leaders and Anchor Benefit Advisors Dec 2 reminders. Sent that evening (in the sampled 50): Edgar to holly.king@nexpathgroup.com (Re: Michigan licensing), to lisayorkceo@gmail.com (Fri Dec 4 conflict/alternatives), to gabeself.moneyministry@gmail.com (moving Mon Dec 7 to 4:15 PM ET), to kari@myvitalsyncwellness.com (Re: consultation tonight), to rick.williamson.gfi@gmail.com (moving Dec 3 call to Tue Dec 8), and to podcastsupport@apple.com (delete draft show — Historias de los Dioses de México). Full 778 counted, not individually listed; only the newest 50 were itemised.
+- Gmail (de0la0cruz@gmail.com): connected. resultSizeEstimate 201 messages in the Dec 1 window (Gmail&#x27;s own estimate, not a distinct-thread count). Newest 50 sampled include: a sent message from Edgar (Dec 1 18:21 ET) &quot;RE: Clinical research and biotech sales — 15 years (IQVIA, Karmanos, Marken)&quot;; Apple receipt for iCloud+ 6 TB ($29.99, Order ID ML7XFTYQ3D); GitHub billing-problem notice; Target Drive Up pickup notices; Scholarships.com deadlines; Beehiiv Opening Bell, Perpay, Wegmans, Michaels and InDebted/Affirm mail.
+
+## 3. iCloud
+- iCloud Drive as a distinct source: UNREACHABLE — no iCloud Drive connector/read route in this run. Partial evidence of sync that day: GODISALIVE.md appearing on the mini Desktop Dec 1, the Obsidian &quot;Chaucer Graph&quot; graph.json landing on the mini Desktop, the CERG source folder activity on the Studio Desktop, and the iCloud mailbox activity in §2, which is itself iCloud-hosted. The Chaucer iCloud live-link copy could not be independently verified in this run.
+
+## 4. ChatGPT history
+- UNREACHABLE — no signed-in ChatGPT session was read on any host in this run, and no connector exists for it. No content invented.
+
+## 5. Muse history
+- Extensive Dec 1 activity is verified in Edgar&#x27;s own records: ~/memory/2026-12-01.md is a 6,740-line day log for Dec 1, and operating-library-log-batch-2026-12-01.json / -full.json carry the day&#x27;s log into the Operating Library. chat.list this run shows 3 chats (main chat, Instagram, &quot;Perceptions of workplace happiness&quot;); the main chat was the Dec 1 working channel (voice calls and rulings throughout the day per MEMORY.md settled entries: Chaucer rename, five-host rollout, Historias canon, Folds direction, Cardinal Health submissions, Dec 2 hearing prep). Individual message-by-message enumeration of the main chat was not performed in this run; the day log above is the verified record.
+
+## 6. Grok history
+- PARTIAL / UNREACHABLE as a conversation record — no Grok conversation export was read. Evidence of Face/GbotAR0-side activity on the Mac mini Dec 1: the recurring agent-tools/*.txt files (~80,655 B each, all day Dec 1, newest 50 sampled) and terminals/*.txt under /Users/edgardelacruz. A mini home search for &quot;GbotAR0&quot; hit the scan limit (100,001 scanned, partial) with 0 matches in the scanned portion — absence is NOT claimed. On the VM, ~/workspace/gbotar0 exists with 6 Dec 1-mtime files.
+
+## 7. CERG-R(ASe)LDLOMLAN generations
+- VM: 54 files with Dec 1 mtime under cerg-related paths (~/workspace/cerg-reading: CERG-R-ASe-LDLOMLAN-S13-S26-Guide.md, CERG-SOURCE-INVENTORY.md/.txt, PODCAST-SOURCE.md/.txt, corpus and inventories inventory-core / inventory-generations / inventory-thirdparty), plus 28 dioses-de-mexico (Historias) files and 63 folds-videos files in-window.
+- Mac Studio: the &quot;CERG-R(ASe)LDLOMLAN SOURCE&quot; folder on the Desktop (agng2/agng2 Studio) was modified Dec 1 13:45 UTC, containing les-bonheurs-complete-transcripts.txt (576,546 B) modified at the same time.
+- Mac mini / Air AGNG2 trees: not separately enumerated — the mini home search was partial (scan limit) and the Air scan was partial; absence is NOT claimed.
+- Podcast/media generation on the VM Dec 1 (in-window mtimes): neopostmodernism-podcast 515 files, podcasts 269, comedy-series 69, folds-videos 58, daily-briefing 38, mushroom-channel 38 — generation activity, counted by file mtime, not a verified publish count. No GREEN/LIVE/PASS is claimed for any of it.
+
+## Unreachable / partial — named plainly
+- iPhones (all three): UNREACHABLE, offline.
+- ChatGPT history: UNREACHABLE, no readable session/route.
+- iCloud Drive as a distinct source: UNREACHABLE, no connector route; partial sync evidence in §3.
+- Grok conversation content: UNREACHABLE; only Face/agent tooling file activity on the mini was evidenced.
+- Mac Studio Apple Mail: not read separately (main channel offline at first attempt; recovery healthy, Desktop search succeeded after repair) — iCloud mail was read via the mini instead, same mailbox.
+- All Mac file searches were partial (timeout/scan-limit); counts are lower bounds, and no ABSENT claim is made from them.
 </pre>
 <a class="back" href="../index.html">&larr; Back to library</a>
 </div></body></html>
