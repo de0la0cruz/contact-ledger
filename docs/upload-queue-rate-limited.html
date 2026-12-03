@@ -12,7 +12,7 @@ pre{background:var(--panel);border:1px solid var(--line);border-radius:10px;padd
 </style></head>
 <body><div class="wrap">
 <a class="back" href="../index.html">&larr; Back to library</a>
-<h1>Upload Queue — Rate-Limited</h1><div class="meta">36.3 KB · updated Dec 02, 2026, 06:49 AM ET · source: upload-queue-rate-limited.txt</div>
+<h1>Upload Queue — Rate-Limited</h1><div class="meta">39.8 KB · updated Dec 02, 2026, 07:22 PM ET · source: upload-queue-rate-limited.txt</div>
 <pre>UPLOAD QUEUE — VIDEOS BLOCKED BY PLATFORM RATE LIMITS
 Running list. When a video post hits a daily/rate limit, it goes here per platform,
 and gets uploaded the next day when the cap resets. Remove a line when it posts.
@@ -339,6 +339,66 @@ Essay 14674 comments 2-3 (post 10126649938745943), Essay 2173 chunks
 2-7 (post 10126650115312103) — parked since Dec 1, waiting on: retry
 sweep (Facebook limit reset verified by Essay 1370 comment 3).
 LinkedIn invites: NOT due — platform window, week of Dec 7, 2026.
+
+=====================================================================
+RATE-LIMIT RETURN SWEEP — Wed Dec 2, 2026, 04:23 PM run (job rate-limit-return-12h) — scheduled 16:23 ET; writes ran 16:24–19:22 ET due to repeated service restarts
+=====================================================================
+- Threads: Essay 1 chunk 17 (idx 16, replying to chunk-16 post
+  18126056911822544) — feed-checked first (0 replies, chunk absent).
+  TWO publish attempts, each interrupted by a service restart;
+  feed-check after EACH confirmed 0 replies — chunk 17 did NOT
+  land, no duplicate. NOT fired a third time. Still owed; resume
+  chain unchanged: chunk 17 replies to 18126056911822544.
+  Essay 1 thread remains 16/26 chunks live.
+- Facebook: Mushroom Channel Ep 2 transcript comment 3 of 4 (post
+  10126646914845863; comments 1-2 live: 1180581704827938,
+  2014852573221083) — feed-checked first (comment 3 absent).
+  ONE comment attempt (fb-comment-3.txt) — session died mid-call
+  (service restart); feed-check after: still only comments 1-2
+  live, comment 3 absent. Outcome UNKNOWN/interrupted — may land
+  late; do NOT re-fire without a fresh feed-check. Comment 4 not
+  attempted (depends on 3 landing in order).
+- Instagram: Essay 11874 @pure_atheologist — feed-checked (recent
+  posts read); still NO definitive identification of the essay
+  video among the caption-less Dec 1 posts. Remains
+  PENDING-UNCERTAIN — NOT re-fired (duplicate risk). No Instagram
+  write attempted this run (all writes this run were interrupted
+  by service restarts on the other surfaces).
+- Threads VIDEO legs (502 media-staging pattern): not attempted —
+  held with the text threads.
+- LinkedIn weekly limit: NOT due — week of Dec 7, 2026.
+- Gmail held sends: excluded from this job (never sends employer mail).
+Result: 0 verified successes this run; 0 fresh 429s (no platform
+refused a write — the failures were service restarts on our side,
+not platform limits).
+REMAINING STALLED after this run:
+Threads text threads — Essays 1 chunks 17-25, 2, 3, 4, 6, 9, 16,
+17, 18, 22, 23, 24, 625, 2484, 8189, 11139, 5076, 11233, 12937,
+4061, 10371, 14158, 770, 6668, 13919, 14808, 8682, 5808, 13740,
+12390, 1893, 14948, 6822, 14333, 14674, 2173; Pornotheology
+chunks 14-69; Conversation Narration Ep 1 both editions;
+EDGAREDUARDO Ep 1; Mushroom Ep 1 + Ep 2 Threads legs — parked
+since Nov 29–Dec 1 (1–3 days), waiting on: pipeline retry-sweep
+throughput; this run&#x27;s Threads writes were interrupted by
+service restarts, NOT a platform limit (Dec 2 AM run verified
+the Threads limit reset via chunk 16).
+Threads VIDEO legs (Essays 1-23 + others) — parked since Nov 30,
+waiting on: Threads media endpoint (502 pattern) + text-thread
+throughput.
+Instagram legs — Essays 11874 pure (PENDING-UNCERTAIN, waiting on
+a definitive feed ID), 770 pure, 13919, 14808, 8682, 13740,
+12390, 1893, 14948, 14674, 2173, 6822 — parked since Dec 1
+(~1 day), waiting on: retry-sweep throughput (limit reset
+verified Dec 2 AM by Essay 9210 both legs posting).
+Facebook comment legs — Mushroom Ep 2 comments 3-4 (comment 3
+attempt interrupted this run, feed-checked absent, may land
+late), Essay 14948 comments 2-3 (post 10126647720471383),
+Essay 14674 comments 2-3 (post 10126649938745943), Essay 2173
+chunks 2-7 (post 10126650115312103) — parked since Dec 1,
+waiting on: retry-sweep throughput (Facebook limit reset
+verified Dec 2 AM by Essay 1370 comment 3 posting).
+LinkedIn invites (6 unsent + DM/connection campaigns) — NOT due,
+waiting on: platform-stated window, week of Dec 7, 2026.
 </pre>
 <a class="back" href="../index.html">&larr; Back to library</a>
 </div></body></html>
