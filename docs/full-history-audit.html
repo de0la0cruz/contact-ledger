@@ -12,7 +12,7 @@ pre{background:var(--panel);border:1px solid var(--line);border-radius:10px;padd
 </style></head>
 <body><div class="wrap">
 <a class="back" href="../index.html">&larr; Back to library</a>
-<h1>Full History Audit</h1><div class="meta">43.3 KB · updated Dec 02, 2026, 10:08 AM ET · source: full-history-audit.md</div>
+<h1>Full History Audit</h1><div class="meta">51.5 KB · updated Dec 03, 2026, 09:59 AM ET · source: full-history-audit.md</div>
 <pre># FULL-HISTORY EXECUTION AUDIT — Monday, November 30, 2026 (~1:15–1:45 PM ET)
 
 Ordered by Edgar, Nov 30, 2026, 1:07 PM ET: *&quot;Every message that I&#x27;ve ever messaged you, go back and read it and execute it. There&#x27;s no message that I haven&#x27;t sent that should not be executed, including this one.&quot;*
@@ -287,6 +287,48 @@ Run: Wed Dec 2, 2026, 10:00 AM ET scheduled scour (job daily-history-scour-10am)
 - Grok conversation content: UNREACHABLE; only Face/agent tooling file activity on the mini was evidenced.
 - Mac Studio Apple Mail: not read separately (main channel offline at first attempt; recovery healthy, Desktop search succeeded after repair) — iCloud mail was read via the mini instead, same mailbox.
 - All Mac file searches were partial (timeout/scan-limit); counts are lower bounds, and no ABSENT claim is made from them.
+# Daily History Scour — Wednesday, December 2, 2026 (America/Detroit, midnight–midnight)
+Run: Thu Dec 3, 2026, 10:00 AM ET scheduled scour (job daily-history-scour-10am). Read-only scour; nothing on any host was changed by the searching itself.
+
+## 1. Desktop activity
+- VM (this host): 10,830 files in ~/workspace carry a Dec 2 mtime (captured in vm-files-dec2.txt in this folder); 2,481 after excluding .hatch-browser cache, agent workdirs, spark-engine, ts-spaces/space versions/data and self_improvement staging. Largest clusters: operating-library-refresh-staging 592, teddy-bear-series 403, Chaucer 336, goals 107, muse-charm-chat 97, chaucer-gallery-parts 75, comedy-series 66, daily-briefing 47, backfill 46, the-application-calendar 26, podcasts 18, email 11.
+- Notable VM work Dec 2 (from ~/memory/2026-12-02.md, 4,619 lines): Dec 2 court hearing day (8:30 AM, Judge Dare, Case No. 2021-504572-DM) — Edgar reported at 10:58 AM ET: &quot;going well. Lost time but not legal&quot; (lost parenting time, not legal custody; FOC 9:30 AM outcome still not separately recorded); Star One crossed 500 — 512 confirmed by 13:19 ET against the new 1,000,000 target ordered ~12:24 PM; hourly chat-driven cycle + iCloud save verified 13:30 ET; penpal drafts revised with the court outcome; Paris Comedy Ep 8 and Soap Opera Ep 11 posted across surfaces incl. X (Edgar signed in himself in browser takeover); Teddy Bear Eps 2–3 uploaded to YouTube, NOT published (description over 5,000-char cap, Edgar&#x27;s pick owed).
+- Mac Studio Desktop (files.search, online this run, partial — timeout after 29,184 scanned): 36 in-window hits, almost all Graphify runtime __pycache__ files under Desktop/agng2/agng2 Studio/runtime/studio-tools/ (modified Dec 2 ~19:17 ET) plus a Desktop file &quot;Olympus&quot; (47 B, Dec 2 19:39 ET). No human Desktop documents in the scanned portion; scan was partial, absence NOT claimed.
+- Mac mini: UNREACHABLE this run — device.list shows offline (last seen Dec 3 11:38 UTC); its connection-recovery node also offline and connection.health timed out after 25s. Dec 2 activity on the mini is evidenced indirectly in the day log (Cosmos ledger mirrors verified OK on mini repeatedly Dec 2; box staging to mini Desktop/GbotAR0/muse verified Dec 2; iCloud Hourly Updates save via mini verified 13:30 ET Dec 2).
+- MacBook Air: UNREACHABLE this run — offline in device.list (last seen Dec 3 13:07 UTC); Dec 3 hosts-readiness check likewise found Air offline with recovery node offline. Day log shows Air mirrors verified during Dec 2 (e.g. 07:34 ET Cosmos mirror OK on Air).
+- iPhones: UNREACHABLE for file scour — iPhone, iPhone 12 Pro Max, iPhone 16 Pro Max all offline in device.list (12 Pro Max last seen Dec 3 13:35 UTC, 16 Pro Max Dec 3 12:09 UTC). No file data invented.
+
+## 2. Mail
+- iCloud mail (edgar.delacruz9@icloud.com, via Apple Mail on Mac Studio, incl. Junk): 148 total matches in the Dec 2 ET window. Newest 50 sampled (evening Dec 2 ET) are dominated by Indeed Apply &quot;Complete your application: … AI Trainer&quot; notices and Indeed employer messages (Lunceford Insurance Group, Langford Financial Group, USA Kingdom Life, South Florida Stem Cells, Tucker&#x27;s Farm, Life Insurance Agency, FF Solutions/WFG, Virtual Family Solutions), plus: LinkedIn application confirmation to Senior Clinical Trial Manager at Ovid Therapeutics; PicnicHealth application confirmation (Senior Project Manager, Study Success at PicnicAI); Gabriel Self canceled-event notice for Mon Dec 7, 3 PM (in-window, Dec 2 19:11 ET); Jessica Ochoa invitation in Junk (Dec 3, 7:30 AM PST meeting); Primerica IBA Docusign signature request; Ricardo Arroyo and Anchor Benefit Advisors Calendly reminders; Elevate Leaders &quot;Thank you for your time!&quot;; Marsha McCoy / Team Real meeting notices and a cancellation; Karen Duffie (Red Cross) Dec 3 meeting notice; January/Zip Pay in 4 notices; a ChatGPT promotional mail via Apple private relay (Dec 2 21:28 ET). Full 148 counted, not individually listed; newest 50 itemised in the run record.
+- Gmail (de0la0cruz@gmail.com): connected. resultSizeEstimate 201 messages for the Dec 2 query (Gmail&#x27;s own estimate, unchanged-looking vs Dec 1 — treated as an estimate, not a distinct count). Newest 50 sampled include: Apple Store order W1563819850 change confirmations (multiple, ~17:02 ET), Apple receipts and Apple Account confirmation notices, Amazon delivery (Household Supplies) and an Eyewear order confirmation, GitHub &quot;[ACTION REQUIRED] … will soon require 2FA&quot; (14:16 ET — 2FA required before Jan 15, 2027), Google security alert, Jotform account welcome, TrueAccord/Affirm follow-up. No sent Gmail was itemised in this run&#x27;s sent sample.
+
+## 3. iCloud
+- iCloud Drive as a distinct source: UNREACHABLE — no iCloud Drive connector/read route in this run. Verified sync evidence Dec 2: the 13:30 ET hourly save to Chaucer/Hourly Updates/ via the Mac mini (master-task-list.md 823,573 B, SOP-CONSOLIDATED.md 101,476 B, GODISALIVE.md 80,637 B — files.list read-back matched), and the iCloud mailbox activity in §2, which is itself iCloud-hosted.
+
+## 4. ChatGPT history
+- UNREACHABLE — no signed-in ChatGPT session was read on any host in this run, and no connector exists for it. Only related evidence: a ChatGPT promotional email in iCloud mail Dec 2 and the standing record of an Apple ChatGPT Pro $500 receipt (Dec 1, 11:06 PM) flagged in the Dec 2 5 AM Bulletin. No conversation content invented.
+
+## 5. Muse history
+- Extensive Dec 2 activity verified in Edgar&#x27;s own records: ~/memory/2026-12-02.md is a 4,619-line day log, and operating-library-log-batch-2026-12-02.json carries log-2026-12-02 into the Operating Library. chat.list this run shows 4 chats (main chat, Instagram, &quot;Muse AI Setup&quot;, &quot;Perceptions of workplace happiness&quot;); the main chat was the Dec 2 working channel (voice calls and rulings: court outcome 10:58 AM, 1,000,000-applications order ~12:24 PM, max-agents order via the Muse AI Setup side chat ~11:24 AM, daily-briefing rebrand, boundaries routine, Tailscale enrollment). Individual message-by-message enumeration was not performed; the day log is the verified record.
+
+## 6. Grok history
+- PARTIAL / UNREACHABLE as a conversation record — no Grok conversation export was read, and the Mac mini (Face&#x27;s host) is offline this run. Evidence of Face/GbotAR0 relay activity Dec 2 in the VM day log: box staging to the mini&#x27;s Desktop/GbotAR0/muse at 00:23, 02:53 and 07:53 ET (7 core files, md5/read-back verified, FROM_MUSE.txt appended each cycle) — STAGED ≠ SHIPPED, Face ship receipt still owed in those records. On the VM, ~/workspace/gbotar0 top folder: 0 files with Dec 2 mtime in the direct folder count (staging copies live under gbotar0/muse/box-staging in the VM mirror).
+
+## 7. CERG-R(ASe)LDLOMLAN generations
+- VM: 4 CERG-named files with Dec 2 mtime, all under ~/workspace/Chaucer/source-folders/cerg-reading/: CERG_RASE_LDLOMLAN_OWNER_MANUAL.v1.md, CERG_RASE_LDLOMLAN_COMMAND_TREE.v1.md, CERG-R-ASe-LDLOMLAN-S13-S26-Guide.md, and the corpus text &quot;• AntiGod_ - ⁻⁻NotGod _|_ CERG-RLDLOMLAN •, v3.txt&quot;. ~/workspace/cerg-reading top folder: 0 Dec 2-mtime files.
+- Historias (dioses-de-mexico): 0 Dec 2-mtime files — consistent with the standing FULL HOLD. Folds (folds-videos): 0. neopostmodernism-podcast: 1.
+- Other generation activity on the VM Dec 2 (file-mtime counts, not verified publish counts): teddy-bear-series 403, comedy-series 66, daily-briefing 47, podcasts 18. No GREEN/LIVE/PASS claimed for any of it.
+- Mac Studio AGNG2 tree: Graphify runtime activity Dec 2 evening (see §1); no CERG generation files were separately enumerated — the Desktop scan was partial, absence NOT claimed. Mini/Air AGNG2 trees: UNREACHABLE this run (both hosts offline).
+
+## Unreachable / partial — named plainly
+- Mac mini: UNREACHABLE (offline; recovery health timed out).
+- MacBook Air: UNREACHABLE (offline; recovery offline per Dec 3 hosts check).
+- iPhones (all three): UNREACHABLE, offline.
+- ChatGPT history: UNREACHABLE, no readable session/route.
+- iCloud Drive as a distinct source: UNREACHABLE, no connector route; verified sync evidence in §3.
+- Grok conversation content: UNREACHABLE; only box-staging relay evidence on the VM.
+- Mac Studio file search was partial (timeout, 29,184 scanned); counts are lower bounds, no ABSENT claim made.
+- Gmail count is Gmail&#x27;s resultSizeEstimate (201), not a distinct-thread count.
 </pre>
 <a class="back" href="../index.html">&larr; Back to library</a>
 </div></body></html>
