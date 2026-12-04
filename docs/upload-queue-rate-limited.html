@@ -12,7 +12,7 @@ pre{background:var(--panel);border:1px solid var(--line);border-radius:10px;padd
 </style></head>
 <body><div class="wrap">
 <a class="back" href="../index.html">&larr; Back to library</a>
-<h1>Upload Queue — Rate-Limited</h1><div class="meta">43.5 KB · updated Dec 03, 2026, 06:58 AM ET · source: upload-queue-rate-limited.txt</div>
+<h1>Upload Queue — Rate-Limited</h1><div class="meta">48.0 KB · updated Dec 03, 2026, 11:15 PM ET · source: upload-queue-rate-limited.txt</div>
 <pre>UPLOAD QUEUE — VIDEOS BLOCKED BY PLATFORM RATE LIMITS
 Running list. When a video post hits a daily/rate limit, it goes here per platform,
 and gets uploaded the next day when the cap resets. Remove a line when it posts.
@@ -462,6 +462,73 @@ throughput (Facebook limit reset verified Dec 2 AM by Essay 1370
 comment 3 and Dec 3 by Mushroom Ep 2 comments 3-4).
 LinkedIn invites (6 unsent + DM/connection campaigns) — NOT due,
 waiting on: platform-stated window, week of Dec 7, 2026.
+
+=====================================================================
+RATE-LIMIT RETURN SWEEP — Thu Dec 3, 2026, 04:23 PM run (job rate-limit-return-12h) — writes ran 16:24-19:09 ET
+=====================================================================
+- Threads: Essay 1 chunk 17 (idx 16, replying to chunk-16 post
+  18126056911822544) — feed-checked first (0 replies, chunk absent).
+  First publish attempt interrupted by a service restart;
+  feed-check after confirmed 0 replies — chunk did NOT land, no
+  duplicate. Second attempt POSTED — post 18083580113392412,
+  https://www.threads.com/@edgar.dela.cruz/post/DggUY3Ejkg2Wlx1RS0h-bLLCV06uatelWUFRlc0
+  Read-back verified (text exact). Essay 1 thread now 17/26 chunks
+  live; resume chain: chunk 18 (idx 17) replies to 18083580113392412.
+  No 429 — the Threads limit remains reset.
+- Facebook: Essay 14948 transcript comment 2 of 3 (post
+  10126647720471383; chunk 1 is LIVE in the post caption — not
+  re-posted) — feed-checked first (comments list empty, chunks 2-3
+  absent). ONE comment attempt interrupted by a service restart;
+  feed-check after: comments still empty — comment 2 did NOT land
+  at check time, outcome UNKNOWN/interrupted (may land late);
+  do NOT re-fire without a fresh feed-check. Comment 3 not
+  attempted (depends on 2 landing in order).
+- Instagram: Essay 770 @pure_atheologist — feed-checked first
+  (recent posts read; no Essay 770 video/caption present).
+  POSTED Dec 3 — media 17912602290599062,
+  https://www.instagram.com/reel/DggYeFbOmYs/ (read-back verified,
+  caption exact, 671.5s video). Essay 770 @pure_atheologist leg
+  CLOSED. No 429 — the Instagram daily limit remains reset.
+  (Essay 770 Threads thread + video remain owed, see below.)
+- Threads VIDEO legs (502 media-staging pattern): not attempted —
+  held with the text threads.
+- LinkedIn weekly limit: NOT due — week of Dec 7, 2026.
+- Gmail held sends: excluded from this job (never sends employer mail).
+Result: 2 verified successes (Threads Essay 1 chunk 17; IG Essay 770
+pure); 1 interrupted/unknown (FB Essay 14948 comment 2, feed-checked
+absent); 0 fresh 429s.
+REMAINING STALLED after this run:
+Threads text threads — Essays 1 chunks 18-25, 2, 3, 4, 6, 9, 16,
+17, 18, 22, 23, 24, 625, 2484, 8189, 11139, 5076, 11233, 12937,
+4061, 10371, 14158, 770, 6668, 13919, 14808, 8682, 5808, 13740,
+12390, 1893, 14948, 6822, 14333, 14674, 2173; Pornotheology
+chunks 14-69; Conversation Narration Ep 1 both editions;
+EDGAREDUARDO Ep 1; Mushroom Ep 1 + Ep 2 Threads legs — parked
+since Nov 29-Dec 1 (2-4 days), waiting on: pipeline retry-sweep
+throughput (Threads limit reset, verified again today by chunk 17).
+Threads VIDEO legs (Essays 1-23 + others) — parked since Nov 30,
+waiting on: Threads media endpoint (502 pattern) + text-thread
+throughput.
+Instagram legs — Essays 13919, 14808, 8682, 13740, 12390, 1893,
+14948, 14674, 2173, 6822 — parked since Dec 1 (~2 days), waiting
+on: retry-sweep throughput (limit reset verified Dec 2 by Essay
+9210, Dec 3 AM by Essay 11874 pure, and this run by Essay 770 pure).
+Facebook comment legs — Essay 14948 comments 2-3 (comment 2 attempt
+interrupted this run, feed-checked absent, may land late),
+Essay 14674 comments 2-3 (post 10126649938745943), Essay 2173
+chunks 2-7 (post 10126650115312103) — parked since Dec 1, waiting
+on: retry-sweep throughput (Facebook limit reset verified Dec 2-3).
+LinkedIn invites (6 unsent + DM/connection campaigns) — NOT due,
+waiting on: platform-stated window, week of Dec 7, 2026.
+
+=====================================================================
+DAILY 5 CLOSEOUT PARK — Thu Dec 3, 2026, 11:15 PM ET (Day 4)
+=====================================================================
+- Soap Opera Ep 12 — X leg — STAGED (host Chrome/Safari / iPhone route only; no host session available to this run) | WAITING-ON-EDGAR host route
+- Paris Comedy Ep 9 &quot;The Service Lift&quot; — X leg — STAGED (host route only) | WAITING-ON-EDGAR host route
+- ENTROPY Ep 13 &quot;Order Hears the Name&quot; — X leg — STAGED (host route only) | WAITING-ON-EDGAR host route
+- Daily Briefing Ep 4 — FB / IG-main / Threads legs — WAITING-ON-EDGAR (approval cards unapproved, CLI timed out unexecuted; feed-checked absent) | IG-pure PLANNED | Apple PENDING | X STAGED | Bluesky STAGED (text+link once YouTube live) | YouTube STAGED
+- Daily Briefing Restart Episode — FB / IG-main / Threads legs — WAITING-ON-EDGAR (same card block, feed-checked absent) | IG-pure PLANNED | Apple PENDING | X STAGED | Bluesky STAGED | YouTube STAGED
 </pre>
 <a class="back" href="../index.html">&larr; Back to library</a>
 </div></body></html>
