@@ -12,7 +12,7 @@ pre{background:var(--panel);border:1px solid var(--line);border-radius:10px;padd
 </style></head>
 <body><div class="wrap">
 <a class="back" href="../index.html">&larr; Back to library</a>
-<h1>Upload Queue — Rate-Limited</h1><div class="meta">48.7 KB · updated Dec 07, 2026, 04:21 PM ET · source: upload-queue-rate-limited.txt</div>
+<h1>Upload Queue — Rate-Limited</h1><div class="meta">53.5 KB · updated Dec 07, 2026, 04:31 PM ET · source: upload-queue-rate-limited.txt</div>
 <pre>UPLOAD QUEUE — VIDEOS BLOCKED BY PLATFORM RATE LIMITS
 Running list. When a video post hits a daily/rate limit, it goes here per platform,
 and gets uploaded the next day when the cap resets. Remove a line when it posts.
@@ -531,6 +531,84 @@ DAILY 5 CLOSEOUT PARK — Thu Dec 3, 2026, 11:15 PM ET (Day 4)
 - Daily Briefing Restart Episode — FB / IG-main / Threads legs — WAITING-ON-EDGAR (same card block, feed-checked absent) | IG-pure PLANNED | Apple PENDING | X STAGED | Bluesky STAGED | YouTube STAGED
 - Les Bonheurs Essay 5653 — Threads text thread PARTIAL: 15/26 chunks posted Dec 7, 2026 (chunk 0 = 18395599960225308 … chunk 14 = 18646749946045406); chunk 15 hit a real HTTP 429 Threads daily write limit. RESUME from chunk 15 when the limit lifts — state: ~/workspace/neopostmodernism-podcast/social-videos/essay-5653-threads-state.json; chunks: essay-5653-threads-thread.json (same folder). Do not restart the thread.
 - Les Bonheurs Essay 11298 — Threads text thread STAGED (21 chunks, ~/workspace/neopostmodernism-podcast/social-videos/essay-11298-threads-thread.json): NOT attempted Dec 7, 2026 because the Threads daily write limit was proven real this run (HTTP 429 on Essay 5653 chunk 15). Post the full thread when the limit lifts.
+
+=====================================================================
+RATE-LIMIT RETURN SWEEP — Mon Dec 7, 2026, 04:23 PM run (job rate-limit-return-12h)
+=====================================================================
+- Threads: NO writes attempted. A fresh real HTTP 429 &quot;Threads
+  Write Rate Limit Reached&quot; was hit TODAY Dec 7 (~3:52 PM ET) on
+  Essay 5653 chunk 15 (15/26 chunks live, last 18646749946045406;
+  state essay-5653-threads-state.json). Per the Threads connector
+  stop rule, publishing writes stop until the next day.
+  RE-PARKED to Tue Dec 8, 2026, morning: Essay 5653 (resume chunk
+  15, do NOT restart), Essay 11298 (21 chunks, staged, not
+  attempted Dec 7 for the same reason), and the whole older
+  Threads text-thread backlog (Essay 1 chunks 18-25, Essays 2, 3,
+  4, 6, 9, 16, 17, 18, 22, 23, 24, 625, 2484, 8189, 11139, 5076,
+  11233, 12937, 4061, 10371, 14158, 770, 6668, 13919, 14808,
+  8682, 5808, 13740, 12390, 1893, 14948, 6822, 14333, 14674,
+  2173; Pornotheology chunks 14-69; Conversation Narration Ep 1
+  both editions; EDGAREDUARDO Ep 1; Mushroom Ep 1 + Ep 2 Threads
+  legs) + all Threads VIDEO legs (502 pattern, held with text).
+- Facebook: Essay 14948 transcript comments 2-3 (post
+  10126647720471383; chunk 1 live in the caption) — feed-checked
+  first: comments list EMPTY, so the Dec 3 PM interrupted comment
+  2 attempt did NOT land late. Comment 2 POSTED — 1890309815483154,
+  https://www.facebook.com/10126647720471383?comment_id=1890309815483154
+  Comment 3 POSTED — 1599978175271493,
+  https://www.facebook.com/10126647720471383?comment_id=1599978175271493
+  Read-back verified: both comments live, in order. Essay 14948
+  Facebook leg CLOSED. No 429 — Facebook limit remains reset.
+- Instagram: Essay 13919 @pure_atheologist — feed-checked first
+  (recent posts read; no Essay 13919 video/caption present; its
+  Dec 1 attempts were a refused CLI 429 and a blocked website
+  route, no uncertain outcome). POSTED Dec 7 — media
+  18579330646078359, https://www.instagram.com/reel/DgqZfG3xg9A/
+  (read-back verified, caption exact, 666.5s video). Essay 13919
+  @pure_atheologist leg CLOSED. No 429.
+- LinkedIn weekly invitation limit (Item 58 entry 5): window
+  week of Dec 7, 2026 is NOW OPEN (due). No LinkedIn connector
+  exists for this job (connector search found none) — the 6
+  unsent invites + DM/connection campaigns cannot be sent from
+  this run; they wait on a host/browser LinkedIn route. This job
+  never sends employer messages in any case.
+- Gmail held sends: excluded from this job (never sends
+  employer mail).
+Result: 3 verified successes (FB Essay 14948 comments 2 + 3;
+IG Essay 13919 pure); 0 fresh 429s in this run (the Threads 429
+was hit earlier today by the Essay 5653 production run).
+REMAINING STALLED after this run:
+Threads text threads — Essay 5653 chunks 15-25 (parked Dec 7,
+~1h, waiting on: Threads daily write window, returns Dec 8 AM);
+Essay 11298 (parked Dec 7, same window); Essays 1 chunks 18-25,
+2, 3, 4, 6, 9, 16, 17, 18, 22, 23, 24, 625, 2484, 8189, 11139,
+5076, 11233, 12937, 4061, 10371, 14158, 770, 6668, 13919, 14808,
+8682, 5808, 13740, 12390, 1893, 14948, 6822, 14333, 14674, 2173;
+Pornotheology chunks 14-69; Conversation Narration Ep 1 both
+editions; EDGAREDUARDO Ep 1; Mushroom Ep 1 + Ep 2 Threads legs —
+parked since Nov 29-Dec 1 (6-8 days), waiting on: Threads daily
+write window (fresh 429 today Dec 7) + retry-sweep throughput.
+Threads VIDEO legs (Essays 1-23 + others) — parked since Nov 30,
+waiting on: Threads media endpoint (502 pattern) + text-thread
+throughput.
+Instagram legs — Essays 14808, 8682, 13740, 12390, 1893, 14948,
+14674, 2173, 6822 (both accounts unless noted) — parked since
+Dec 1 (6 days), waiting on: retry-sweep throughput (limit reset
+verified Dec 2-3 and again today by Essay 13919 pure posting).
+Facebook comment legs — Essay 14674 comments 2-3 (post
+10126649938745943), Essay 2173 chunks 2-7 (post
+10126650115312103) — parked since Dec 1 (6 days), waiting on:
+retry-sweep throughput (Facebook limit reset verified again
+today by Essay 14948 comments 2-3 posting).
+LinkedIn invites (6 unsent: David Moll, Samantha McDonald,
+Michaele Fitzpatrick, Antonia Cardew, AKASH PRADHAN, Debra
+Gerlach + DM campaign + connection campaigns) — platform window
+OPEN week of Dec 7, waiting on: a LinkedIn sending lane (no
+connector for this job; host/browser route needed).
+X legs staged Dec 3 (Soap Opera Ep 12, Paris Comedy Ep 9,
+ENTROPY Ep 13) — WAITING-ON-EDGAR host Chrome/Safari route
+(not rate-limited; no host session available to this job).
+- Les Bonheurs Essay 10318 — Threads text thread STAGED (25 chunks, ~/workspace/neopostmodernism-podcast/social-videos/essay-10318-threads-thread.json): NOT attempted Dec 7, 2026 because the Threads daily write limit was proven real this run (HTTP 429 on Essay 5653 chunk 15). Post the full thread when the limit lifts.
 </pre>
 <a class="back" href="../index.html">&larr; Back to library</a>
 </div></body></html>
