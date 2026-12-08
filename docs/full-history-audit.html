@@ -12,7 +12,7 @@ pre{background:var(--panel);border:1px solid var(--line);border-radius:10px;padd
 </style></head>
 <body><div class="wrap">
 <a class="back" href="../index.html">&larr; Back to library</a>
-<h1>Full History Audit</h1><div class="meta">51.5 KB · updated Dec 03, 2026, 09:59 AM ET · source: full-history-audit.md</div>
+<h1>Full History Audit</h1><div class="meta">58.7 KB · updated Dec 08, 2026, 09:58 AM ET · source: full-history-audit.md</div>
 <pre># FULL-HISTORY EXECUTION AUDIT — Monday, November 30, 2026 (~1:15–1:45 PM ET)
 
 Ordered by Edgar, Nov 30, 2026, 1:07 PM ET: *&quot;Every message that I&#x27;ve ever messaged you, go back and read it and execute it. There&#x27;s no message that I haven&#x27;t sent that should not be executed, including this one.&quot;*
@@ -329,6 +329,49 @@ Run: Thu Dec 3, 2026, 10:00 AM ET scheduled scour (job daily-history-scour-10am)
 - Grok conversation content: UNREACHABLE; only box-staging relay evidence on the VM.
 - Mac Studio file search was partial (timeout, 29,184 scanned); counts are lower bounds, no ABSENT claim made.
 - Gmail count is Gmail&#x27;s resultSizeEstimate (201), not a distinct-thread count.
+# Daily History Scour — Monday, December 7, 2026 (America/Detroit, midnight–midnight)
+Run: Tue Dec 8, 2026, 10:00 AM ET scheduled scour (job daily-history-scour-10am). Read-only scour; nothing on any host was changed by the searching itself. Host file scans on the Macs were partial (timeout) — counts there are lower bounds, no ABSENT claim is made from them.
+
+## 1. Desktop activity
+- VM (this host): 4,590 files created/modified on Dec 7 in ~/workspace (full list: ~/workspace/history-scour-2026-12-07/vm-files-dec7.txt). Top folders: home-link-tools 2,865 · agents 869 · .hatch-browser 301 · operating-library-refresh-staging 107 · self_improvement 85 · space-inspections 64 · neopostmodernism-podcast 62 · space-versions 45 · Chaucer 42 · podcasts 22 · goals 19 · user 19.
+- Mac mini: files.search /Users, Dec 7 window, partial (30,720 scanned, timeout) — 5 matches, all in ~/Lessons-101-video/upload/: 101-lessons-learned.en.mp4 (9,119,138 B), 101-lecons-apprises.fr.mp4 (9,418,626 B), captions.json (443 B), all Dec 7 ~15:41–15:44 UTC.
+- Mac Studio: files.search /Users, partial (32,256 scanned, timeout) — 4 matches: MiniOffload.20261125.MOVED-TO-ICLOUD.txt (19:24 UTC) and 3 Apple Music library database files (~13:11 UTC). No Desktop/working-folder documents were in the returned matches; scan was partial, so absence is NOT claimed.
+- MacBook Air: files.search /Users, partial (23,040 scanned, timeout) — 0 matches returned. Partial scan only; absence NOT claimed.
+- iPhones: file-level desktop scour UNREACHABLE — no filesystem route for iOS devices in this run (at run time iPhone 16 Pro Max and iPhone Duo showed online, iPhone and iPhone 12 Pro Max offline in device.list).
+
+## 2. Mail
+- Gmail (de0la0cruz@gmail.com, connected, verified via status/accounts): 52 messages received on Dec 7 (triage query after:2026/12/06 before:2026/12/08, newest-first, 100 returned of which exactly 52 carry Dec 7 America/Detroit timestamps, the rest Dec 6). Sent search (in:sent, same window): 0 messages found.
+  Notable Dec 7 Gmail: Starlink &quot;Payment Failed&quot; 07:13 ET; Anthropic security alert — new trusted device added to Claude account 08:36; OpenAI &quot;A new security key or passkey was added to your account&quot; 10:00; Apple &quot;Your Apple Account was used to sign in to iCloud via a web browser&quot; 10:28; Turing interest-form notice (Healthcare Services Manager) 05:38; X new-login notice (@pornotheologist, ChromeDesktop on Mac) 14:25; YouTube Creators — podcast &quot;333 Rhizomes · voix masculine&quot; ready to be published 14:58; Grok Build Team update 14:37; DHgate delivery notice (order 324074079211) 16:01. Remainder was newsletters/promotions (Scholarships.com, Fastweb, Michaels, AliExpress, Medium, Substack, etc.).
+- iCloud mail (edgar.delacruz9@icloud.com) via Apple Mail: email.search on Mac Studio and on Mac mini for Dec 7–Dec 8 both returned 0 messages. That is the returned result for those local Mail stores (incl. the Studio store the body names for Junk); no iCloud-mail sends or receipts were found there this run.
+
+## 3. iCloud
+- iCloud Drive as a distinct source: UNREACHABLE — no connector/filesystem route to enumerate Dec 7 iCloud Drive changes directly in this run.
+- Verified sync evidence inside other records: the Dec 7 hourly cycles saved the core files to iCloud via the Mac mini (23:30 cycle logged &quot;iCloud save succeeded via mini, all 3 core files read-back verified&quot; in ~/memory/2026-12-07.md), and Discerner/Chaucer mirrors were read-back verified on mini and Air through the day while Studio mirrors were repeatedly owed (Studio main channel node_offline in the evening cycles, recovery node healthy — optics checked, machine not confirmed down).
+
+## 4. ChatGPT history
+- UNREACHABLE: no readable signed-in ChatGPT session/route was available to this run; no conversation content is claimed. Only account-level evidence in Gmail: OpenAI notice that a new security key/passkey was added Dec 7, 10:00 ET — that is an account event, not a conversation.
+
+## 5. Muse history
+- chat.list this run: 4 chats (main chat, Instagram, &quot;Muse AI Setup&quot;, &quot;Perceptions of workplace happiness&quot;); the main chat was the Dec 7 working channel.
+- Verified Dec 7 Muse activity in Edgar&#x27;s own records: ~/memory/2026-12-07.md is a 2,316-line day log. Headline items: scheduled checks resumed ~14:15 ET after the Dec 4 token stop; Twelve-agents waves ran all day (last wave #320–#343 closed 23:55, next #344); Star One STOPPED by Edgar ~14:40 ET (ledger 685 verified / 786 reported all-confirmations / 563 new-titles, reconciler rows 686–786 still owed, 0 new applications Dec 7); Ollama routing rulings (Studio-primary, VM host ruling, SOP-BINARY-PARALLELISM §11); new relationships goal (Francesca, Brittany, Carolina Santoyo — no outreach authorized); Cosmos ledger advanced seq 6206→6707 on Dec 7 (chain verified in the nightly run); nightly full-day record written to ~/workspace/Chaucer/Apps/daily-updates/updates/2026-12-07.md (23,338 B).
+- Daily Briefing Episode 6 (Edgar-fronted) was produced in the Dec 7 11:59 PM run and completed Dec 8 ~12:50 AM ET — podcast published, social legs blocked on approval-card timeouts (per the day log; counted here as a Dec 7-initiated production, not a Dec 7 completion).
+
+## 6. Grok history / Face–GbotAR0 relay (Mac mini)
+- Grok conversation content: UNREACHABLE — no readable Grok session content was obtained this run; nothing invented. Account-level only: a Grok Build Team product email in Gmail Dec 7, 14:37 ET.
+- Face/GbotAR0 relay evidence on the VM/mini records for Dec 7: the 23:53 my-muse cycle staged master-task-list.md (857,403 B) + CONTEXT.txt (507,510 B) + operations-console-shard.zip (19,269 B) to the VM mirror and the Mac mini box-staging (md5 / files.list read-back verified), FROM_MUSE.txt appended — STAGED ≠ SHIPPED, Face ship receipt still owed in those records. VM ~/workspace/gbotar0 tree: 0 files with Dec 7 mtime in the VM file list.
+
+## 7. CERG-R(ASe)LDLOMLAN generations
+- VM: 0 files with &quot;cerg&quot; in the name/path and Dec 7 mtime in the 4,590-file VM list (searched before claiming absent). No CERG-named generation is verified for Dec 7 on the VM.
+- Mac hosts: the partial files.search scans did not return CERG/AGNG2 generation files, but the scans timed out (23k–32k entries scanned each), so absence on mini/Studio/Air is NOT claimed.
+- Other generation activity verified Dec 7: neopostmodernism-podcast 62 files touched on the VM (incl. ollama-delegation POSTING-QUEUE-2026-12-07.md, DELEGATION-LOG.md, MILESTONE-TRACKER.md); Les Bonheurs stood at 62/15,000 receipted at day&#x27;s end (progress TLDR 23:35); podcasts 22 files (incl. Spotify upload receipts and cover generations); Lessons-101 EN/FR videos produced on the mini (see §1).
+
+## Unreachable / partial — named plainly
+- ChatGPT conversation history: UNREACHABLE (no readable session route).
+- Grok conversation content: UNREACHABLE (relay/staging evidence only).
+- iCloud Drive as a distinct enumerable source: UNREACHABLE (no route; sync evidence in §3).
+- iPhone file-level scour: UNREACHABLE (no iOS filesystem route).
+- Mac mini / Studio / Air file scans: PARTIAL (timeout; 30,720 / 32,256 / 23,040 entries scanned) — counts are lower bounds.
+- Gmail count is the triage result set filtered by America/Detroit timestamp (52 on Dec 7), not a label counter.
 </pre>
 <a class="back" href="../index.html">&larr; Back to library</a>
 </div></body></html>
