@@ -12,7 +12,7 @@ pre{background:var(--panel);border:1px solid var(--line);border-radius:10px;padd
 </style></head>
 <body><div class="wrap">
 <a class="back" href="../index.html">&larr; Back to library</a>
-<h1>Upload Queue — Rate-Limited</h1><div class="meta">61.9 KB · updated Dec 08, 2026, 04:26 PM ET · source: upload-queue-rate-limited.txt</div>
+<h1>Upload Queue — Rate-Limited</h1><div class="meta">65.3 KB · updated Dec 09, 2026, 07:06 AM ET · source: upload-queue-rate-limited.txt</div>
 <pre>UPLOAD QUEUE — VIDEOS BLOCKED BY PLATFORM RATE LIMITS
 Running list. When a video post hits a daily/rate limit, it goes here per platform,
 and gets uploaded the next day when the cap resets. Remove a line when it posts.
@@ -742,6 +742,66 @@ Instagram legs — Essays 13740, 12390, 1893, 14948, 14674, 2173,
 6822 (both accounts unless noted) — parked since Dec 1 (7 days),
 waiting on: retry-sweep throughput (limit reset verified again
 today by Essay 8682 both legs posting).
+LinkedIn invites (6 unsent: David Moll, Samantha McDonald,
+Michaele Fitzpatrick, Antonia Cardew, AKASH PRADHAN, Debra
+Gerlach + DM campaign + connection campaigns) — platform window
+OPEN week of Dec 7, waiting on: a LinkedIn sending lane (no
+connector for this job; host/browser route needed).
+X legs staged Dec 3 (Soap Opera Ep 12, Paris Comedy Ep 9,
+ENTROPY Ep 13) — WAITING-ON-EDGAR host Chrome/Safari route
+(not rate-limited; no host session available to this job).
+Daily Briefing Ep 4 + Restart Episode FB/IG-main/Threads legs —
+WAITING-ON-EDGAR (approval cards, per Dec 3 park).
+
+=====================================================================
+RATE-LIMIT RETURN SWEEP — Wed Dec 9, 2026, 04:23 AM run (job rate-limit-return-12h)
+=====================================================================
+- Threads: Essay 5653 chunk 15 (idx 15, replying to chunk-14 post
+  18646749946045406) — DUE (return Tue Dec 8, ~7:05 PM ET passed).
+  Feed-checked first (0 replies, chunk absent). TWO publish
+  attempts, each interrupted by a service restart; feed-check
+  after EACH confirmed 0 replies — chunk 15 did NOT land, no
+  duplicate, no 429 received (failures were service restarts on
+  our side, not a platform refusal). NOT fired a third time.
+  Still owed; resume chain unchanged: chunk 15 replies to
+  18646749946045406. Essay 5653 thread remains 15/26 chunks live.
+  All other Threads text threads + VIDEO legs remain held with it.
+- Instagram: Essay 13740 — feed-checked first on BOTH accounts
+  (recent posts read; no Essay 13740 video/caption present on
+  either). @edgar.dela.cruz POSTED — media 17920749180520070,
+  https://www.instagram.com/reel/Dguie6Bsfik/ (read-back verified,
+  caption exact). @pure_atheologist POSTED — media
+  17877256326640384, https://www.instagram.com/reel/Dguij0PMqok/
+  (read-back verified, caption exact). Essay 13740 Instagram legs
+  CLOSED. No 429 — Instagram daily limit remains reset.
+- Facebook comment legs: NONE remaining (cleared Dec 8 AM run).
+- LinkedIn weekly invitation limit: window OPEN week of Dec 7 —
+  still no LinkedIn connector for this job; 6 unsent invites +
+  DM/connection campaigns wait on a host/browser LinkedIn route.
+  This job never sends employer messages.
+- Gmail held sends: excluded from this job (never sends employer mail).
+Result: 2 verified successes (IG Essay 13740 both accounts);
+0 fresh 429s; Threads chunk 15 interrupted twice by service
+restarts, feed-checked absent after each.
+REMAINING STALLED after this run:
+Threads text threads — Essay 5653 chunks 15-25, Essay 11298,
+Essay 10318, Essays 1 chunks 18-25, 2, 3, 4, 6, 9, 16, 17, 18,
+22, 23, 24, 625, 2484, 8189, 11139, 5076, 11233, 12937, 4061,
+10371, 14158, 770, 6668, 13919, 14808, 8682, 5808, 13740, 12390,
+1893, 14948, 6822, 14333, 14674, 2173; Pornotheology chunks
+14-69; Conversation Narration Ep 1 both editions; EDGAREDUARDO
+Ep 1; Mushroom Ep 1 + Ep 2 Threads legs — parked since
+Nov 29-Dec 1 (8-10 days; Essays 5653/11298/10318 since Dec 7),
+waiting on: retry-sweep throughput; this run&#x27;s Threads writes
+were interrupted by service restarts, NOT a platform limit
+(no 429 received this run).
+Threads VIDEO legs (Essays 1-23 + others) — parked since Nov 30,
+waiting on: Threads media endpoint (502 pattern) + text-thread
+throughput.
+Instagram legs — Essays 12390, 1893, 14948, 14674, 2173, 6822
+(both accounts unless noted) — parked since Dec 1 (8 days),
+waiting on: retry-sweep throughput (limit reset verified again
+today by Essay 13740 both legs posting).
 LinkedIn invites (6 unsent: David Moll, Samantha McDonald,
 Michaele Fitzpatrick, Antonia Cardew, AKASH PRADHAN, Debra
 Gerlach + DM campaign + connection campaigns) — platform window
